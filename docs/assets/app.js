@@ -1,25 +1,52 @@
-/* Vision — Interactive Static Editorial App (Zero dependencies, ADS 1.0) */
+/* Vision — Interactive Digestible Editorial App with View Transitions & ADS Motion */
 (() => {
   "use strict";
 
   const CATEGORY_META = {
-    ia: { label: "IA", full: "Intelligence Artificielle" },
-    java: { label: "Java", full: "Écosystème Java" },
-    "tech-lead": { label: "Tech Lead", full: "Radar Tech Lead" },
-    finance: { label: "Finance", full: "Monde Financier" },
-    culture: { label: "Sorties FR", full: "Sorties France" },
+    ia: {
+      label: "IA",
+      full: "Intelligence Artificielle",
+      eyebrow: "RUBRIQUE · INTELLIGENCE ARTIFICIELLE",
+      subtitle: "Modèles, agents, outils dev et gouvernance expliqués simplement.",
+    },
+    java: {
+      label: "Java",
+      full: "Java",
+      eyebrow: "RUBRIQUE · JAVA",
+      subtitle: "Évolutions du JDK, performances, frameworks et bonnes pratiques Java.",
+    },
+    "tech-lead": {
+      label: "Ingénierie",
+      full: "Ingénierie",
+      eyebrow: "RUBRIQUE · INGÉNIERIE",
+      subtitle: "Architecture logicielle, cloud, performance et fiabilité en production.",
+    },
+    finance: {
+      label: "Finance",
+      full: "Finance",
+      eyebrow: "RUBRIQUE · MONDE FINANCIER",
+      subtitle: "Marchés, macroéconomie et investissements tech décryptés sans jargon.",
+    },
+    culture: {
+      label: "Sorties FR",
+      full: "Sorties France",
+      eyebrow: "RUBRIQUE · SORTIES EN FRANCE",
+      subtitle: "Films, livres et animés à venir — fantasy, Harry Potter et cinéma de genre.",
+    },
   };
+
+  const RING_CIRCUMFERENCE = 2 * Math.PI * 16; // r = 16 -> ~100.53
 
   const state = {
     edition: null,
     archiveIndex: [],
     activeDate: null,
-    filterCat: "all",
+    activeTab: "une", // "une" | "all" | "ia" | "java" | "tech-lead" | "finance" | "culture" | "system"
     onlyUnread: false,
     onlyBookmarks: false,
     readSet: new Set(),
     bookmarkSet: new Set(),
-    visibleArticles: [],
+    readerQueue: [],
     openArticleId: null,
     lastFocused: null,
   };
@@ -60,7 +87,6 @@
     storage.set("vision-bookmarks", JSON.stringify([...state.bookmarkSet].slice(-200)));
   }
 
-  /* Toast notifications */
   let toastTimer = null;
   function showToast(message) {
     let el = document.getElementById("vision-toast");
@@ -77,10 +103,10 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => {
       el.hidden = true;
-    }, 2600);
+    }, 2500);
   }
 
-  /* Safe inline italic renderer (*title* -> <em>title</em>) without raw innerHTML */
+  /* Safe inline italic renderer (*title* -> <em>title</em>) */
   function appendFormattedText(parent, text) {
     const str = String(text || "");
     const parts = str.split(/(\*[^*]+\*)/g);
@@ -107,10 +133,7 @@
     if (!iso) return "";
     const d = new Date(iso);
     if (Number.isNaN(d.getTime())) return iso.slice(0, 10);
-    return new Intl.DateTimeFormat("fr-FR", {
-      day: "numeric",
-      month: "short",
-    }).format(d);
+    return new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" }).format(d);
   }
 
   function formatNumber(n) {
@@ -129,7 +152,69 @@
     return "tag";
   }
 
-  /* Theme toggle following Modern Web Guidance two-state override semantics */
+  /* Modern Web Guidance: Top-layer dialog smooth exit helper */
+  let supportsDisplayTransition;
+  function canTransitionDisplay() {
+    if (supportsDisplayTransition !== undefined) return supportsDisplayTransition;
+    if (!window.CSS?.supports?.("transition-behavior", "allow-discrete") || !document.body) {
+      return false;
+    }
+    const probe = document.createElement("div");
+    probe.style.cssText = "transition: display 1s allow-discrete !important; display: block;";
+    document.body.appendChild(probe);
+    getComputedStyle(probe).display;
+    probe.style.display = "none";
+    supportsDisplayTransition = getComputedStyle(probe).display === "block";
+    probe.remove();
+    return supportsDisplayTransition;
+  }
+
+  function supportsTopLayerExit() {
+    return Boolean(window.CSS?.supports?.("overlay", "auto") && canTransitionDisplay());
+  }
+
+  async function closeTopLayer(dialog) {
+    if (!dialog || !dialog.open) return;
+    if (!supportsTopLayerExit()) {
+      dialog.setAttribute("data-closing", "");
+      const animations = dialog.getAnimations({ subtree: true });
+      if (animations.length > 0) {
+        await Promise.race([
+          Promise.allSettled(animations.map((a) => a.finished)),
+          new Promise((r) => setTimeout(r, 400)),
+        ]);
+      }
+      if (!dialog.hasAttribute("data-closing")) return;
+      dialog.removeAttribute("data-closing");
+    }
+    dialog.close();
+  }
+
+  function enhanceDialog(dialog) {
+    if (!dialog) return;
+    // Animate Esc & light-dismiss cleanly on browsers lacking overlay exit
+    dialog.addEventListener("cancel", (event) => {
+      if (!supportsTopLayerExit()) {
+        event.preventDefault();
+        closeTopLayer(dialog);
+      }
+    });
+    // Safari fallback for closedby="any"
+    if (!("closedBy" in HTMLDialogElement.prototype)) {
+      dialog.addEventListener("click", (event) => {
+        if (event.target !== dialog) return;
+        const rect = dialog.getBoundingClientRect();
+        const inside =
+          rect.top <= event.clientY &&
+          event.clientY <= rect.top + rect.height &&
+          rect.left <= event.clientX &&
+          event.clientX <= rect.left + rect.width;
+        if (!inside) closeTopLayer(dialog);
+      });
+    }
+  }
+
+  /* Theme toggle (Modern Web Guidance two-state override semantics) */
   function initTheme() {
     const media = matchMedia("(prefers-color-scheme: dark)");
     const meta = document.querySelector('meta[name="color-scheme"]');
@@ -156,47 +241,57 @@
     }
 
     applyTheme();
-
     media.addEventListener("change", () => {
       if (!storage.get("vision-theme")) applyTheme();
     });
-
     window.addEventListener("storage", (e) => {
       if (e.key === "vision-theme") applyTheme();
     });
-
     btn?.addEventListener("click", () => {
       const systemScheme = media.matches ? "dark" : "light";
       const target = getRenderedScheme() === "dark" ? "light" : "dark";
-      if (target === systemScheme) {
-        storage.remove("vision-theme");
-      } else {
-        storage.set("vision-theme", target);
-      }
+      if (target === systemScheme) storage.remove("vision-theme");
+      else storage.set("vision-theme", target);
       applyTheme();
     });
   }
 
-  /* Mobile nav drawer */
-  function initMobileNav() {
-    const toggle = document.getElementById("menu-toggle");
+  /* Gliding Tab Pill */
+  function positionNavGlider() {
     const nav = document.getElementById("nav");
-    if (!toggle || !nav) return;
+    const glider = document.getElementById("nav-glider");
+    if (!nav || !glider || window.innerWidth <= 900) return;
 
-    toggle.addEventListener("click", () => {
-      const open = nav.classList.toggle("open");
-      toggle.setAttribute("aria-expanded", String(open));
-    });
-
-    nav.addEventListener("click", (e) => {
-      if (e.target.closest("a")) {
-        nav.classList.remove("open");
-        toggle.setAttribute("aria-expanded", "false");
-      }
-    });
+    const activeBtn = nav.querySelector('.nav-tab[aria-selected="true"]');
+    if (!activeBtn) {
+      glider.style.opacity = "0";
+      return;
+    }
+    const navRect = nav.getBoundingClientRect();
+    const btnRect = activeBtn.getBoundingClientRect();
+    const x = btnRect.left - navRect.left;
+    glider.style.width = `${btnRect.width}px`;
+    glider.style.transform = `translate3d(${x}px, 0, 0)`;
+    glider.style.opacity = "1";
   }
 
-  /* Scroll progress hairline */
+  /* Pointer Spotlight on Cards (delegated for zero memory overhead) */
+  function initCardSpotlight() {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.addEventListener(
+      "pointermove",
+      (e) => {
+        const card = e.target.closest?.(".card");
+        if (!card) return;
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+        card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+      },
+      { passive: true }
+    );
+  }
+
+  /* Scroll Progress Rail */
   function initScrollRail() {
     const bar = document.getElementById("scroll-bar");
     if (!bar) return;
@@ -205,8 +300,7 @@
       raf = false;
       const doc = document.documentElement;
       const scrollable = Math.max(1, doc.scrollHeight - doc.clientHeight);
-      const ratio = Math.min(1, Math.max(0, window.scrollY / scrollable));
-      bar.style.transform = `scaleX(${ratio})`;
+      bar.style.transform = `scaleX(${Math.min(1, Math.max(0, window.scrollY / scrollable))})`;
     };
     window.addEventListener(
       "scroll",
@@ -221,50 +315,28 @@
     update();
   }
 
-  /* Reveal Observer (ADS motion) */
-  let revealObserver = null;
-  function observeReveals() {
-    const els = document.querySelectorAll(".reveal:not(.visible)");
-    if (
-      !("IntersectionObserver" in window) ||
-      matchMedia("(prefers-reduced-motion: reduce)").matches
-    ) {
-      els.forEach((el) => el.classList.add("visible"));
-      return;
-    }
-    if (!revealObserver) {
-      document.documentElement.classList.add("reveal-ready");
-      revealObserver = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("visible");
-              revealObserver.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.06 }
-      );
-    }
-    els.forEach((el) => revealObserver.observe(el));
-  }
+  /* Mobile Nav Drawer */
+  function initMobileNav() {
+    const toggle = document.getElementById("menu-toggle");
+    const nav = document.getElementById("nav");
+    if (!toggle || !nav) return;
 
-  /* Light-dismiss fallback for browsers without native dialog closedby="any" */
-  function attachDialogFallback(dialog) {
-    if (!dialog || "closedBy" in HTMLDialogElement.prototype) return;
-    dialog.addEventListener("click", (event) => {
-      if (event.target !== dialog) return;
-      const rect = dialog.getBoundingClientRect();
-      const inside =
-        rect.top <= event.clientY &&
-        event.clientY <= rect.top + rect.height &&
-        rect.left <= event.clientX &&
-        event.clientX <= rect.left + rect.width;
-      if (!inside) dialog.close();
+    toggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
     });
   }
 
-  /* Article key used for localStorage persistence */
+  function closeMobileNav() {
+    const toggle = document.getElementById("menu-toggle");
+    const nav = document.getElementById("nav");
+    if (nav?.classList.contains("open")) {
+      nav.classList.remove("open");
+      toggle?.setAttribute("aria-expanded", "false");
+    }
+  }
+
+  /* Read & Bookmark State */
   function articleKey(article) {
     return `${state.edition?.date || "latest"}:${article.id}`;
   }
@@ -284,7 +356,7 @@
     else state.readSet.delete(key);
     saveStoredSets();
     updateProgress();
-    renderArticles();
+    renderStageContent();
     if (state.openArticleId === article.id) syncReaderButtons(article);
   }
 
@@ -299,7 +371,7 @@
     }
     saveStoredSets();
     updateBookmarkBadge();
-    renderArticles();
+    renderStageContent();
     if (state.openArticleId === article.id) syncReaderButtons(article);
   }
 
@@ -325,19 +397,43 @@
     }
   }
 
-  /* Update Hero & Reading Progress */
+  /* Curated "5 Essentiels" for À la une (1 top pick per category) */
+  function getEssentials() {
+    if (!state.edition) return [];
+    const order = ["ia", "java", "tech-lead", "finance", "culture"];
+    const picks = [];
+    for (const cat of order) {
+      const found = state.edition.articles.find((a) => a.category === cat);
+      if (found) picks.push(found);
+    }
+    return picks;
+  }
+
+  /* Top 3 clickable Quick-Start items in Hero */
+  function getQuickstartPicks() {
+    if (!state.edition) return [];
+    const picks = [];
+    for (const cat of ["ia", "java", "tech-lead"]) {
+      const found = state.edition.articles.find((a) => a.category === cat);
+      if (found) picks.push(found);
+    }
+    return picks.slice(0, 3);
+  }
+
   function updateProgress() {
     if (!state.edition) return;
     const total = state.edition.articles.length;
     const readCount = state.edition.articles.filter((a) => isRead(a)).length;
-    const pct = total ? Math.round((readCount / total) * 100) : 0;
+    const ratio = total ? readCount / total : 0;
 
     const label = document.getElementById("read-progress-label");
-    const fill = document.getElementById("read-progress-fill");
-    const bar = document.getElementById("read-progressbar");
-    if (label) label.textContent = `${readCount} / ${total} lus (${pct} %)`;
-    if (fill) fill.style.width = `${pct}%`;
-    if (bar) bar.setAttribute("aria-valuenow", String(pct));
+    if (label) label.textContent = `${readCount} / ${total} lus`;
+
+    const ring = document.getElementById("progress-ring-fill");
+    if (ring) {
+      const offset = RING_CIRCUMFERENCE * (1 - ratio);
+      ring.style.strokeDashoffset = String(offset);
+    }
   }
 
   function updateBookmarkBadge() {
@@ -352,12 +448,13 @@
     const articles = state.edition.articles;
     document.querySelectorAll("[data-count]").forEach((el) => {
       const cat = el.dataset.count;
-      const n = cat === "all" ? articles.length : articles.filter((a) => a.category === cat).length;
-      el.textContent = String(n);
+      el.textContent = String(articles.filter((a) => a.category === cat).length);
     });
+    const totalBtn = document.getElementById("total-count-btn");
+    if (totalBtn) totalBtn.textContent = String(articles.length);
   }
 
-  /* Build micro action buttons (read + bookmark) */
+  /* Micro Actions */
   function buildCardActions(article) {
     const wrap = document.createElement("div");
     wrap.className = "card-actions";
@@ -392,22 +489,11 @@
     return wrap;
   }
 
-  function buildTagsList(tags) {
-    const box = document.createElement("div");
-    box.className = "card-tags";
-    (tags || []).slice(0, 3).forEach((t) => {
-      const span = document.createElement("span");
-      span.className = "tag";
-      span.textContent = t;
-      box.append(span);
-    });
-    return box;
-  }
-
-  /* Card Factory — Distinct editorial layouts per section */
-  function createIALeadCard(article) {
+  /* Card Builders — Clean, Digestible, Scannable */
+  function createSpotlightCard(article, queue) {
     const card = document.createElement("article");
-    card.className = `card card--lead reveal${isRead(article) ? " is-read" : ""}`;
+    card.className = `card spotlight-card cascade${isRead(article) ? " is-read" : ""}`;
+    card.style.setProperty("--i", "0");
 
     const mainCol = document.createElement("div");
     mainCol.style.display = "flex";
@@ -418,12 +504,14 @@
     meta.className = "card-meta";
     const left = document.createElement("div");
     left.className = "card-meta__left";
-    const badge = document.createElement("span");
-    badge.className = impactClass(article.impact);
-    badge.textContent = `À la une IA · ${article.impact}`;
+
+    const firstTag = document.createElement("span");
+    firstTag.className = "tag accent";
+    firstTag.textContent = `N°1 · ${CATEGORY_META[article.category]?.label || article.category}`;
+
     const src = document.createElement("span");
     src.textContent = `${article.source} · ${formatShortDate(article.published_at)}`;
-    left.append(badge, src);
+    left.append(firstTag, src);
 
     const mins = document.createElement("span");
     mins.textContent = `${article.read_minutes || 2} min`;
@@ -434,7 +522,7 @@
     trigger.type = "button";
     trigger.className = "card-trigger";
     trigger.textContent = article.title;
-    trigger.addEventListener("click", () => openReader(article.id, trigger));
+    trigger.addEventListener("click", () => openReader(article.id, trigger, queue));
     h3.append(trigger);
 
     const summary = document.createElement("p");
@@ -443,29 +531,20 @@
 
     const foot = document.createElement("footer");
     foot.className = "card-footer";
-    foot.append(buildTagsList(article.tags), buildCardActions(article));
+    const cue = document.createElement("span");
+    cue.className = "read-cue";
+    cue.textContent = "Lire le décryptage →";
+    foot.append(cue, buildCardActions(article));
 
     mainCol.append(meta, h3, summary, foot);
 
     const aside = document.createElement("div");
-    aside.className = "card--lead__aside";
-
-    if (article.tldr?.length) {
-      const ul = document.createElement("ul");
-      ul.className = "tldr-mini";
-      article.tldr.slice(0, 3).forEach((pt) => {
-        const li = document.createElement("li");
-        appendFormattedText(li, pt);
-        ul.append(li);
-      });
-      aside.append(ul);
-    }
-
+    aside.className = "spotlight-aside";
     if (article.analogy) {
       const an = document.createElement("div");
-      an.className = "card-analogy";
+      an.className = "spotlight-analogy";
       const b = document.createElement("b");
-      b.textContent = "L'analogie Tech Lead";
+      b.textContent = "En clair · L'analogie";
       an.append(b);
       appendFormattedText(an, article.analogy);
       aside.append(an);
@@ -475,88 +554,105 @@
     return card;
   }
 
-  function createStandardCard(article, variant) {
+  function createCleanCard(article, index, queue, showCategoryBadge) {
     const card = document.createElement("article");
-    const extraClass = variant === "finance" ? " card--finance" : "";
-    card.className = `card${extraClass} reveal${isRead(article) ? " is-read" : ""}`;
+    card.className = `card cascade${isRead(article) ? " is-read" : ""}`;
+    card.style.setProperty("--i", String(Math.min(index, 8)));
 
     const meta = document.createElement("div");
     meta.className = "card-meta";
     const left = document.createElement("div");
     left.className = "card-meta__left";
 
-    const impact = document.createElement("span");
-    impact.className = impactClass(article.impact);
-    impact.textContent = article.impact;
+    if (showCategoryBadge) {
+      const cTag = document.createElement("span");
+      cTag.className = "tag accent";
+      cTag.textContent = CATEGORY_META[article.category]?.label || article.category;
+      left.append(cTag);
+    }
+
+    if (article.category === "culture") {
+      const mTag = document.createElement("span");
+      mTag.className = showCategoryBadge ? "tag" : "tag accent";
+      mTag.textContent = article.media_type || "Sortie FR";
+      left.append(mTag);
+
+      if (
+        !showCategoryBadge &&
+        article.universe &&
+        article.universe.toLowerCase() !== (article.media_type || "").toLowerCase()
+      ) {
+        const uTag = document.createElement("span");
+        uTag.className = "tag";
+        uTag.textContent = article.universe;
+        left.append(uTag);
+      }
+    } else if (!showCategoryBadge) {
+      const imp = document.createElement("span");
+      imp.className = impactClass(article.impact);
+      imp.textContent = article.impact;
+      left.append(imp);
+    }
 
     const src = document.createElement("span");
-    src.textContent = `${article.source} · ${formatShortDate(article.published_at)}`;
-    left.append(impact, src);
+    src.textContent = article.source;
+    left.append(src);
 
-    const mins = document.createElement("span");
-    mins.textContent = `${article.read_minutes || 2} min`;
-    meta.append(left, mins);
+    if (article.category === "culture" && article.release_fr) {
+      const rel = document.createElement("span");
+      rel.className = "release-pill";
+      rel.textContent = article.release_fr;
+      meta.append(left, rel);
+    } else {
+      const mins = document.createElement("span");
+      mins.textContent = `${article.read_minutes || 2} min`;
+      meta.append(left, mins);
+    }
 
     const h3 = document.createElement("h3");
     const trigger = document.createElement("button");
     trigger.type = "button";
     trigger.className = "card-trigger";
     trigger.textContent = article.title;
-    trigger.addEventListener("click", () => openReader(article.id, trigger));
+    trigger.addEventListener("click", () => openReader(article.id, trigger, queue));
     h3.append(trigger);
 
     const summary = document.createElement("p");
     summary.className = "card-summary";
     appendFormattedText(summary, article.summary);
 
-    card.append(meta, h3, summary);
-
-    if (variant === "finance" && article.takeaway) {
-      const strip = document.createElement("div");
-      strip.className = "takeaway-strip";
-      const b = document.createElement("b");
-      b.textContent = "Impact concret";
-      strip.append(b);
-      appendFormattedText(strip, cleanTakeaway(article.takeaway));
-      card.append(strip);
-    } else if (article.analogy) {
-      const an = document.createElement("div");
-      an.className = "card-analogy";
-      const b = document.createElement("b");
-      b.textContent = "En clair · Analogie";
-      an.append(b);
-      appendFormattedText(an, article.analogy);
-      card.append(an);
-    }
-
     const foot = document.createElement("footer");
     foot.className = "card-footer";
-    foot.append(buildTagsList(article.tags), buildCardActions(article));
-    card.append(foot);
+    const cue = document.createElement("span");
+    cue.className = "read-cue";
+    cue.textContent = "Décrypter →";
+    foot.append(cue, buildCardActions(article));
 
+    card.append(meta, h3, summary, foot);
     return card;
   }
 
-  function createJavaRow(article, index) {
+  function createJavaRow(article, index, queue) {
     const card = document.createElement("article");
-    card.className = `card java-row reveal${isRead(article) ? " is-read" : ""}`;
+    card.className = `card java-row cascade${isRead(article) ? " is-read" : ""}`;
+    card.style.setProperty("--i", String(Math.min(index, 6)));
 
     const rail = document.createElement("div");
     rail.className = "java-row__rail";
 
     const idx = document.createElement("span");
     idx.className = "java-row__index";
-    idx.textContent = `JVM / 0${index + 1}`;
+    idx.textContent = `JAVA / 0${index + 1}`;
 
-    const impact = document.createElement("span");
-    impact.className = impactClass(article.impact);
-    impact.textContent = article.impact;
+    const imp = document.createElement("span");
+    imp.className = impactClass(article.impact);
+    imp.textContent = article.impact;
 
     const src = document.createElement("small");
     src.className = "mono";
     src.textContent = `${article.source} · ${formatShortDate(article.published_at)}`;
 
-    rail.append(idx, impact, src, buildTagsList(article.tags));
+    rail.append(idx, imp, src);
 
     const main = document.createElement("div");
     main.className = "java-row__main";
@@ -566,190 +662,221 @@
     trigger.type = "button";
     trigger.className = "card-trigger";
     trigger.textContent = article.title;
-    trigger.addEventListener("click", () => openReader(article.id, trigger));
+    trigger.addEventListener("click", () => openReader(article.id, trigger, queue));
     h3.append(trigger);
 
     const summary = document.createElement("p");
     summary.className = "card-summary";
     appendFormattedText(summary, article.summary);
 
-    main.append(h3, summary);
-
-    if (article.analogy) {
-      const an = document.createElement("div");
-      an.className = "card-analogy";
-      const b = document.createElement("b");
-      b.textContent = "Analogie Tech Lead";
-      an.append(b);
-      appendFormattedText(an, article.analogy);
-      main.append(an);
-    }
-
     const foot = document.createElement("footer");
     foot.className = "card-footer";
-    const readInfo = document.createElement("small");
-    readInfo.className = "mono";
-    readInfo.textContent = `Lecture ~${article.read_minutes || 2} min · Cliquer pour le décryptage complet`;
-    foot.append(readInfo, buildCardActions(article));
-    main.append(foot);
+    const cue = document.createElement("span");
+    cue.className = "read-cue";
+    cue.textContent = `Lire (${article.read_minutes || 2} min) →`;
+    foot.append(cue, buildCardActions(article));
 
+    main.append(h3, summary, foot);
     card.append(rail, main);
     return card;
   }
 
-  function createCultureCard(article) {
-    const card = document.createElement("article");
-    card.className = `card reveal${isRead(article) ? " is-read" : ""}`;
+  function createExploreStrip() {
+    const wrap = document.createElement("div");
+    wrap.className = "explore-strip";
 
     const head = document.createElement("div");
-    head.className = "culture-head";
-
-    const left = document.createElement("div");
-    left.className = "card-meta__left";
-    const typeTag = document.createElement("span");
-    typeTag.className = "tag accent";
-    typeTag.textContent = article.media_type || "Sortie FR";
-    left.append(typeTag);
-
-    if (
-      article.universe &&
-      article.universe.toLowerCase() !== (article.media_type || "").toLowerCase()
-    ) {
-      const uTag = document.createElement("span");
-      uTag.className = "tag";
-      uTag.textContent = article.universe;
-      left.append(uTag);
-    }
-
-    const rel = document.createElement("span");
-    rel.className = "release-pill";
-    rel.textContent = article.release_fr || "À confirmer · FR";
-
-    head.append(left, rel);
-
+    head.className = "explore-strip__head";
     const h3 = document.createElement("h3");
-    const trigger = document.createElement("button");
-    trigger.type = "button";
-    trigger.className = "card-trigger";
-    trigger.textContent = article.title;
-    trigger.addEventListener("click", () => openReader(article.id, trigger));
-    h3.append(trigger);
+    h3.textContent = "Aller plus loin par rubrique";
+    const allBtn = document.createElement("button");
+    allBtn.type = "button";
+    allBtn.className = "btn small ghost";
+    allBtn.textContent = `Voir les ${state.edition.articles.length} articles →`;
+    allBtn.addEventListener("click", () => switchTab("all"));
+    head.append(h3, allBtn);
 
-    const summary = document.createElement("p");
-    summary.className = "card-summary";
-    appendFormattedText(summary, article.summary);
+    const grid = document.createElement("div");
+    grid.className = "explore-tiles";
 
-    card.append(head, h3, summary);
+    ["ia", "java", "tech-lead", "finance", "culture"].forEach((cat, idx) => {
+      const count = state.edition.articles.filter((a) => a.category === cat).length;
+      const tile = document.createElement("button");
+      tile.type = "button";
+      tile.className = "explore-tile cascade";
+      tile.style.setProperty("--i", String(idx));
 
-    if (article.analogy) {
-      const an = document.createElement("div");
-      an.className = "card-analogy";
-      const b = document.createElement("b");
-      b.textContent = "Repère · Pour qui ?";
-      an.append(b);
-      appendFormattedText(an, article.analogy);
-      card.append(an);
-    }
+      const label = document.createElement("span");
+      label.className = "explore-tile__label";
+      label.textContent = CATEGORY_META[cat].label;
 
-    const foot = document.createElement("footer");
-    foot.className = "card-footer";
-    const src = document.createElement("small");
-    src.className = "mono";
-    src.textContent = `${article.source} · ${formatShortDate(article.published_at)}`;
-    foot.append(src, buildCardActions(article));
-    card.append(foot);
+      const meta = document.createElement("span");
+      meta.className = "explore-tile__meta";
+      meta.textContent = `${count} synthèses →`;
 
-    return card;
-  }
-
-  /* Filter & Render All Sections */
-  function getFilteredArticles() {
-    if (!state.edition) return [];
-    return state.edition.articles.filter((a) => {
-      if (state.filterCat !== "all" && a.category !== state.filterCat) return false;
-      if (state.onlyUnread && isRead(a)) return false;
-      if (state.onlyBookmarks && !isBookmarked(a)) return false;
-      return true;
+      tile.append(label, meta);
+      tile.addEventListener("click", () => switchTab(cat));
+      grid.append(tile);
     });
+
+    wrap.append(head, grid);
+    return wrap;
   }
 
-  function renderArticles() {
+  /* Render Active Stage View */
+  function renderStageContent() {
     if (!state.edition) return;
-    const filtered = getFilteredArticles();
-    state.visibleArticles = filtered;
-
-    const lists = {
-      ia: document.getElementById("list-ia"),
-      java: document.getElementById("list-java"),
-      "tech-lead": document.getElementById("list-tech-lead"),
-      finance: document.getElementById("list-finance"),
-      culture: document.getElementById("list-culture"),
-    };
-
-    Object.values(lists).forEach((el) => {
-      if (el) el.replaceChildren();
-    });
-
-    const grouped = { ia: [], java: [], "tech-lead": [], finance: [], culture: [] };
-    filtered.forEach((a) => {
-      if (grouped[a.category]) grouped[a.category].push(a);
-    });
-
-    // Render IA (lead + companions)
-    grouped.ia.forEach((art, idx) => {
-      lists.ia.append(idx === 0 ? createIALeadCard(art) : createStandardCard(art, "ia"));
-    });
-
-    // Render Java (structured technical rows)
-    grouped.java.forEach((art, idx) => {
-      lists.java.append(createJavaRow(art, idx));
-    });
-
-    // Render Tech Lead
-    grouped["tech-lead"].forEach((art) => {
-      lists["tech-lead"].append(createStandardCard(art, "tech-lead"));
-    });
-
-    // Render Finance
-    grouped.finance.forEach((art) => {
-      lists.finance.append(createStandardCard(art, "finance"));
-    });
-
-    // Render Culture FR
-    grouped.culture.forEach((art) => {
-      lists.culture.append(createCultureCard(art));
-    });
-
-    // Toggle block visibility cleanly
-    document.querySelectorAll("[data-cat-block]").forEach((block) => {
-      const cat = block.dataset.catBlock;
-      block.hidden = (grouped[cat]?.length || 0) === 0;
-    });
-
-    const techSec = document.getElementById("section-tech");
-    if (techSec) {
-      const techCount = grouped.ia.length + grouped.java.length + grouped["tech-lead"].length;
-      techSec.hidden = techCount === 0;
-    }
-
-    const emptyBox = document.getElementById("filter-empty");
-    if (emptyBox) emptyBox.hidden = filtered.length > 0;
-
-    // Filter status & reset button (ADS requirement)
-    const isFiltered = state.filterCat !== "all" || state.onlyUnread || state.onlyBookmarks;
-    const statusEl = document.getElementById("filter-status");
+    const hero = document.getElementById("hero-section");
+    const stageEyebrow = document.getElementById("stage-eyebrow");
+    const stageTitle = document.getElementById("stage-title");
+    const stageSubtitle = document.getElementById("stage-subtitle");
+    const stageTools = document.getElementById("stage-tools");
+    const stageBody = document.getElementById("stage-body");
+    const systemView = document.getElementById("system-view");
     const resetBtn = document.getElementById("reset-filters");
-    if (statusEl) {
-      statusEl.textContent = isFiltered
-        ? `${filtered.length} / ${state.edition.articles.length} affichés`
-        : `${state.edition.articles.length} synthèses`;
-    }
+
+    const isFiltered = state.onlyUnread || state.onlyBookmarks;
     if (resetBtn) resetBtn.hidden = !isFiltered;
 
-    observeReveals();
+    // Show Hero only on "À la une"
+    if (hero) hero.hidden = state.activeTab !== "une";
+
+    stageBody.replaceChildren();
+
+    if (state.activeTab === "system") {
+      stageEyebrow.textContent = "TRANSPARENCE & ARCHIVES";
+      stageTitle.textContent = "Pipeline agentique & éditions précédentes";
+      stageSubtitle.textContent =
+        "Architecture quotidienne 100 % statique sur GitHub Actions + Gemini et accès direct aux jours précédents.";
+      stageTools.hidden = true;
+      stageBody.hidden = true;
+      systemView.hidden = false;
+      return;
+    }
+
+    systemView.hidden = true;
+    stageBody.hidden = false;
+    stageTools.hidden = false;
+
+    const filterList = (items) =>
+      items.filter((a) => {
+        if (state.onlyUnread && isRead(a)) return false;
+        if (state.onlyBookmarks && !isBookmarked(a)) return false;
+        return true;
+      });
+
+    let items = [];
+    if (state.activeTab === "une") {
+      stageEyebrow.textContent = "SÉLECTION DU MATIN";
+      stageTitle.textContent = "5 essentiels pour tout comprendre";
+      stageSubtitle.textContent =
+        "Une synthèse clé par domaine. Cliquez sur une carte pour ouvrir le décryptage complet et son analogie.";
+      items = filterList(getEssentials());
+    } else if (state.activeTab === "all") {
+      stageEyebrow.textContent = "ÉDITION COMPLÈTE";
+      stageTitle.textContent = `Toutes les synthèses (${state.edition.articles.length})`;
+      stageSubtitle.textContent = "L'ensemble des rubriques du jour réunies dans une vue épurée.";
+      items = filterList(state.edition.articles);
+    } else {
+      const meta = CATEGORY_META[state.activeTab];
+      stageEyebrow.textContent = meta.eyebrow;
+      stageTitle.textContent = meta.full;
+      stageSubtitle.textContent = meta.subtitle;
+      items = filterList(state.edition.articles.filter((a) => a.category === state.activeTab));
+    }
+
+    if (!items.length) {
+      const empty = document.createElement("div");
+      empty.className = "empty-state cascade";
+      const h3 = document.createElement("h3");
+      h3.textContent = "Aucun article à afficher ici";
+      const p = document.createElement("p");
+      p.textContent = isFiltered
+        ? "Tous les articles de cette vue sont déjà lus, ou aucun favori n'y est enregistré."
+        : "Aucun contenu disponible dans cette rubrique pour cette édition.";
+      empty.append(h3, p);
+      if (isFiltered) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "btn primary";
+        btn.textContent = "Réinitialiser les filtres";
+        btn.addEventListener("click", resetFilters);
+        empty.append(btn);
+      }
+      stageBody.append(empty);
+      return;
+    }
+
+    if (state.activeTab === "une") {
+      stageBody.append(createSpotlightCard(items[0], items));
+      if (items.length > 1) {
+        const grid = document.createElement("div");
+        grid.className = "grid-two";
+        items.slice(1).forEach((art, idx) => {
+          grid.append(createCleanCard(art, idx + 1, items, true));
+        });
+        stageBody.append(grid);
+      }
+      stageBody.append(createExploreStrip());
+      return;
+    }
+
+    if (state.activeTab === "java") {
+      const list = document.createElement("div");
+      list.className = "java-list";
+      items.forEach((art, idx) => list.append(createJavaRow(art, idx, items)));
+      stageBody.append(list);
+      return;
+    }
+
+    const grid = document.createElement("div");
+    grid.className =
+      state.activeTab === "culture" || items.length === 2 ? "grid-two" : "grid-three";
+    const showCat = state.activeTab === "all";
+    items.forEach((art, idx) => grid.append(createCleanCard(art, idx, items, showCat)));
+    stageBody.append(grid);
   }
 
-  /* Render Edition Masthead + Pipeline Telemetry */
+  /* Switch Tab with Native View Transitions API */
+  function switchTab(tabKey, { scrollToTop = true } = {}) {
+    state.activeTab = tabKey;
+    closeMobileNav();
+
+    const update = () => {
+      document.querySelectorAll(".nav-tab[data-tab]").forEach((btn) => {
+        btn.setAttribute("aria-selected", String(btn.dataset.tab === tabKey));
+      });
+      positionNavGlider();
+      renderStageContent();
+    };
+
+    if (
+      document.startViewTransition &&
+      !matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      const vt = document.startViewTransition(update);
+      vt.finished.finally(() => {
+        if (scrollToTop && tabKey !== "une") {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      });
+    } else {
+      update();
+      if (scrollToTop && tabKey !== "une") {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    }
+  }
+
+  function resetFilters() {
+    state.onlyUnread = false;
+    state.onlyBookmarks = false;
+    document.getElementById("toggle-unread")?.setAttribute("aria-pressed", "false");
+    document.getElementById("toggle-bookmarks")?.setAttribute("aria-pressed", "false");
+    renderStageContent();
+  }
+
+  /* Populate Hero, Quickstart Deck & System Telemetry */
   function renderEdition(edition) {
     state.edition = edition;
     state.activeDate = edition.date;
@@ -763,35 +890,55 @@
     document.title = `Vision · Édition n°${num} (${edition.date_label || edition.date})`;
 
     const stats = edition.pipeline_stats || {};
-    document.getElementById("kpi-count").textContent = String(edition.articles.length);
-    document.getElementById("kpi-scanned").textContent = formatNumber(stats.raw_items_scanned || 0);
-    document.getElementById("kpi-read").textContent = `~${edition.total_read_minutes || 6}`;
-    document.getElementById("kpi-tokens").textContent = formatNumber(stats.total_tokens || 0);
+    const sub = document.getElementById("hero-meta-sub");
+    if (sub) {
+      sub.textContent = `${formatNumber(stats.raw_items_scanned || 0)} sources filtrées · ~${edition.total_read_minutes || 6} min`;
+    }
 
-    // Stand-up 3 points
-    const standupList = document.getElementById("standup-list");
-    standupList.replaceChildren();
-    (edition.standup_brief || []).forEach((item, idx) => {
+    // Clickable Top 3 Quickstart Deck
+    const qsList = document.getElementById("quickstart-list");
+    qsList.replaceChildren();
+    const qsPicks = getQuickstartPicks();
+    qsPicks.forEach((art, idx) => {
       const li = document.createElement("li");
-      const badge = document.createElement("span");
-      badge.className = "standup-num";
-      badge.textContent = `0${idx + 1}`;
-      const span = document.createElement("span");
-      appendFormattedText(span, item);
-      li.append(badge, span);
-      standupList.append(li);
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "quickstart-btn";
+
+      const numEl = document.createElement("span");
+      numEl.className = "quickstart-num";
+      numEl.textContent = `0${idx + 1}`;
+
+      const content = document.createElement("span");
+      content.className = "quickstart-content";
+
+      const cat = document.createElement("span");
+      cat.className = "quickstart-cat";
+      cat.textContent = `${CATEGORY_META[art.category]?.label || art.category} · ${art.read_minutes || 2} min`;
+
+      const title = document.createElement("span");
+      title.className = "quickstart-title";
+      title.textContent = art.title;
+
+      content.append(cat, title);
+
+      const arrow = document.createElement("span");
+      arrow.className = "quickstart-arrow";
+      arrow.setAttribute("aria-hidden", "true");
+      arrow.textContent = "→";
+
+      btn.append(numEl, content, arrow);
+      btn.addEventListener("click", () => openReader(art.id, btn, getEssentials()));
+      li.append(btn);
+      qsList.append(li);
     });
 
-    // Pipeline telemetry table
+    // Pipeline Telemetry Table
     const tbody = document.getElementById("pipeline-table-body");
     tbody.replaceChildren();
-    const stages = stats.stages || [];
-
-    // Deterministic Stage 0 row
     const addRow = (name, model, tokensText, costText, strong) => {
       const tr = document.createElement("tr");
-      const cells = [name, model, tokensText, costText];
-      cells.forEach((val, i) => {
+      [name, model, tokensText, costText].forEach((val, i) => {
         const td = document.createElement("td");
         if (i >= 2) td.className = "num";
         if (strong) {
@@ -817,7 +964,7 @@
       "0,0000 $",
       false
     );
-    stages.forEach((s) => {
+    (stats.stages || []).forEach((s) => {
       addRow(
         s.stage,
         s.model,
@@ -836,17 +983,17 @@
 
     const caption = document.getElementById("pipeline-caption");
     if (caption) {
-      caption.textContent = `Dernière exécution : ${stats.feeds_ok || 0}/${stats.feeds_total || 0} flux collectés (${formatNumber(stats.raw_items_scanned || 0)} items bruts compressés en ${edition.articles.length} synthèses) pour ${formatNumber(stats.total_tokens || 0)} tokens (${formatCostCents(stats.estimated_cost_usd || 0)}).`;
+      caption.textContent = `Dernière exécution : ${stats.feeds_ok || 0}/${stats.feeds_total || 0} flux collectés (${formatNumber(stats.raw_items_scanned || 0)} items bruts → ${edition.articles.length} synthèses) pour ${formatNumber(stats.total_tokens || 0)} tokens (${formatCostCents(stats.estimated_cost_usd || 0)}).`;
     }
 
     updateCategoryCounts();
     updateBookmarkBadge();
     updateProgress();
-    renderArticles();
     renderArchives();
+    renderStageContent();
+    requestAnimationFrame(positionNavGlider);
   }
 
-  /* Archives list & edition selector */
   function renderArchives() {
     const selectWrap = document.getElementById("edition-switcher-wrap");
     const select = document.getElementById("edition-select");
@@ -871,11 +1018,12 @@
 
     if (list) {
       list.replaceChildren();
-      state.archiveIndex.slice(0, 7).forEach((ed) => {
+      state.archiveIndex.slice(0, 14).forEach((ed) => {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "archive-item";
         btn.setAttribute("aria-current", String(ed.date === state.activeDate));
+
         const left = document.createElement("span");
         const title = document.createElement("span");
         title.className = "archive-item__title";
@@ -887,13 +1035,13 @@
 
         const tag = document.createElement("span");
         tag.className = ed.date === state.activeDate ? "tag accent" : "tag";
-        tag.textContent = ed.date === state.activeDate ? "Affichée" : "Ouvrir";
+        tag.textContent = ed.date === state.activeDate ? "Affichée" : "Charger";
         btn.append(left, tag);
 
         btn.addEventListener("click", () => {
           if (ed.date !== state.activeDate) {
             loadEditionByFile(ed.file);
-            window.scrollTo({ top: 0, behavior: "smooth" });
+            switchTab("une");
           }
         });
         list.append(btn);
@@ -901,7 +1049,7 @@
     }
   }
 
-  /* Article Reader Dialog */
+  /* Article Reader Modal */
   const readerDialog = document.getElementById("reader-dialog");
 
   function syncReaderButtons(article) {
@@ -914,18 +1062,30 @@
     readBtn.textContent = read ? "✓ Lu" : "✓ Marquer lu";
 
     bmBtn.setAttribute("aria-pressed", String(saved));
-    bmBtn.textContent = saved ? "★ Enregistré" : "☆ Favori";
+    bmBtn.textContent = saved ? "★ Favori" : "☆ Favori";
   }
 
-  function populateReader(article) {
+  function populateReader(article, direction) {
     state.openArticleId = article.id;
+
+    const body = document.getElementById("reader-body");
+    body.classList.remove("anim-next", "anim-prev");
+    if (direction) {
+      void body.offsetWidth;
+      body.classList.add(direction > 0 ? "anim-next" : "anim-prev");
+    }
 
     document.getElementById("reader-cat").textContent =
       CATEGORY_META[article.category]?.full || article.category;
 
-    const imp = document.getElementById("reader-impact");
-    imp.className = impactClass(article.impact);
-    imp.textContent = `Impact : ${article.impact}`;
+    const queue = state.readerQueue.length ? state.readerQueue : state.edition.articles;
+    const idx = queue.findIndex((a) => a.id === article.id);
+    const stepEl = document.getElementById("reader-step-counter");
+    const progBar = document.getElementById("reader-progress-bar");
+    if (idx !== -1) {
+      stepEl.textContent = `${idx + 1} / ${queue.length}`;
+      progBar.style.width = `${Math.round(((idx + 1) / queue.length) * 100)}%`;
+    }
 
     const rel = document.getElementById("reader-release");
     if (article.category === "culture" && article.release_fr) {
@@ -935,17 +1095,14 @@
       rel.hidden = true;
     }
 
-    const srcLink = document.getElementById("reader-source-link");
-    srcLink.href = article.source_url || "#";
-
+    document.getElementById("reader-source-link").href = article.source_url || "#";
     document.getElementById("reader-title").textContent = article.title;
 
-    const meta = document.getElementById("reader-meta");
-    meta.textContent = [
+    document.getElementById("reader-meta").textContent = [
       article.source,
       formatShortDate(article.published_at),
       `~${article.read_minutes || 2} min de lecture`,
-      article.universe ? `Univers : ${article.universe}` : "",
+      article.impact ? `Impact : ${article.impact}` : "",
     ]
       .filter(Boolean)
       .join(" · ");
@@ -976,9 +1133,7 @@
     if (article.analogy) {
       anBox.hidden = false;
       anLabel.textContent =
-        article.category === "culture"
-          ? "Repère · Si vous aimez…"
-          : "L'analogie pour comprendre en un éclair";
+        article.category === "culture" ? "Repère · Si vous aimez…" : "L'analogie";
       appendFormattedText(anText, article.analogy);
     } else {
       anBox.hidden = true;
@@ -992,9 +1147,7 @@
     if (cleanTk) {
       tkBox.hidden = false;
       tkLabel.textContent =
-        article.category === "culture"
-          ? "Pourquoi le mettre sur votre radar"
-          : "À retenir / Impact concret";
+        article.category === "culture" ? "Pourquoi le surveiller" : "À retenir";
       appendFormattedText(tkText, cleanTk);
     } else {
       tkBox.hidden = true;
@@ -1002,52 +1155,40 @@
 
     syncReaderButtons(article);
 
-    // Previous / Next navigation within currently visible articles
-    const list = state.visibleArticles.length
-      ? state.visibleArticles
-      : state.edition?.articles || [];
-    const idx = list.findIndex((a) => a.id === article.id);
-    const prevBtn = document.getElementById("reader-prev");
-    const nextBtn = document.getElementById("reader-next");
-    prevBtn.disabled = idx <= 0;
-    nextBtn.disabled = idx === -1 || idx >= list.length - 1;
-
+    document.getElementById("reader-prev").disabled = idx <= 0;
+    document.getElementById("reader-next").disabled = idx === -1 || idx >= queue.length - 1;
     readerDialog.scrollTop = 0;
   }
 
-  function openReader(articleId, triggerEl) {
+  function openReader(articleId, triggerEl, customQueue) {
     if (!state.edition) return;
     const article = state.edition.articles.find((a) => a.id === articleId);
     if (!article) return;
 
     state.lastFocused = triggerEl || document.activeElement;
-    populateReader(article);
+    state.readerQueue = customQueue?.length ? customQueue : state.edition.articles;
+    populateReader(article, 0);
 
-    if (!readerDialog.open) {
-      readerDialog.showModal();
-    }
-    // Automatically mark as read once opened
-    if (!isRead(article)) {
-      toggleRead(article, true);
-    }
+    if (!readerDialog.open) readerDialog.showModal();
+    if (!isRead(article)) toggleRead(article, true);
   }
 
   function stepReader(delta) {
-    const list = state.visibleArticles.length
-      ? state.visibleArticles
-      : state.edition?.articles || [];
-    const idx = list.findIndex((a) => a.id === state.openArticleId);
-    const next = list[idx + delta];
+    const queue = state.readerQueue.length ? state.readerQueue : state.edition?.articles || [];
+    const idx = queue.findIndex((a) => a.id === state.openArticleId);
+    const next = queue[idx + delta];
     if (next) {
-      populateReader(next);
+      populateReader(next, delta);
       if (!isRead(next)) toggleRead(next, true);
     }
   }
 
   function initReader() {
-    attachDialogFallback(readerDialog);
+    enhanceDialog(readerDialog);
 
-    document.getElementById("reader-close")?.addEventListener("click", () => readerDialog.close());
+    document
+      .getElementById("reader-close")
+      ?.addEventListener("click", () => closeTopLayer(readerDialog));
     document.getElementById("reader-prev")?.addEventListener("click", () => stepReader(-1));
     document.getElementById("reader-next")?.addEventListener("click", () => stepReader(1));
 
@@ -1093,7 +1234,7 @@
     const closeBtn = document.getElementById("search-close");
     let returnFocus = null;
 
-    attachDialogFallback(dialog);
+    enhanceDialog(dialog);
 
     function renderResults(query) {
       results.replaceChildren();
@@ -1127,7 +1268,7 @@
         return;
       }
 
-      matches.slice(0, 12).forEach((art) => {
+      matches.slice(0, 10).forEach((art) => {
         const li = document.createElement("li");
         const btn = document.createElement("button");
         btn.type = "button";
@@ -1140,8 +1281,8 @@
 
         btn.append(strong, small);
         btn.addEventListener("click", () => {
-          dialog.close();
-          openReader(art.id, openBtn);
+          closeTopLayer(dialog);
+          openReader(art.id, openBtn, state.edition.articles);
         });
         li.append(btn);
         results.append(li);
@@ -1157,12 +1298,12 @@
     }
 
     openBtn?.addEventListener("click", openSearch);
-    closeBtn?.addEventListener("click", () => dialog.close());
+    closeBtn?.addEventListener("click", () => closeTopLayer(dialog));
     input?.addEventListener("input", () => renderResults(input.value));
     input?.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
         e.preventDefault();
-        dialog.close();
+        closeTopLayer(dialog);
       }
     });
     dialog?.addEventListener("close", () => {
@@ -1172,7 +1313,7 @@
     document.addEventListener("keydown", (e) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
-        if (dialog.open) dialog.close();
+        if (dialog.open) closeTopLayer(dialog);
         else openSearch();
       } else if (
         e.key === "/" &&
@@ -1186,61 +1327,56 @@
     });
   }
 
-  /* Filters & Quick Actions */
-  function initFilters() {
-    const catGroup = document.getElementById("category-filters");
+  /* Bind Navigation & Actions */
+  function initControls() {
+    document.getElementById("nav")?.addEventListener("click", (e) => {
+      const tab = e.target.closest(".nav-tab[data-tab]");
+      if (tab) switchTab(tab.dataset.tab);
+    });
+
+    document.getElementById("brand-home")?.addEventListener("click", () => {
+      switchTab("une");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("footer-system-btn")?.addEventListener("click", () => {
+      switchTab("system");
+    });
+
+    document.getElementById("start-briefing-btn")?.addEventListener("click", (e) => {
+      const essentials = getEssentials();
+      const first = essentials.find((a) => !isRead(a)) || essentials[0];
+      if (first) openReader(first.id, e.currentTarget, essentials);
+    });
+
+    document.getElementById("view-all-btn")?.addEventListener("click", () => {
+      switchTab("all");
+    });
+
     const unreadBtn = document.getElementById("toggle-unread");
     const bmBtn = document.getElementById("toggle-bookmarks");
-    const resetBtn = document.getElementById("reset-filters");
-    const emptyResetBtn = document.getElementById("empty-reset-btn");
-
-    function resetAll() {
-      state.filterCat = "all";
-      state.onlyUnread = false;
-      state.onlyBookmarks = false;
-      catGroup.querySelectorAll(".pill").forEach((p) => {
-        p.setAttribute("aria-pressed", String(p.dataset.cat === "all"));
-      });
-      unreadBtn.setAttribute("aria-pressed", "false");
-      bmBtn.setAttribute("aria-pressed", "false");
-      renderArticles();
-    }
-
-    catGroup?.addEventListener("click", (e) => {
-      const pill = e.target.closest(".pill[data-cat]");
-      if (!pill) return;
-      state.filterCat = pill.dataset.cat;
-      catGroup.querySelectorAll(".pill").forEach((p) => {
-        p.setAttribute("aria-pressed", String(p === pill));
-      });
-      renderArticles();
-    });
 
     unreadBtn?.addEventListener("click", () => {
       state.onlyUnread = !state.onlyUnread;
       unreadBtn.setAttribute("aria-pressed", String(state.onlyUnread));
-      renderArticles();
+      renderStageContent();
     });
 
     bmBtn?.addEventListener("click", () => {
       state.onlyBookmarks = !state.onlyBookmarks;
       bmBtn.setAttribute("aria-pressed", String(state.onlyBookmarks));
-      renderArticles();
+      renderStageContent();
     });
 
-    resetBtn?.addEventListener("click", resetAll);
-    emptyResetBtn?.addEventListener("click", resetAll);
-
-    document.getElementById("open-first-unread")?.addEventListener("click", (e) => {
-      if (!state.edition) return;
-      const target =
-        state.edition.articles.find((a) => !isRead(a)) || state.edition.articles[0];
-      if (target) openReader(target.id, e.currentTarget);
-    });
+    document.getElementById("reset-filters")?.addEventListener("click", resetFilters);
 
     document.getElementById("edition-select")?.addEventListener("change", (e) => {
       const found = state.archiveIndex.find((ed) => ed.date === e.target.value);
       if (found) loadEditionByFile(found.file);
+    });
+
+    window.addEventListener("resize", () => requestAnimationFrame(positionNavGlider), {
+      passive: true,
     });
   }
 
@@ -1267,9 +1403,10 @@
     initTheme();
     initMobileNav();
     initScrollRail();
+    initCardSpotlight();
     initReader();
     initSearch();
-    initFilters();
+    initControls();
 
     document.getElementById("retry-load")?.addEventListener("click", () => {
       loadEditionByFile("data/latest.json");
@@ -1292,7 +1429,7 @@
       if (errBox) {
         errBox.hidden = false;
         document.getElementById("global-error-msg").textContent =
-          `Erreur lors du chargement des données statiques (${err.message}). Si vous ouvrez index.html en file://, lancez un serveur local : python3 -m http.server -d docs 8080.`;
+          `Erreur lors du chargement des données statiques (${err.message}).`;
       }
     }
   }

@@ -18,7 +18,7 @@
       ]
     },
     "java": {
-      "label": "Écosystème Java",
+      "label": "Java",
       "short_label": "Java",
       "group": "tech",
       "target_count": 3,
@@ -33,8 +33,8 @@
       ]
     },
     "tech-lead": {
-      "label": "Radar Tech Lead",
-      "short_label": "Tech Lead",
+      "label": "Ingénierie",
+      "short_label": "Ingénierie",
       "group": "tech",
       "target_count": 3,
       "max_candidates": 20,

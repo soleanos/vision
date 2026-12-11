@@ -140,7 +140,7 @@
       "takeaway": "Une avancée majeure pour le déploiement sur conteneurs Kubernetes, promettant de réduire le gaspillage de RAM sans compromettre les latences.",
       "tags": [
         "ZGC",
-        "JVM"
+        "Java"
       ],
       "impact": "Fort",
       "source": "InfoQ Java",
@@ -496,7 +496,7 @@
       },
       {
         "stage": "3a · Rédacteur Tech",
-        "role": "Vulgarisation IA, Java & Tech Lead avec analogies concrètes",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
         "model": "gemini-flash-latest",
         "prompt_tokens": 3701,
         "completion_tokens": 4861,
@@ -516,7 +516,7 @@
       },
       {
         "stage": "4 · Rédacteur en Chef",
-        "role": "Titre de Une, chapeau exécutif et 3 points clés avant le stand-up",
+        "role": "Titre de Une, chapeau exécutif et 3 points clés à lire en premier",
         "model": "gemini-flash-lite-latest",
         "prompt_tokens": 1528,
         "completion_tokens": 191,
