@@ -1,0 +1,86 @@
+{
+  "categories": {
+    "ia": {
+      "label": "Intelligence Artificielle",
+      "short_label": "IA",
+      "group": "tech",
+      "target_count": 4,
+      "max_candidates": 22,
+      "max_age_days": 5,
+      "feeds": [
+        { "name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/" },
+        { "name": "Google AI", "url": "https://blog.google/technology/ai/rss/" },
+        { "name": "DeepMind", "url": "https://deepmind.google/blog/rss.xml" },
+        { "name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml" },
+        { "name": "OpenAI", "url": "https://openai.com/news/rss.xml" },
+        { "name": "MIT Tech Review AI", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed" },
+        { "name": "The Decoder", "url": "https://the-decoder.com/feed/" }
+      ]
+    },
+    "java": {
+      "label": "Écosystème Java",
+      "short_label": "Java",
+      "group": "tech",
+      "target_count": 3,
+      "max_candidates": 18,
+      "max_age_days": 14,
+      "feeds": [
+        { "name": "Inside.java", "url": "https://inside.java/feed.xml" },
+        { "name": "Spring Blog", "url": "https://spring.io/blog.atom" },
+        { "name": "InfoQ Java", "url": "https://feed.infoq.com/java/news/" },
+        { "name": "Foojay.io", "url": "https://foojay.io/feed/" },
+        { "name": "Baeldung", "url": "https://feeds.feedblitz.com/baeldung" }
+      ]
+    },
+    "tech-lead": {
+      "label": "Radar Tech Lead",
+      "short_label": "Tech Lead",
+      "group": "tech",
+      "target_count": 3,
+      "max_candidates": 20,
+      "max_age_days": 7,
+      "feeds": [
+        { "name": "InfoQ Architecture", "url": "https://feed.infoq.com/architecture-design/" },
+        { "name": "Martin Fowler", "url": "https://martinfowler.com/feed.atom" },
+        { "name": "Cloudflare Blog", "url": "https://blog.cloudflare.com/rss/" },
+        { "name": "GitHub Engineering", "url": "https://github.blog/engineering/feed/" },
+        { "name": "Stripe Blog", "url": "https://stripe.com/blog/feed.rss" },
+        { "name": "LeadDev", "url": "https://leaddev.com/rss.xml" },
+        { "name": "Hacker News", "url": "https://hnrss.org/frontpage?points=150" }
+      ]
+    },
+    "finance": {
+      "label": "Monde Financier",
+      "short_label": "Finance",
+      "group": "finance",
+      "target_count": 3,
+      "max_candidates": 20,
+      "max_age_days": 4,
+      "feeds": [
+        { "name": "Le Monde Économie", "url": "https://www.lemonde.fr/economie/rss_full.xml" },
+        { "name": "BFM Bourse", "url": "https://www.tradingsat.com/rssbourse.xml" },
+        { "name": "Financial Times Tech", "url": "https://www.ft.com/technology?format=rss" },
+        { "name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories" },
+        { "name": "CNBC Finance", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664" },
+        { "name": "TechCrunch Venture", "url": "https://techcrunch.com/category/venture/feed/" }
+      ]
+    },
+    "culture": {
+      "label": "Sorties France · Fantasy, Animés & Cinéma",
+      "short_label": "Sorties FR",
+      "group": "culture",
+      "target_count": 4,
+      "max_candidates": 24,
+      "max_age_days": 14,
+      "feeds": [
+        { "name": "Elbakin.net", "url": "https://www.elbakin.net/rss/" },
+        { "name": "La Gazette du Sorcier", "url": "https://www.gazette-du-sorcier.com/feed/" },
+        { "name": "Crunchyroll News FR", "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/fr-FR/rss" },
+        { "name": "Adala News", "url": "https://adala-news.fr/feed/" },
+        { "name": "AlloCiné", "url": "https://www.allocine.fr/rss/news.xml" },
+        { "name": "Écran Large", "url": "https://www.ecranlarge.com/feed" },
+        { "name": "MyAnimeList News", "url": "https://myanimelist.net/rss/news.xml" }
+      ]
+    }
+  }
+}

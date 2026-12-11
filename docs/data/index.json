@@ -1,0 +1,15 @@
+{
+  "updated_at": "2026-12-11T15:24:29Z",
+  "latest": "2026-12-11",
+  "editions": [
+    {
+      "date": "2026-12-11",
+      "date_label": "Vendredi 11 décembre 2026",
+      "edition_number": 1,
+      "headline": "IA sous haute surveillance, évolutions Java et standardisation",
+      "article_count": 17,
+      "read_minutes": 14,
+      "file": "data/editions/2026-12-11.json"
+    }
+  ]
+}

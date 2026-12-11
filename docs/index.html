@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("vision-theme");
+        var meta = document.querySelector('meta[name="color-scheme"]');
+        if (saved === "dark" || saved === "light") {
+          if (meta) meta.content = saved;
+          document.documentElement.dataset.theme = saved;
+        } else {
+          if (meta) meta.content = "light dark";
+          document.documentElement.dataset.theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="description" content="Vision — Briefing quotidien automatisé pour Tech Lead : IA, Java, architecture, monde financier et sorties culturelles en France (fantasy, Harry Potter, animés).">
+  <title>Vision · Briefing quotidien Tech Lead, Finance &amp; Sorties FR</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/components.css">
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <div class="scroll-rail" aria-hidden="true"><span class="scroll-rail__bar" id="scroll-bar"></span></div>
+  <a class="skip" href="#main">Aller au briefing du jour</a>
+
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#top" aria-label="Vision — Retour en haut de l'édition">
+        <span class="brand-mark" aria-hidden="true">VI</span>
+        <span>
+          Vision
+          <span class="brand-sub">VEILLE TECH LEAD · QUOTIDIEN</span>
+        </span>
+      </a>
+
+      <nav id="nav" class="nav" aria-label="Navigation principale">
+        <a href="#section-tech">Tech</a>
+        <a href="#section-ia">IA</a>
+        <a href="#section-java">Java</a>
+        <a href="#section-tech-lead">Tech Lead</a>
+        <a href="#section-finance">Finance</a>
+        <a href="#section-culture">Sorties FR</a>
+        <a href="#section-pipeline">Pipeline</a>
+      </nav>
+
+      <div class="controls">
+        <button type="button" class="search-trigger" id="open-search" aria-label="Rechercher dans l'édition (Ctrl+K)">
+          <span class="search-trigger__icon" aria-hidden="true">⌕</span>
+          <span class="search-trigger__label">Rechercher</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Changer de thème">◐</button>
+        <button type="button" class="icon-btn mobile-toggle" id="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Masthead — Atlas × Blueprint -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="enter">
+          <div class="edition-meta-bar">
+            <span class="eyebrow" id="edition-eyebrow" style="margin:0">ÉDITION N°001 · CHARGEMENT</span>
+            <label class="edition-select-wrap" id="edition-switcher-wrap" hidden>
+              <span class="sr-only">Choisir une édition archivée</span>
+              <select id="edition-select" class="edition-select" aria-label="Sélectionner une édition"></select>
+            </label>
+          </div>
+
+          <h1 id="hero-headline">L'essentiel du jour, clair et sans bruit.</h1>
+          <p class="lead" id="hero-lead">Briefing quotidien vulgarisé pour garder une longueur d'avance en IA, Java, ingénierie, finance et sorties culturelles en France.</p>
+
+          <div class="actions">
+            <a class="btn primary" href="#section-tech" id="start-reading-btn">Commencer le briefing →</a>
+            <button type="button" class="btn" id="open-first-unread">Ouvrir le premier non lu</button>
+            <a class="btn ghost" href="#section-pipeline">Coût &amp; architecture</a>
+          </div>
+
+          <div class="hero-kpis" id="hero-kpis" aria-label="Métriques de l'édition">
+            <span><strong id="kpi-count">—</strong> synthèses retenues</span>
+            <span><strong id="kpi-scanned">—</strong> articles filtrés</span>
+            <span><strong id="kpi-read">—</strong> min de lecture rapide</span>
+            <span><strong id="kpi-tokens">—</strong> tokens Gemini</span>
+          </div>
+        </div>
+
+        <aside class="brief-panel enter delay" aria-labelledby="standup-title">
+          <div class="brief-panel__bar">
+            <span id="standup-title">3 POINTS AVANT LE STAND-UP</span>
+            <span id="brief-date-code">FIG. 01</span>
+          </div>
+          <div class="brief-panel__body">
+            <ol class="standup-list" id="standup-list">
+              <li><span class="standup-num">01</span><span>Chargement de la synthèse du jour…</span></li>
+            </ol>
+          </div>
+          <div class="brief-panel__foot">
+            <div class="brief-progress-row">
+              <span>PROGRESSION DE LECTURE</span>
+              <span id="read-progress-label">0 / 0 lus</span>
+            </div>
+            <div class="progress" role="progressbar" id="read-progressbar" aria-label="Articles lus dans cette édition" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <span id="read-progress-fill" style="width: 0%"></span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Sticky Filter Ribbon -->
+    <div class="filter-bar" role="region" aria-label="Filtres de l'édition">
+      <div class="wrap filter-bar__inner">
+        <div class="filter-pills" id="category-filters" role="group" aria-label="Filtrer par rubrique">
+          <button type="button" class="pill" data-cat="all" aria-pressed="true">Tout <span class="pill__count" data-count="all">0</span></button>
+          <button type="button" class="pill" data-cat="ia" aria-pressed="false">IA <span class="pill__count" data-count="ia">0</span></button>
+          <button type="button" class="pill" data-cat="java" aria-pressed="false">Java <span class="pill__count" data-count="java">0</span></button>
+          <button type="button" class="pill" data-cat="tech-lead" aria-pressed="false">Tech Lead <span class="pill__count" data-count="tech-lead">0</span></button>
+          <button type="button" class="pill" data-cat="finance" aria-pressed="false">Finance <span class="pill__count" data-count="finance">0</span></button>
+          <button type="button" class="pill" data-cat="culture" aria-pressed="false">Sorties FR <span class="pill__count" data-count="culture">0</span></button>
+        </div>
+
+        <div class="filter-tools">
+          <button type="button" class="btn small" id="toggle-unread" aria-pressed="false">Non lus</button>
+          <button type="button" class="btn small" id="toggle-bookmarks" aria-pressed="false"><span>Favoris (<span id="bookmark-count">0</span>)</span></button>
+          <span class="filter-status" id="filter-status" role="status" aria-live="polite"></span>
+          <button type="button" class="btn small ghost" id="reset-filters" hidden>Réinitialiser</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <!-- Error / Empty Banners -->
+      <div id="global-error" class="empty-state" style="margin-block: 32px" hidden>
+        <h3>Impossible de charger l'édition</h3>
+        <p id="global-error-msg">Vérifiez votre connexion ou rechargez la page.</p>
+        <button type="button" class="btn primary" id="retry-load">Réessayer</button>
+      </div>
+
+      <div id="filter-empty" class="empty-state" style="margin-block: 36px" hidden>
+        <h3>Aucun article ne correspond à ces filtres</h3>
+        <p>Vous avez peut-être déjà tout lu dans cette rubrique, ou aucun favori n'est enregistré ici.</p>
+        <button type="button" class="btn primary" id="empty-reset-btn">Afficher toute l'édition</button>
+      </div>
+
+      <!-- SECTION 01 : TECH (IA + JAVA + RADAR TECH LEAD) -->
+      <section class="section" id="section-tech">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">01 / VEILLE TECHNIQUE</span>
+            <h2>L'essentiel pour un Tech Lead</h2>
+          </div>
+          <p>Vulgarisé avec des analogies concrètes, pensé pour comprendre vite le mécanisme, l'arbitrage et l'impact réel sur une équipe ou une mise en production.</p>
+        </div>
+
+        <!-- 01.A — Intelligence Artificielle -->
+        <div id="section-ia" data-cat-block="ia">
+          <div class="section-divider-label"><span>01.A · Intelligence Artificielle</span></div>
+          <div class="ia-layout" id="list-ia"></div>
+        </div>
+
+        <!-- 01.B — Écosystème Java -->
+        <div id="section-java" data-cat-block="java">
+          <div class="section-divider-label"><span>01.B · Écosystème Java &amp; JVM</span></div>
+          <div class="java-list" id="list-java"></div>
+        </div>
+
+        <!-- 01.C — Radar Tech Lead (Architecture, Infra, Perf, Sécurité) -->
+        <div id="section-tech-lead" data-cat-block="tech-lead">
+          <div class="section-divider-label"><span>01.C · Radar Tech Lead (Architecture, Perf &amp; Ingénierie)</span></div>
+          <div class="grid-three" id="list-tech-lead"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 02 : MONDE FINANCIER -->
+      <section class="section" id="section-finance" data-cat-block="finance">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">02 / MONDE FINANCIER</span>
+            <h2>Marchés, macroéconomie &amp; capitaux tech</h2>
+          </div>
+          <p>Les mouvements financiers et industriels expliqués simplement, sans jargon bancaire opaque, avec ce qu'ils changent concrètement.</p>
+        </div>
+        <div class="finance-grid" id="list-finance"></div>
+      </section>
+
+      <!-- SECTION 03 : SORTIES CULTURELLES EN FRANCE -->
+      <section class="section" id="section-culture" data-cat-block="culture">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">03 / SORTIES FRANCE · RADAR CULTURE</span>
+            <h2>Films, livres &amp; animés à surveiller</h2>
+          </div>
+          <p>Sélection ciblée sur la fantasy, l'univers Harry Potter, les animés, romans SFFF et sorties cinéma à venir en France — garantie sans spoiler.</p>
+        </div>
+        <div class="culture-grid" id="list-culture"></div>
+      </section>
+
+      <!-- SECTION 04 : ARCHITECTURE PIPELINE & ARCHIVES -->
+      <section class="section" id="section-pipeline">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">04 / ARCHITECTURE &amp; SOBRIÉTÉ</span>
+            <h2>Pipeline agentique quotidien &amp; budget tokens</h2>
+          </div>
+          <p>Zéro backend : GitHub Actions exécute chaque matin un pipeline Python + Gemini à 4 étages, choisit le bon modèle pour chaque tâche et publie des fichiers JSON statiques sur GitHub Pages.</p>
+        </div>
+
+        <div class="pipeline-grid">
+          <figure class="diagram reveal">
+            <div class="diagram-bar">
+              <span>PIPELINE AGENTIQUE MULTI-MODÈLES</span>
+              <span>CRON 05:30 UTC</span>
+            </div>
+            <svg viewBox="0 0 560 250" role="img" aria-label="Architecture du pipeline en 4 étages : collecte RSS à 0 token, triage par Gemini Flash-Lite, enrichissement sélectif à 0 token, rédaction par Gemini Flash, synthèse par Gemini Flash-Lite et publication statique GitHub Pages.">
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--accent)"/>
+                </marker>
+              </defs>
+              <!-- Background blueprint subtle tracks -->
+              <g stroke="var(--line)" stroke-dasharray="3 4" fill="none">
+                <line x1="20" y1="125" x2="540" y2="125"/>
+              </g>
+              <!-- Row 1: Stage 0 -> Stage 1 -> Stage 2 -->
+              <g fill="var(--bg2)" stroke="var(--line)">
+                <rect x="20" y="26" width="152" height="72" rx="8"/>
+                <rect x="204" y="26" width="152" height="72" rx="8" stroke="var(--accent)"/>
+                <rect x="388" y="26" width="152" height="72" rx="8"/>
+              </g>
+              <g font-family="JetBrains Mono, monospace" font-size="10" fill="var(--accent)">
+                <text x="34" y="47">00 · COLLECTE RSS</text>
+                <text x="218" y="47">01 · CURATEUR</text>
+                <text x="402" y="47">02 · ENRICHISSEUR</text>
+              </g>
+              <g font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="var(--text)">
+                <text x="32" y="67">32 flux · Dédoublonnés</text>
+                <text x="218" y="67">Tri &amp; filtrage bruit</text>
+                <text x="402" y="67">Extraits ciblés (×17)</text>
+              </g>
+              <g font-family="JetBrains Mono, monospace" font-size="10" fill="var(--muted)">
+                <text x="34" y="86">Python · 0 token</text>
+                <text x="218" y="86">Gemini Flash-Lite</text>
+                <text x="402" y="86">Python · 0 token</text>
+              </g>
+
+              <!-- Arrows Row 1 -->
+              <path d="M172 62 H199" stroke="var(--accent)" stroke-width="1.5" marker-end="url(#arrow)"/>
+              <path d="M356 62 H383" stroke="var(--accent)" stroke-width="1.5" marker-end="url(#arrow)"/>
+              <!-- Connector Row 1 -> Row 2 -->
+              <path d="M464 98 V125 H96 V147" fill="none" stroke="var(--accent)" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+              <!-- Row 2: Stage 3 -> Stage 4 -> GitHub Pages -->
+              <g fill="var(--panel)" stroke="var(--line)">
+                <rect x="20" y="152" width="152" height="72" rx="8" stroke="var(--accent)"/>
+                <rect x="204" y="152" width="152" height="72" rx="8" stroke="var(--accent)"/>
+                <rect x="388" y="152" width="152" height="72" rx="8" fill="var(--accent-soft)" stroke="var(--accent)"/>
+              </g>
+              <g font-family="JetBrains Mono, monospace" font-size="10" fill="var(--accent)">
+                <text x="34" y="173">03 · RÉDACTEURS</text>
+                <text x="218" y="173">04 · CHEF D'ÉDITION</text>
+                <text x="402" y="173">05 · PUBLICATION</text>
+              </g>
+              <g font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="var(--text)">
+                <text x="34" y="193">2 lots JSON structurés</text>
+                <text x="218" y="193">Une &amp; Top 3 stand-up</text>
+                <text x="402" y="193">JSON → GitHub Pages</text>
+              </g>
+              <g font-family="JetBrains Mono, monospace" font-size="10" fill="var(--muted)">
+                <text x="34" y="212">Gemini Flash</text>
+                <text x="218" y="212">Gemini Flash-Lite</text>
+                <text x="402" y="212">Statique · 0 serveur</text>
+              </g>
+
+              <path d="M172 188 H199" stroke="var(--accent)" stroke-width="1.5" marker-end="url(#arrow)"/>
+              <path d="M356 188 H383" stroke="var(--accent)" stroke-width="1.5" marker-end="url(#arrow)"/>
+            </svg>
+            <figcaption id="pipeline-caption">Seuls les articles retenus sont enrichis et envoyés au modèle rédacteur, limitant la facture quotidienne à quelques centimes.</figcaption>
+          </figure>
+
+          <div style="display:grid; gap:18px">
+            <div class="table-wrap reveal">
+              <table aria-label="Consommation réelle en tokens Gemini de cette édition">
+                <thead>
+                  <tr>
+                    <th>Étage agentique</th>
+                    <th>Modèle</th>
+                    <th class="num">Tokens</th>
+                    <th class="num">Coût est.</th>
+                  </tr>
+                </thead>
+                <tbody id="pipeline-table-body">
+                  <tr><td colspan="4" class="muted">Chargement des statistiques réelles…</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="reveal" id="archives-block">
+              <div class="section-divider-label" style="margin-top:4px"><span>Archives récentes</span></div>
+              <div class="archive-list" id="archive-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span><strong>VISION</strong> · Veille quotidienne automatisée · Design System ADS 1.0 (Atlas × Blueprint)</span>
+      <span>
+        <a href="https://github.com/soleanos/vision" target="_blank" rel="noopener noreferrer">Dépôt GitHub ↗</a> ·
+        <a href="https://github.com/soleanos/vision/actions" target="_blank" rel="noopener noreferrer">Pipeline Actions ↗</a> ·
+        <a href="#top">Haut de page ↑</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Article Reader Modal (Native <dialog closedby="any"> + JS fallback) -->
+  <dialog id="reader-dialog" closedby="any" aria-labelledby="reader-title">
+    <div class="reader-head">
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap">
+        <span class="tag accent" id="reader-cat">IA</span>
+        <span class="tag" id="reader-impact">Impact</span>
+        <span class="release-pill" id="reader-release" hidden></span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px">
+        <a class="btn small" id="reader-source-link" href="#" target="_blank" rel="noopener noreferrer">Source originale ↗</a>
+        <button type="button" class="btn small" id="reader-close" aria-label="Fermer l'article">Fermer</button>
+      </div>
+    </div>
+
+    <div class="reader-body">
+      <h2 id="reader-title">Titre de l'article</h2>
+      <div class="reader-meta" id="reader-meta"></div>
+
+      <div class="reader-tldr">
+        <h3>En 30 secondes</h3>
+        <ul class="tldr-mini" id="reader-tldr"></ul>
+      </div>
+
+      <div class="reader-prose" id="reader-explanation"></div>
+
+      <div class="notice reader-block" id="reader-analogy-box">
+        <strong id="reader-analogy-label">L'analogie Tech Lead</strong>
+        <span id="reader-analogy"></span>
+      </div>
+
+      <div class="takeaway-strip reader-block" id="reader-takeaway-box">
+        <b id="reader-takeaway-label">Ce que ça change concrètement</b>
+        <span id="reader-takeaway"></span>
+      </div>
+    </div>
+
+    <div class="reader-foot">
+      <div style="display:flex; gap:8px; flex-wrap:wrap">
+        <button type="button" class="btn small" id="reader-mark-read" aria-pressed="false">✓ Marquer lu</button>
+        <button type="button" class="btn small" id="reader-bookmark" aria-pressed="false">☆ Favori</button>
+        <button type="button" class="btn small" id="reader-copy">Copier le résumé</button>
+      </div>
+      <div style="display:flex; gap:8px">
+        <button type="button" class="btn small" id="reader-prev">← Précédent</button>
+        <button type="button" class="btn small primary" id="reader-next">Suivant →</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Search Command Dialog -->
+  <dialog id="search-dialog" class="search-dialog" closedby="any" aria-labelledby="search-dialog-title">
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px">
+      <h2 id="search-dialog-title" style="font-size:20px; margin:0">Rechercher dans l'édition</h2>
+      <button type="button" class="btn small" id="search-close">Fermer</button>
+    </div>
+    <label for="search-input" class="sr-only">Mots-clés, technologie, film, livre ou source</label>
+    <input type="search" id="search-input" class="search-input" placeholder="Ex : JDK 28, Anthropic, Harry Potter, ZGC, Bourse…" autocomplete="off">
+    <ul id="search-results" class="search-results" aria-label="Résultats de recherche"></ul>
+  </dialog>
+</body>
+</html>

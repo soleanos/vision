@@ -1,0 +1,126 @@
+/* Anthony Design System (ADS 1.0 — Atlas × Blueprint) · Tokens for Vision */
+:root {
+  color-scheme: light dark;
+  --bg: #F3F8FC;
+  --bg2: #E8F1F8;
+  --panel: #F8FBFF;
+  --panel2: #E0EDF5;
+  --text: #153047;
+  --muted: #456276;
+  --dim: #526D80;
+  --line: #B8CEDD;
+  --line-strong: #7998AD;
+  --accent: #006E82;
+  --accent-hover: #00596B;
+  --accent2: #226582;
+  --on-accent: #FFFFFF;
+  --accent-soft: #D9EBF1;
+  --code: #102639;
+  --code-text: #E1F3FC;
+  --success: #126345;
+  --warn: #84500B;
+  --danger: #A12840;
+  --success-soft: #DDEFE6;
+  --warn-soft: #FAEBCD;
+  --danger-soft: #F9E3E8;
+
+  --font-display: "Plus Jakarta Sans", Inter, system-ui, -apple-system, sans-serif;
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --max-content: 1240px;
+  --header-height: 68px;
+  --sidebar-width: 244px;
+
+  --radius-sm: 6px;
+  --radius-control: 9px;
+  --radius-card: 12px;
+  --radius-diagram: 14px;
+
+  --motion-fast: 160ms;
+  --motion-normal: 240ms;
+  --motion-reveal: 520ms;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+
+  --shadow-sm: 0 5px 15px #15304709;
+  --shadow: 0 12px 32px -8px #15304718;
+  --blueprint-grid: color-mix(in srgb, var(--line) 32%, transparent);
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+/* Midnight blue dark theme (never pure black, never purple) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #081A29;
+    --bg2: #102639;
+    --panel: #0D2132;
+    --panel2: #17344A;
+    --text: #E1F3FC;
+    --muted: #A1BCCD;
+    --dim: #91ADBF;
+    --line: #29495D;
+    --line-strong: #638397;
+    --accent: #67D3E2;
+    --accent-hover: #97E6F0;
+    --accent2: #85BCE4;
+    --on-accent: #081A29;
+    --accent-soft: #173E50;
+    --code: #071521;
+    --code-text: #E1F3FC;
+    --success: #88DAB0;
+    --warn: #F4CB82;
+    --danger: #FFA3B2;
+    --success-soft: #183D33;
+    --warn-soft: #42351D;
+    --danger-soft: #452934;
+    --shadow-sm: none;
+    --shadow: 0 12px 32px #0000004d;
+    --blueprint-grid: color-mix(in srgb, var(--line) 36%, transparent);
+  }
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #081A29;
+  --bg2: #102639;
+  --panel: #0D2132;
+  --panel2: #17344A;
+  --text: #E1F3FC;
+  --muted: #A1BCCD;
+  --dim: #91ADBF;
+  --line: #29495D;
+  --line-strong: #638397;
+  --accent: #67D3E2;
+  --accent-hover: #97E6F0;
+  --accent2: #85BCE4;
+  --on-accent: #081A29;
+  --accent-soft: #173E50;
+  --code: #071521;
+  --code-text: #E1F3FC;
+  --success: #88DAB0;
+  --warn: #F4CB82;
+  --danger: #FFA3B2;
+  --success-soft: #183D33;
+  --warn-soft: #42351D;
+  --danger-soft: #452934;
+  --shadow-sm: none;
+  --shadow: 0 12px 32px #0000004d;
+  --blueprint-grid: color-mix(in srgb, var(--line) 36%, transparent);
+}

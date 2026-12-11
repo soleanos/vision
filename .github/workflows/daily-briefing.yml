@@ -1,0 +1,82 @@
+name: Veille quotidienne Vision (Gemini)
+
+on:
+  schedule:
+    # Tous les jours à 05h30 UTC (06h30 hiver / 07h30 été à Paris)
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+    inputs:
+      ignore_history:
+        description: "Ignorer l'historique des 10 derniers jours (forcer une nouvelle sélection)"
+        type: boolean
+        default: false
+      triage_model:
+        description: "Modèle Gemini pour le triage & le rédacteur en chef"
+        type: string
+        default: "gemini-flash-lite-latest"
+      writer_model:
+        description: "Modèle Gemini pour la rédaction vulgarisée"
+        type: string
+        default: "gemini-flash-latest"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vision-daily-briefing
+  cancel-in-progress: false
+
+jobs:
+  generate-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Vérifier la présence de GEMINI_API_KEY
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::Le secret GEMINI_API_KEY n'est pas configuré dans Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
+      - name: Exécuter le pipeline agentique Vision
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TRIAGE_MODEL: ${{ inputs.triage_model || 'gemini-flash-lite-latest' }}
+          GEMINI_WRITER_MODEL: ${{ inputs.writer_model || 'gemini-flash-latest' }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.ignore_history }}" = "true" ]; then
+            ARGS="--ignore-history"
+          fi
+          python3 pipeline/run_daily.py $ARGS
+
+      - name: Valider les fichiers JSON générés
+        run: |
+          python3 -c '
+          import json, pathlib
+          latest = json.loads(pathlib.Path("docs/data/latest.json").read_text(encoding="utf-8"))
+          assert latest.get("articles"), "Aucun article dans latest.json"
+          print(f"OK: Édition n°{latest[\"edition_number\"]} — {len(latest[\"articles\"])} articles, {latest[\"pipeline_stats\"][\"total_tokens\"]} tokens.")
+          '
+
+      - name: Publier la nouvelle édition sur main
+        run: |
+          git config user.name "Vision Bot"
+          git config user.email "vision-bot@users.noreply.github.com"
+          git add docs/data/
+          if git diff --cached --quiet; then
+            echo "Aucun changement à committer."
+            exit 0
+          fi
+          DATE_STR=$(date -u +%Y-%m-%d)
+          git commit -m "edition: briefing quotidien du ${DATE_STR}"
+          git push
