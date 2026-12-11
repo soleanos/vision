@@ -31,7 +31,7 @@
       label: "Sorties FR",
       full: "Sorties France",
       eyebrow: "RUBRIQUE · SORTIES EN FRANCE",
-      subtitle: "Films, livres et animés à venir — fantasy, Harry Potter et cinéma de genre.",
+      subtitle: "Romans de fantasy & d'imaginaire, films, séries et animés à venir en France.",
     },
   };
 

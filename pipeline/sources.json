@@ -66,7 +66,7 @@
       ]
     },
     "culture": {
-      "label": "Sorties France · Fantasy, Animés & Cinéma",
+      "label": "Sorties France · Fantasy, Livres, Films & Animés",
       "short_label": "Sorties FR",
       "group": "culture",
       "target_count": 4,
@@ -74,7 +74,8 @@
       "max_age_days": 14,
       "feeds": [
         { "name": "Elbakin.net", "url": "https://www.elbakin.net/rss/" },
-        { "name": "La Gazette du Sorcier", "url": "https://www.gazette-du-sorcier.com/feed/" },
+        { "name": "Reactor Fantasy", "url": "https://reactormag.com/feed/" },
+        { "name": "Unification France", "url": "https://www.unificationfrance.com/spip.php?page=backend" },
         { "name": "Crunchyroll News FR", "url": "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/fr-FR/rss" },
         { "name": "Adala News", "url": "https://adala-news.fr/feed/" },
         { "name": "AlloCiné", "url": "https://www.allocine.fr/rss/news.xml" },

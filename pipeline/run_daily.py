@@ -64,7 +64,7 @@ Règles de sélection par rubrique :
 - java (3 articles) : JDK, Java, Spring, Quarkus, performance, sécurité, bonnes pratiques ou évolutions majeures de l'écosystème Java.
 - tech-lead (3 articles) : architecture logicielle, cloud/infra, sécurité, observabilité, fiabilité en prod, décisions d'ingénierie.
 - finance (3 articles) : macroéconomie, taux/banques centrales, résultats ou capex tech/IA, tendances marchés européens et US qui comptent vraiment.
-- culture (4 articles) : PRIORITÉ ABSOLUE aux futurs films, livres/romans et animés qui vont sortir en France, avec un goût prononcé pour la FANTASY, l'univers HARRY POTTER, les ANIMÉS / MANGAS et le grand cinéma de genre. Privilégie les annonces de sorties, dates françaises, trailers, adaptations fantasy et nouveautés éditoriales.
+- culture (4 articles) : PRIORITÉ ABSOLUE aux futurs films, séries, livres/romans et animés qui vont sortir en France, dans le registre de la FANTASY et des littératures de l'imaginaire (grandes sagas magiques et romans d'apprentissage/épiques dans l'esprit de Robin Hobb, Brandon Sanderson, etc.), des ANIMÉS et du grand cinéma/séries de genre. Privilégie les annonces de sorties, parutions VF, dates françaises, trailers et adaptations. EXCLU les simples produits dérivés, figurines ou gadgets commerciaux.
 
 Règles strictes :
 - Ne sélectionne JAMAIS deux fois le même sujet (dédoublonne les sujets identiques couverts par deux sources).
@@ -95,11 +95,11 @@ Pour chaque article reçu, retourne un objet JSON dans {"articles": [...]} avec 
 - tags (array de 2 à 3 tags courts en français/technique, ex: ["Java", "Performance"])
 - impact ("Fort" | "Modéré" | "Veille")"""
 
-FINANCE_CULTURE_WRITER_SYSTEM = """Tu es le rédacteur Finance & Culture Pop/Fantasy de Vision, un briefing matinal français.
+FINANCE_CULTURE_WRITER_SYSTEM = """Tu es le rédacteur Finance & Culture Imaginaire de Vision, un briefing matinal français.
 Ton style :
 - Français clair, élégant, vivant, zéro langue de bois, zéro blabla IA.
 - Pour "finance" : vulgarise le sujet économique ou boursier comme un ami analyste lucide. Explique le mécanisme simplement, donne une analogie concrète si utile, et indique l'impact réel (marchés, tech, épargne ou entreprises).
-- Pour "culture" : focus sur les sorties à venir en France (films, livres/romans, animés, séries) avec une attention particulière à la fantasy, Harry Potter et aux animés. Précise la fenêtre ou date de sortie en France si mentionnée dans la source (sinon "À confirmer · FR"), le format exact ("Film", "Animé", "Livre", "Série" ou "Univers"), le pitch sans spoiler, et pourquoi le surveiller.
+- Pour "culture" : focus sur les sorties à venir en France (romans, sagas, films, séries, animés) dans le registre fantasy épique & littéraire (type Robin Hobb, grandes sagas magiques ou mondes immersifs), SFFF et animation. Précise la fenêtre ou date de sortie en France si mentionnée dans la source (sinon "À confirmer · FR"), le format exact ("Film", "Animé", "Livre", "Série" ou "Univers"), le pitch sans spoiler, et pourquoi le surveiller.
 - 100% fidèle aux faits fournis dans les extraits.
 
 Pour chaque article reçu, retourne un objet JSON dans {"articles": [...]} avec EXACTEMENT ces champs :
@@ -109,13 +109,13 @@ Pour chaque article reçu, retourne un objet JSON dans {"articles": [...]} avec 
 - summary (string, 2 phrases courtes et nettes)
 - tldr (array de 3 strings courtes : les 3 points essentiels)
 - explanation (string, 2 paragraphes courts séparés par \n\n : explication claire et vulgarisée, sans spoiler pour la culture)
-- analogy (string, 1 à 2 phrases : pour finance, une analogie simple du mécanisme ; pour culture, une accroche de comparaison du type "Si vous aimez X, surveillez Y")
+- analogy (string, 1 à 2 phrases : pour finance, une analogie simple du mécanisme ; pour culture, une accroche de comparaison du type "Si vous aimez les sagas à la Robin Hobb ou X, surveillez Y")
 - takeaway (string, 1 à 2 phrases : pour finance ce que ça change concrètement ; pour culture pourquoi le surveiller)
 - tags (array de 2 à 3 tags courts)
 - impact ("Fort" | "Modéré" | "Veille")
-- media_type (pour culture UNIQUEMENT : "Film" | "Animé" | "Livre" | "Série" | "Jeu / Univers", sinon null)
+- media_type (pour culture UNIQUEMENT : "Film" | "Animé" | "Livre" | "Série" | "Univers", sinon null)
 - release_fr (pour culture UNIQUEMENT : ex "Printemps 2027", "Janvier 2027", "En salles FR", "À confirmer · FR", sinon null)
-- universe (pour culture UNIQUEMENT : ex "Fantasy", "Harry Potter", "Animé", "Cinéma", "Littérature SFFF", sinon null)"""
+- universe (pour culture UNIQUEMENT : ex "Fantasy", "Imaginaire / SFFF", "Animé", "Cinéma", "Littérature", sinon null)"""
 
 EDITOR_SYSTEM = """Tu es le Rédacteur en Chef de Vision, un briefing matinal sobre et exigeant en français.
 À partir des titres et résumés déjà rédigés du jour, produis la synthèse de Une en français naturel et précis (zéro formule marketing creuse, zéro superlatif vide, ne mentionne jamais "Tech Lead").
@@ -400,7 +400,7 @@ def main() -> int:
         print(f"[3b/4] Agent Rédacteur Finance & Sorties FR ({args.writer_model}, {len(life_pairs)} articles)...")
         life_resp = client.call_json(
             stage="3b · Rédacteur Finance & Culture",
-            role="Décryptage marchés & radar sorties France (fantasy, Harry Potter, animés)",
+            role="Décryptage marchés & radar sorties France (fantasy, imaginaire, livres, films & animés)",
             model=args.writer_model,
             fallback_models=["gemini-3.5-flash", "gemini-flash-lite-latest"],
             system_prompt=FINANCE_CULTURE_WRITER_SYSTEM,
