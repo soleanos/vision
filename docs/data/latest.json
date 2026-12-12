@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-11",
-  "date_label": "Vendredi 11 décembre 2026",
-  "generated_at": "2026-12-11T15:24:29Z",
-  "edition_number": 1,
-  "headline": "IA sous haute surveillance, évolutions Java et standardisation",
-  "lead": "Entre rehaussement des alertes sur l'IA, évolutions de la plateforme Java et tensions de financement dans les infrastructures, l'actualité technique exige une rigueur accrue en production. Côté architecture, les pratiques s'industrialisent avec l'adoption de l'Architecture as Code et l'ouverture de moteurs d'inférence en Rust.",
+  "date": "2026-12-12",
+  "date_label": "Samedi 12 décembre 2026",
+  "generated_at": "2026-12-12T21:26:34Z",
+  "edition_number": 2,
+  "headline": "IA : accélérations matérielles, risques d'inflation et régulation",
+  "lead": "Entre percées des modèles d'IA, tensions sur les infrastructures et évolutions des architectures logicielles, l'actualité est marquée par une pression accrue sur les coûts et la sécurité.",
   "standup_brief": [
-    "Anthropic rehausse son niveau d'alerte risque suite aux capacités d'auto-amélioration de son modèle 7.",
-    "JDK 28 : ZGC introduit le heap adaptatif tandis que les Primitive Patterns sont retirés du preview.",
-    "FINOS CALM standardise l'Architecture as Code pour automatiser la conformité en CI/CD."
+    "OpenAI lance GPT-6.3 Astra et Mozilla détecte 146 bugs via l'IA.",
+    "La Fed alerte sur l'impact inflationniste des infrastructures IA.",
+    "Quarkus 4.0 impose Java 21 et modernise sa pile réseau."
   ],
-  "total_read_minutes": 14,
-  "full_read_minutes": 31,
+  "total_read_minutes": 9,
+  "full_read_minutes": 21,
   "counts": {
     "ia": 4,
     "java": 3,
@@ -22,78 +22,27 @@
   },
   "articles": [
     {
-      "id": "ia-ia2",
+      "id": "ia-ia3",
       "category": "ia",
-      "title": "Anthropic rehausse son niveau d'alerte risque suite aux progrès de son Modèle 7",
-      "summary": "Anthropic a relevé son niveau de risque de catastrophe liée à la recherche IA automatisée de « bas » à « incertain ». Son modèle interne Model 7 a franchi les seuils d'alerte en démontrant des capacités d'auto-amélioration supérieures aux attentes.",
+      "title": "GPT-6.3 Astra : le nouveau modèle d'OpenAI taillé pour le code",
+      "summary": "OpenAI lance GPT-6.3 Astra, son modèle phare optimisé pour le code et les tâches complexes. Il surpasse ses concurrents tout en réduisant les coûts et en accélérant les vitesses d'API.",
       "tldr": [
-        "Le modèle interne Model 7 d'Anthropic a officiellement franchi le seuil d'alerte empirique.",
-        "Le niveau de risque passe de 'bas' à 'incertain' selon la politique de mise à l'échelle responsable.",
-        "Le danger clé concerne l'IA entraînant elle-même ses successeurs sans contrôle suffisant."
+        "Nouveau modèle phare pour les tâches complexes et le code.",
+        "Scores supérieurs à Gemini 4 Neon et Claude Fable 5.2.",
+        "Vitesses d'API augmentées de 25 % pour les modes standard et rapide."
       ],
-      "explanation": "Anthropic surveille de près la capacité des modèles à faire de la R&D sur eux-mêmes, c'est-à-dire concevoir et entraîner leurs successeurs. Jusqu'ici, les alertes reposaient sur des projections théoriques. Avec leur prototype interne Model 7, le cap a été franchi dans les faits : le modèle progresse bien plus vite que les systèmes évalués l'été précédent.\n\nEn conséquence, l'entreprise applique sa politique de sécurité (RSP) et bascule l'évaluation du risque de 'faible' à 'incertain'. Ils estiment qu'il serait mensonger de prétendre contrôler parfaitement la trajectoire, même s'ils refusent pour l'instant de crier au loup avec un niveau 'élevé'. Anthropic anticipe d'ailleurs que les laboratoires concurrents atteindront ce même palier sous peu.",
-      "analogy": "C'est comme un robot d'atelier auquel on demandait de fabriquer des pièces détachées, et qui commence soudainement à concevoir les plans d'un robot deux fois plus rapide que lui sans qu'on comprenne tout à fait ses schémas.",
-      "takeaway": "La boucle d'auto-amélioration des modèles s'accélère concrètement chez les labos de pointe ; surveillez l'émergence de frameworks de gouvernance plus stricts imposés aux API.",
+      "explanation": "OpenAI pousse un cran plus loin les performances de son modèle de pointe avec cette version Astra. Conçu pour le travail lourd de développement et de design visuel, il affiche un meilleur rapport performance/coût sur les benchmarks exigeants comme Terminal-Bench.\n\nPour les utilisateurs, l'usage a été triplé sur ChatGPT Plus et Pro, tandis que les développeurs profitent d'appels API 25 % plus rapides, rendant l'intégration en production plus fluide et réactive.",
+      "analogy": "C'est comme remplacer sa berline par un poids lourd optimisé : il transporte plus de charge, roule plus vite, mais consomme proportionnellement beaucoup moins de carburant au kilomètre.",
+      "takeaway": "Un sérieux gain de vitesse et de pertinence à tester pour vos assistants de code et vos agents autonomes en production.",
       "tags": [
-        "Gouvernance",
-        "Sécurité IA"
-      ],
-      "impact": "Fort",
-      "source": "The Decoder",
-      "source_url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold",
-      "published_at": "2026-12-11T12:29:30Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 2
-    },
-    {
-      "id": "ia-ia16",
-      "category": "ia",
-      "title": "Claude Duet sort de preview : l'agent autonome d'Anthropic déployé mondialement",
-      "summary": "Anthropic lève la liste d'attente pour Claude Duet, désormais disponible dans 150 pays hors Europe. Propulsé par Opus 5.5, cet agent dispose d'un navigateur cloud autonome pour exécuter des tâches en tâche de fond.",
-      "tldr": [
-        "Fin de la waitlist dans 150 pays sur iOS, Android, Mac et Web (UE/UK non inclus).",
-        "Tourne sous Claude Opus 5.5 avec son propre OS et navigateur cloud dédié.",
-        "Surveille boîtes mail, agendas et canaux de messagerie pour initier des actions de façon proactive."
-      ],
-      "explanation": "Claude Duet matérialise le virage de l'IA vers les agents d'action. Plutôt que d'attendre un prompt, Duet tourne en arrière-plan sur sa propre machine virtuelle hébergée par Anthropic. Il lit vos emails, vos plannings et vos fils de discussion d'équipe pour détecter les urgences et synthétiser les priorités du matin.\n\nS'appuyant sur Opus 5.5, l'agent utilise son navigateur cloud pour naviguer sur le web et accomplir des démarches informatiques sans intervention continue de l'utilisateur. Seul bémol : les régulations retardent sa sortie dans l'espace économique européen.",
-      "analogy": "C'est un bras droit numérique disposant de son propre ordinateur au bureau, qui lit vos canaux Slack partagés pendant la nuit et prépare vos dossiers urgents avant votre café.",
-      "takeaway": "Le paradigme glisse du chatbot passif vers l'agent autonome persistant ; préparez vos outils internes à interagir via des interfaces programmables et sécurisées.",
-      "tags": [
-        "Agents IA",
-        "Productivité"
-      ],
-      "impact": "Fort",
-      "source": "The Decoder",
-      "source_url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",
-      "published_at": "2026-12-10T20:20:21Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 2
-    },
-    {
-      "id": "ia-ia5",
-      "category": "ia",
-      "title": "Google muscle SynthID avec C2PA et déploie l'API Verify AI",
-      "summary": "Google met à jour son détecteur SynthID pour prendre en charge le standard d'authentification de contenu C2PA. Parallèlement, la firme lance l'API Verify AI pour outiller les développeurs sur la traçabilité des contenus générés.",
-      "tldr": [
-        "SynthID Detector supporte désormais les Content Credentials du standard C2PA.",
-        "Lancement officiel de l'API Verify AI pour automatiser la vérification de contenus.",
-        "Google aligne son tatouage numérique propriétaire sur les standards ouverts de l'industrie."
-      ],
-      "explanation": "SynthID est la technologie de Google permettant d'intégrer un filigrane invisible et résistant aux altérations au sein des contenus générés par IA (textes, images, audio). Cette mise à jour apporte le support de C2PA (Coalition for Content Provenance and Authenticity), qui attache des métadonnées cryptographiques de traçabilité aux fichiers.\n\nPour rendre cette brique exploitable dans des architectures tierces, Google lance la 'Verify AI API'. Les plateformes peuvent ainsi vérifier programmatiquement si un média provient d'une IA ou intègre des métadonnées fiables.",
-      "analogy": "C'est comme passer d'un simple filigrane imprimé dans l'épaisseur du papier billet de banque à un passeport biométrique standardisé vérifiable à n'importe quelle douane automatique.",
-      "takeaway": "Intégrez cette API ou ces métadonnées C2PA dans vos pipelines médias dès aujourd'hui pour anticiper les obligations légales d'étiquetage des contenus synthétiques.",
-      "tags": [
-        "Traçabilité",
+        "IA",
+        "OpenAI",
         "API"
       ],
-      "impact": "Modéré",
-      "source": "Google AI",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-      "published_at": "2026-12-10T17:00:00Z",
+      "impact": "Fort",
+      "source": "OpenAI",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published_at": "2026-12-11T19:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
@@ -102,70 +51,127 @@
     {
       "id": "ia-ia9",
       "category": "ia",
-      "title": "Google lance Gemini Transcribe 1 : latence réduite, prix en baisse de 36%",
-      "summary": "Google remplace ses modèles Gemini 3.5 Transcribe par Gemini Transcribe 1 et sa variante Live. Ils affichent un taux d'erreur inférieur, gèrent jusqu'à 8 locuteurs et baissent drastiquement leurs tarifs.",
+      "title": "Comment Mozilla a traqué 146 bugs dans Firefox grâce à GPT-6",
+      "summary": "En s'appuyant sur un workflow agentique autour de GPT-6 Cyber, Mozilla a découvert 146 vulnérabilités dans Firefox en seulement trois semaines.",
       "tldr": [
-        "Gemini Transcribe 1 transcrit à 145x le temps réel pour 3,20 $ les 1 000 minutes (-36%).",
-        "La version Live répond en 0,33s avec un taux d'erreur réduit à 2,58% pour 6,40 $ (-29%).",
-        "Capacité native de diarisation distinguant jusqu'à huit intervenants distincts."
+        "146 bugs découverts dans le code de Firefox en 3 semaines.",
+        "Utilisation d'un wrapper Python orchestrant le SDK Codex.",
+        "Combinaison de scans de code et d'outils de fuzzing existants."
       ],
-      "explanation": "Google simplifie son catalogue avec Gemini Transcribe 1 (mode batch) et Live 1 (mode streaming). Les benchmarks montrent un bond qualitatif : la version Live voit son taux d'erreur de mots chuter à 2,58% et sa latence tomber à 330 millisecondes après la fin de phrase de l'orateur.\n\nAu-delà de la vitesse pure (145 fois le temps réel en batch), le point fort réside dans la diarisation, c'est-à-dire la capacité à identifier et séparer distinctement la parole de 8 personnes différentes au sein d'une même réunion.",
-      "analogy": "C'est un sténotypiste ultra-rapide capable de suivre une réunion houleuse à huit voix sans perdre le fil, tout en divisant sa facture horaire par plus d'un tiers.",
-      "takeaway": "Une excellente option à benchmarker immédiatement pour vos besoins de comptes-rendus ou d'agents vocaux temps réel via l'API Gemini.",
+      "explanation": "Mozilla a mis sur pied un pipeline intelligent combinant des analyses de code, des recherches de patterns connus et ses propres outils de fuzzing. piloté par GPT-6 Cyber.\n\nL'agent génère des cas de tests reproductibles et des suggestions de correctifs. Une fois validés, les ingénieurs humains prennent le relais pour fusionner les patchs, prouvant l'efficacité d'une automatisation ciblée sur des bases de code historiques.",
+      "analogy": "C'est comme lâcher un essaim de chiens de chasse ultra-rapides dressés pour renifler la moindre faille dans un château fort imprenable depuis des décennies.",
+      "takeaway": "L'automatisation de la sécurité par agent intelligent devient redoutable pour auditer des pans entiers de code legacy.",
       "tags": [
-        "Speech-to-Text",
-        "Gemini"
+        "IA",
+        "Sécurité",
+        "Firefox"
       ],
-      "impact": "Modéré",
-      "source": "The Decoder",
-      "source_url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
-      "published_at": "2026-12-10T20:55:33Z",
+      "impact": "Fort",
+      "source": "OpenAI",
+      "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published_at": "2026-12-11T00:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 1
     },
     {
-      "id": "java-jv4",
-      "category": "java",
-      "title": "JEP 546 : ZGC ajuste dynamiquement son heap maximum dans le JDK 28",
-      "summary": "Le garbage collector ZGC intègre une politique d'allocation adaptative via le flag -XX:+ZAdaptiveHeapSizing. ZGC surveille désormais la charge CPU et la mémoire globale pour moduler lui-même le plafond de la heap.",
+      "id": "ia-ia13",
+      "category": "ia",
+      "title": "Molmo 3 : l'IA open-source qui comprend la 3D spatiale",
+      "summary": "L'Allen Institute for AI dévoile Molmo 3, un modèle de vision open-source capable d'estimer des distances en mètres et de manipuler des objets en 3D.",
       "tldr": [
-        "JEP 546 intégrée dans le JDK 28, activable via l'option opt-in -XX:+ZAdaptiveHeapSizing.",
-        "Le plafond maximal de heap devient dynamique au lieu d'être fixé à froid par -Xmx.",
-        "Optimise la colocation d'applications en tenant compte de la pression mémoire globale."
+        "Compréhension spatiale 3D native pour les modèles compacts.",
+        "Estime les distances et trace des boîtes 3D sans modèle tiers.",
+        "Disponible en versions 4B et 8B avec code et données d'entraînement."
       ],
-      "explanation": "Fixer la taille maximale d'une heap (-Xmx) a toujours été un casse-tête : trop petite, le GC s'emballe et consomme du CPU ; trop grande, on gaspille la RAM du serveur ou on risque le kill OOM en environnement conteneurisé. ZGC savait déjà rendre la mémoire non utilisée à l'OS, mais son plafond restait rigide.\n\nLa JEP 546 change la donne : le ramasse-miettes ajuste lui-même la taille maximale autorisée en temps réel. Il surveille l'activité CPU consommée par le ramasse-miettes et adapte la heap pour maintenir un niveau d'intensité cible, tout en laissant respirer les autres processus colocataires sur la machine.",
-      "analogy": "C'est comme troquer une valise rigide aux dimensions fixes contre un sac à dos extensible qui s'élargit ou se compresse tout seul selon ce que vous devez y ranger sans gêner vos voisins.",
-      "takeaway": "Une avancée majeure pour le déploiement sur conteneurs Kubernetes, promettant de réduire le gaspillage de RAM sans compromettre les latences.",
+      "explanation": "La plupart des modèles visuels se contentent d'identifier des objets sur une photo plate. Molmo 3 va beaucoup plus loin en comprenant la géométrie 3D : il évalue la distance des objets, l'orientation des surfaces et fait correspondre des points entre différents angles de caméra.\n\nProposé en 4 et 8 milliards de paramètres, il intègre même la fonction 'DoPoints' pour guider visuellement l'utilisateur pas à pas dans l'utilisation d'un appareil à partir d'une simple image.",
+      "analogy": "Là où les anciens modèles voyaient une photo comme un tableau plat en deux dimensions, Molmo 3 chausse des lunettes de relief pour mesurer les distances et deviner ce qui se cache derrière.",
+      "takeaway": "Une excellente option open-source à intégrer si vos applications nécessitent de l'interaction visuelle concrète ou de la robotique.",
       "tags": [
-        "ZGC",
-        "Java"
+        "IA",
+        "Vision",
+        "Open Source"
       ],
-      "impact": "Fort",
-      "source": "InfoQ Java",
-      "source_url": "https://www.infoq.com/news/2026/12/jep-546-jdk-28",
-      "published_at": "2026-12-07T15:35:00Z",
+      "impact": "Modéré",
+      "source": "The Decoder",
+      "source_url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
+      "published_at": "2026-12-12T12:41:15Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 2
+      "read_minutes": 1
     },
     {
-      "id": "java-jv1",
-      "category": "java",
-      "title": "TornadoVM 8 accélère les runtimes GPU avec Leyden et GraalVM Native Image",
-      "summary": "TornadoVM 8.0 abandonne le compilateur interne de Graal au profit de son propre compilateur pur Java, baptisé TC. Cette refonte permet enfin d'exploiter le démarrage instantané offert par le projet Leyden et Native Image.",
+      "id": "ia-ia7",
+      "category": "ia",
+      "title": "Le Royaume-Uni publie ses premières directives de sécurité pour l'IA",
+      "summary": "L'Institut de sécurité de l'IA britannique dévoile un guide technique pour encadrer les modèles frontières et prévenir les risques critiques.",
       "tldr": [
-        "Remplacement du compilateur Graal dépendant de JVMCI par TC, un compilateur 100% Java.",
-        "Compatibilité débloquée pour le cache AOT de Leyden et la compilation GraalVM Native Image.",
-        "Temps de démarrage sur GPU divisé par deux (de 0,6s à 0,3s sur RTX 4090)."
+        "Premières directives techniques de l'AISI britannique.",
+        "Cible la surveillance des usages à haut risque et la transparence.",
+        "Exige des preuves vérifiables de la part des laboratoires."
       ],
-      "explanation": "TornadoVM est un framework qui permet d'exécuter du bytecode Java directement sur des accélérateurs matériels comme les GPU (via CUDA, OpenCL ou Metal). Jusqu'à présent, il embarquait le compilateur Graal qui nécessite l'interface JVMCI. Problème : JVMCI empêchait toute utilisation des caches AOT de Project Leyden ou de GraalVM Native Image.\n\nAvec TornadoVM 8, l'équipe a réécrit son compilateur (TC) en Java standard. Résultat : l'application peut profiter de tout l'écosystème d'optimisation au démarrage du JDK. Sur un test CUDA, le cycle complet d'exécution passe de 0,6 seconde à seulement 0,3 seconde.",
-      "analogy": "C'est comme retirer un boîtier électronique propriétaire sous le capot de votre voiture pour mettre un composant standard : votre moteur gagne l'accès direct aux pièces de démarrage ultra-rapides du constructeur.",
-      "takeaway": "Java confirme sa montée en puissance sur le calcul hétérogène et l'IA embarquée en combinant performances GPU et temps de boot minimal.",
+      "explanation": "Face à l'accélération des capacités des modèles d'intelligence artificielle, l'AI Security Institute (AISI) tape du poing sur la table avec trois projets de directives. L'objectif est d'imposer un cadre rigoureux aux développeurs pour documenter les risques avant les phases critiques.\n\nLes entreprises comme Anthropic, OpenAI ou Google DeepMind ont contribué aux retours, bien que l'institut prévienne que suivre ces règles ne suffit pas à garantir un risque zéro dans une recherche qui s'emballe.",
+      "analogy": "C'est un peu comme le cahier des charges strict imposé aux constructeurs aéronautiques avant de laisser décoller un nouvel avion supersonique.",
+      "takeaway": "Attendez-vous à devoir renforcer la traçabilité et l'auditabilité de vos architectures IA pour vous plier aux futures régulations.",
       "tags": [
-        "TornadoVM",
+        "IA",
+        "Sécurité",
+        "Régulation"
+      ],
+      "impact": "Veille",
+      "source": "The Decoder",
+      "source_url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
+      "published_at": "2026-12-12T17:18:55Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 1
+    },
+    {
+      "id": "java-jv3",
+      "category": "java",
+      "title": "Quarkus 4.0 arrive avec Java 21 minimum et Vert.x 5",
+      "summary": "La nouvelle version majeure de Quarkus débarque après deux ans de travail, imposant Java 21 et modernisant toute sa pile réseau.",
+      "tldr": [
+        "Java 21 minimum requis (Java 25 recommandé).",
+        "Migration de la couche réseau vers Eclipse Vert.x 5 et Netty 4.2.",
+        "Introduction de Quarkus Data et d'un tableau de bord d'observabilité."
+      ],
+      "explanation": "Quarkus 4.0 marque un tournant pour le framework cloud-native en rehaussant drastiquement son socle technique. L'adoption de Java 21 comme plancher (et Java 25 conseillé) permet de capitaliser sur les dernières avancées du JDK.\n\nSous le capot, la couche réseau passe à Vert.x 5 et Netty 4.2, tandis que l'écosystème intègre Hibernate ORM 8 et un nouveau module Quarkus Data. Un guide de migration complet est fourni pour accompagner les équipes face aux changements cassants.",
+      "analogy": "C'est une grande rénovation d'immeuble : on change toutes les fondations et les canalisations d'un coup pour repartir sur des bases modernes et ultra-rapides.",
+      "takeaway": "Préparez la montée de version de vos applications : le passage à Java 21 et Quarkus 4.0 est incontournable pour rester à jour.",
+      "tags": [
+        "Java",
+        "Quarkus",
+        "Performance"
+      ],
+      "impact": "Fort",
+      "source": "InfoQ Java",
+      "source_url": "https://www.infoq.com/news/2026/12/quarkus-4-0",
+      "published_at": "2026-12-11T16:09:00Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 1
+    },
+    {
+      "id": "java-jv7",
+      "category": "java",
+      "title": "TornadoVM 8.0 accélère le démarrage des GPU Java via Project Leyden",
+      "summary": "TornadoVM 8.0 se libère de GraalVM pour intégrer son propre compilateur Java, permettant enfin l'usage du cache AOT de Leyden et des Native Images.",
+      "tldr": [
+        "Remplacement du compilateur tiers par TC (compilateur Java natif).",
+        "Compatible avec le cache AOT de Project Leyden et GraalVM Native Image.",
+        "Temps de lancement divisé par deux (de 0,6s à 0,3s sur RTX 4090)."
+      ],
+      "explanation": "Jusqu'à présent, TornadoVM utilisait une version modifiée du compilateur Graal, ce qui bloquait l'utilisation des technologies de démarrage instantané comme les Native Images ou Project Leyden.\n\nEn réécrivant son propre compilateur en Java pur (baptisé TC), le framework s'affranchit de ces contraintes. Résultat : les calculs sur GPU en Java démarrent deux fois plus vite tout en profitant des optimisations de démarrage à froid de l'écosystème moderne.",
+      "analogy": "C'est comme retirer un filtre bloquant sur un moteur de course : le carburant arrive enfin directement sans caler au démarrage.",
+      "takeaway": "Idéal pour booster les performances de vos traitements lourds et scientifiques sur GPU en Java sans subir de temps de latence au boot.",
+      "tags": [
+        "Java",
+        "GPU",
         "Performance"
       ],
       "impact": "Modéré",
@@ -175,102 +181,106 @@
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 2
+      "read_minutes": 1
     },
     {
-      "id": "java-jv13",
+      "id": "java-jv17",
       "category": "java",
-      "title": "JDK 28 abandonne les Primitive Patterns : fin du preview de la JEP 455",
-      "summary": "Le projet OpenJDK retire le preview des patterns primitifs dès la build 27 du JDK 28. Le code s'appuyant sur cette fonctionnalité expérimentale ne compilera plus et devra obligatoirement être refactorisé.",
+      "title": "Détecter les hallucinations d'agents LLM dans vos applications Java",
+      "summary": "Un retour d'expérience sur la mise en place d'évaluations automatiques pour traquer les mensonges d'agents conversationnels en production et en CI.",
       "tldr": [
-        "Suppression du support des primitive patterns dans le JDK 28 (early-access build 27).",
-        "Le code source utilisant les types primitifs dans 'instanceof' ou 'switch' ne compile plus.",
-        "Rappel fort : les fonctionnalités preview ne sont jamais garanties de passer en standard."
+        "Les tests unitaires classiques ne voient pas si un LLM ment.",
+        "Utilisation d'un second modèle comme juge avec une grille de règles.",
+        "Mise en place d'une boucle : détection en prod, dataset, et blocage en CI."
       ],
-      "explanation": "Introduite en préversion dans le JDK 23 (JEP 455), la fonctionnalité 'Primitive Patterns' visait à unifier la syntaxe du pattern matching pour autoriser les types primitifs (int, double, etc.) dans les blocs switch ou les contrôles instanceof, simplifiant les conversions de types avec vérification de perte de données.\n\nL'équipe OpenJDK a décidé d'interrompre cette preview dans le JDK 28. Les projets ayant activé --enable-preview pour adopter cette syntaxe sont cassés à la compilation. Côté bytecode, la JVM n'exécutera de toute façon pas de binaire preview issu d'une version majeure différente.",
-      "analogy": "C'est comme une marque automobile qui teste un bouton de commande alternatif sur une série limitée de prototypes avant de décider de le retirer de la planche de bord finale après les retours d'essais.",
-      "takeaway": "Règle d'or pour vos équipes : n'activez jamais les fonctionnalités en preview sur vos bases de code de production, sous peine de refactorings forcés.",
+      "explanation": "Lorsqu'un agent LLM appelle un outil qui répond avec un code HTTP 200, vos outils de monitoring traditionnels applaudissent. Pourtant, le modèle peut très bien inventer une règle métier (promettre un remboursement de 30 jours au lieu de 14).\n\nPour contrer ces hallucinations, il faut implémenter des 'evals' : utiliser un autre modèle de LLM pour juger la pertinence de la réponse textuelle par rapport aux documents sources. Ce mécanisme s'intègre à la fois en production pour alerter et dans la pipeline CI pour bloquer les régressions.",
+      "analogy": "C'est comme vérifier non seulement que le cuisinier a bien allumé le four (test technique), mais aussi qu'il n'a pas confondu le sel et le sucre dans le gâteau (évaluation du contenu).",
+      "takeaway": "Pensez à coupler vos tests d'API à des evaluateurs sémantiques pour valider la véracité des réponses de vos agents avant qu'elles n'atteignent vos clients.",
       "tags": [
-        "OpenJDK",
-        "Syntaxe Java"
+        "Java",
+        "IA",
+        "Tests"
       ],
-      "impact": "Veille",
-      "source": "Inside.java",
-      "source_url": "https://inside.java/2026/12/08/quality-heads-up",
-      "published_at": "2026-12-08T00:00:00Z",
+      "impact": "Modéré",
+      "source": "Foojay.io",
+      "source_url": "https://foojay.io/today/catching-llm-lies-in-java",
+      "published_at": "2026-12-11T00:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 2
+      "read_minutes": 1
     },
     {
-      "id": "tech-lead-tl10",
+      "id": "tech-lead-tl14",
       "category": "tech-lead",
-      "title": "FINOS CALM standardise l'Architecture as Code pour en finir avec les diagrammes obsolètes",
-      "summary": "Le projet open-source FINOS CALM propose de modéliser les architectures d'entreprise sous forme de code JSON validable. L'objectif est d'empêcher la dérive documentaire et de permettre aux pipelines CI/CD de vérifier les règles de conception.",
+      "title": "Canva intègre une rétro-pression adaptative sur ses workers de queues",
+      "summary": "Canva automatise la régulation de la concurrence de ses workers pour éviter l'asphyxie des services tiers en cas de panne.",
       "tldr": [
-        "Les schémas d'architecture graphiques deviennent obsolètes dès leur validation initiale.",
-        "CALM formalise les composants, flux et contraintes sous un format JSON interrogeable.",
-        "Permet de valider l'architecture logicielle directement dans les pipelines CI/CD."
+        "Ajustement dynamique de la concurrence selon les échecs de traitement.",
+        "Boucle de rétro-pression intégrée sans coordinateur externe.",
+        "Permet de digérer des millions de messages en surcharge sans saturer le système."
       ],
-      "explanation": "En entreprise réglementée, la vie d'un projet démarre souvent par un magnifique diagramme approuvé par les comités de sécurité. Pourtant, dès la mise en prod, le code évolue (ajout de caches, de nouveaux microservices) tandis que le schéma reste figé dans un wiki poussiéreux. Impossible d'automatiser un contrôle sur un dessin PNG.\n\nLe projet FINOS CALM standardise l'Architecture as Code via une spécification JSON. Les composants, les flux de chiffrement et les frontières de données sont décrits sous forme de données structurées. Cela permet aux linters de valider la conformité architecturale en CI/CD, et aux agents IA de comprendre précisément le système sans halluciner.",
-      "analogy": "C'est la différence entre le dessin d'un architecte sur une feuille de papier que les maçons ignorent sur le chantier, et une maquette numérique BIM connectée qui refuse d'ordonner le béton si un mur porteur est mal placé.",
-      "takeaway": "Documenter l'architecture sous forme de données exploitables par la CI/CD est la seule manière d'éviter la dette invisible et d'alimenter efficacement vos futurs agents de code.",
+      "explanation": "Dans les architectures asynchrones, un piège classique guette les workers : continuer à dépiler les messages à plein régime même quand une dépendance (base de données, API externe) est en carafe, aggravant la panne.\n\nCanva a résolu ce souci en ajoutant une boucle de rétro-pression adaptative dans sa bibliothèque de files d'attente. Chaque worker ajuste sa vitesse en fonction du taux de succès des requêtes précédentes, protégeant naturellement le système sans intervention humaine.",
+      "analogy": "C'est comme un robinet intelligent qui se ferme tout seul à moitié dès qu'il détecte que l'évier en aval commence à déborder.",
+      "takeaway": "Un pattern d'architecture robuste à imiter pour immuniser vos files d'attente contre les pannes en cascade de vos dépendances.",
       "tags": [
         "Architecture",
-        "DevOps"
+        "Résilience",
+        "Asynchrone"
       ],
       "impact": "Fort",
       "source": "InfoQ Architecture",
-      "source_url": "https://www.infoq.com/articles/architecture-as-code-finos-calm",
-      "published_at": "2026-12-11T09:00:00Z",
+      "source_url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure",
+      "published_at": "2026-12-11T16:19:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 2
+      "read_minutes": 1
     },
     {
-      "id": "tech-lead-tl3",
+      "id": "tech-lead-tl2",
       "category": "tech-lead",
-      "title": "Ordonnancement CPU : comment Polars détourne async/await pour le calcul lourd",
-      "summary": "Orson Peters détaille comment le moteur Polars bouscule les paradigmes en exploitant async/await pour des calculs intensifs en mémoire. L'architecture sépare CPU et I/O avec des files LIFO pour préserver le cache processeur.",
+      "title": "AWS lance un load balancer Envoy managé sous isolation Nitro",
+      "summary": "AWS propose une version managée d'Envoy fonctionnant sur des instances Nitro dédiées, combinant flexibilité et délégation des patchs de sécurité.",
       "tldr": [
-        "Polars applique les mécanismes async/await non pas au réseau, mais aux calculs CPU lourds.",
-        "Séparation stricte des exécuteurs : un pool dédié aux I/O et un autre dédié au calcul.",
-        "Parallélisme par morceaux ('morsel-driven') et files LIFO pour saturer le cache CPU L1/L2/L3."
+        "Proxies Envoy open-source hébergés sur des instances Nitro dédiées.",
+        "AWS gère le scaling, le patching et la qualification multi-régions.",
+        "Conserve la configuration personnalisée et les filtres Wasm/Lua des équipes."
       ],
-      "explanation": "On associe traditionnellement le mot-clé async/await aux opérations bloquantes d'entrées/sorties (réseau, disque). Dans une conférence QCon, l'ingénieur Orson Peters explique comment la bibliothèque de traitement de données Polars utilise cette primitive pour planifier des flux analytiques massifs directement sur les cœurs CPU.\n\nPolars sépare physiquement l'exécuteur I/O de l'exécuteur CPU. Pour le calcul, il utilise des files en pile (LIFO - Last In, First Out) avec une granularité par petits blocs de données (morsels). Lorsqu'un thread traite un bloc, il enchaîne immédiatement sur la tâche fille dépendante encore présente dans le cache CPU local, évitant les pénalités de transfert mémoire coûteuses.",
-      "analogy": "Au lieu de ranger un dossier à l'autre bout de l'armoire pour en ouvrir un nouveau, vous traitez immédiatement la suite de la feuille posée sur le dessus de votre bureau tant que vous l'avez encore sous les yeux.",
-      "takeaway": "Ne cantonnez pas les design patterns à leur cas d'école : détourner des primitives comme async pour orchestrer des micro-tâches peut résoudre vos goulots d'étranglement de cache.",
+      "explanation": "Beaucoup d'architectes choisissent Envoy pour ses capacités de routage de couche 7 et ses filtres Wasm, mais le faire tourner soi-même implique une lourde charge de maintenance (suivi des CVE, gestion des montées de version).\n\nAvec cette offre managée, AWS prend en charge la plomberie lourde (scaling, correctifs de sécurité) dans une enclave sécurisée Nitro, tout en laissant aux équipes le contrôle total de leur configuration de routage.",
+      "analogy": "C'est un peu comme louer une voiture de course taillée sur mesure pour la piste, mais confier toute la mécanique, les révisions et les contrôles techniques au garage.",
+      "takeaway": "Une option à étudier pour s'affranchir de la maintenance des proxies sans perdre la granularité de configuration d'Envoy.",
       "tags": [
-        "Architecture",
-        "Performance"
+        "Cloud",
+        "AWS",
+        "Architecture"
       ],
       "impact": "Modéré",
       "source": "InfoQ Architecture",
-      "source_url": "https://www.infoq.com/presentations/async-rust-polars",
-      "published_at": "2026-12-11T11:00:00Z",
+      "source_url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available",
+      "published_at": "2026-12-12T07:54:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 2
+      "read_minutes": 1
     },
     {
-      "id": "tech-lead-tl1",
+      "id": "tech-lead-tl9",
       "category": "tech-lead",
-      "title": "Cloudflare libère Infire : leur moteur d'inférence GPU codé en Rust",
-      "summary": "Cloudflare rend open-source Infire, son moteur d'inférence développé en interne pour rationaliser l'usage de ses GPU. Le retour d'expérience met en lumière les leçons d'ingénierie tirées de l'optimisation bas niveau en Rust.",
+      "title": "Cloudflare libère Infire, son moteur d'inférence haute performance en Rust",
+      "summary": "Cloudflare partage les leçons de conception d'Infire, son moteur d'inférence conçu en Rust pour optimiser le débit par GPU.",
       "tldr": [
-        "Infire est rendu open-source par Cloudflare après avoir servi de projet de recherche.",
-        "Développé en Rust avec pour but d'augmenter le débit par GPU pour limiter les coûts matériels.",
-        "Démontre la valeur d'explorer les couches basses avant d'adopter des briques standards."
+        "Moteur d'inférence open-source développé en Rust par Cloudflare.",
+        "Objectif : maximiser le débit par GPU pour réduire les coûts d'infrastructure.",
+        "Un projet de recherche formateur bien que dépassé par les standards actuels."
       ],
-      "explanation": "Face aux coûts prohibitifs et à la rareté des GPU, Cloudflare a cherché à maximiser le débit de requêtes par carte sans dégrader la latence. L'équipe d'infrastructure s'est lancée dans l'écriture d'un moteur d'inférence complet en Rust, nommé Infire, pour maîtriser l'ordonnancement et la mémoire de poids de bout en bout.\n\nBien que Cloudflare concède qu'Infire a aujourd'hui une génération de retard par rapport aux cadors open-source sur les modèles les plus récents, l'initiative a permis de former leurs équipes à la complexité interne des GPU. Le projet est désormais partagé avec la communauté pour son intérêt pédagogique et technique.",
-      "analogy": "C'est comme une écurie de course qui fabrique son propre moteur sur mesure pendant une saison : même s'ils finissent par racheter un moteur constructeur standard l'année suivante, ils savent désormais régler chaque écrou au millimètre.",
-      "takeaway": "Parfois, développer un prototype interne sur une techno critique n'a pas pour but de réinventer la roue, mais de faire monter l'équipe en expertise pour choisir et configurer intelligemment les solutions pérennes.",
+      "explanation": "Confronté à l'explosion des coûts en GPU pour ses services d'IA, Cloudflare a imaginé Infire pour explorer l'optimisation interne des moteurs d'inférence. L'idée était d'augmenter le débit pour servir la même charge avec moins de matériel.\n\nMême si le projet est aujourd'hui un cran derrière les standards actuels en matière de support de modèles récents, il illustre l'approche technique de l'entreprise : plonger dans les entrailles de la pile logicielle pour comprendre et maîtriser ses coûts.",
+      "analogy": "C'est comme fabriquer son propre moteur de karting de zéro dans son garage : on apprend énormément sur la mécanique des fluides, même si les modèles commerciaux ont depuis évolué.",
+      "takeaway": "Une lecture enrichissante pour les équipes qui souhaitent comprendre les défis bas niveau de l'inférence de modèles et de l'optimisation en Rust.",
       "tags": [
         "Rust",
-        "GPU"
+        "IA",
+        "Performance"
       ],
       "impact": "Veille",
       "source": "Cloudflare Blog",
@@ -279,250 +289,310 @@
       "media_type": null,
       "release_fr": null,
       "universe": null,
+      "read_minutes": 1
+    },
+    {
+      "id": "finance-fn14",
+      "category": "finance",
+      "title": "La Fed s'inquiète : la facture énergétique et matérielle de l'IA alimente l'inflation",
+      "summary": "Des responsables de la Réserve fédérale alertent sur une résurgence de l'inflation liée à la frénésie d'infrastructures pour l'intelligence artificielle. Face à cette surchauffe ciblée, certains banquiers centraux réclament de nouveaux tours de vis monétaires.",
+      "tldr": [
+        "Inquiétudes affirmées d'Austan Goolsbee sur l'inflation des services et du matériel lié à l'IA.",
+        "Christopher Waller plaide ouvertement pour de nouvelles hausses des taux directeurs.",
+        "La facture colossale des infrastructures technologiques complique la tâche de la Fed."
+      ],
+      "explanation": "Alors que les marchés espéraient un atterrissage en douceur de la politique monétaire américaine, le discours des banquiers centraux se durcit de nouveau. Austan Goolsbee a publiquement tiré la sonnette d'alarme, pointant du doigt les tensions persistantes sur le secteur des services, mais surtout la flambée des coûts directement liée au déploiement massif de l'infrastructure d'intelligence artificielle.\n\nCe boom technologique entraîne une concurrence féroce sur l'énergie, les composants et les centres de données, créant des goulots d'étranglement qui entretiennent la hausse générale des prix. Face à ce phénomène d'emballement, d'autres voix influentes comme Christopher Waller préconisent déjà de réenclencher des hausses de taux d'intérêt, menaçant de doucher l'optimisme des investisseurs.",
+      "analogy": "C'est l'équivalent d'un gigantesque chantier dans un petit village : la ruée sur les matières premières et la main-d'œuvre fait grimper l'addition pour tout le monde.",
+      "takeaway": "Si les dépenses de l'IA maintiennent l'inflation sous pression, les banques centrales garderont des taux élevés plus longtemps, pénalisant le crédit et les valorisations boursières.",
+      "tags": [
+        "Fed",
+        "Inflation",
+        "IA"
+      ],
+      "impact": "Fort",
+      "source": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "published_at": "2026-12-11T19:52:02Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
       "read_minutes": 2
     },
     {
-      "id": "finance-fn15",
+      "id": "finance-fn16",
       "category": "finance",
-      "title": "Data centers : le coup d'arrêt de Nscale fait trébucher la tech européenne",
-      "summary": "La suspension du chantier d'un campus de serveurs géant par Nscale aux États-Unis fait chuter les valeurs des semi-conducteurs et de l'énergie. Le ralentissement des financements et des garanties de Nvidia sème le doute sur les retours sur investissement de l'IA.",
+      "title": "Nvidia efface ses gains boursiers : le retour de Jensen Huang plombé par les soupçons",
+      "summary": "L'action Nvidia est retombée sous son niveau d'avant le rappel en urgence de son directeur général Jensen Huang. Les révélations d'affaires personnelles et les soupçons de fuites de puces vers la Chine pèsent lourdement sur le titre.",
       "tldr": [
-        "Suspension d'un immense campus data center de Nscale destiné à Anthropic",
-        "Chute en Bourse de STMicroelectronics, Soitec et Schneider Electric",
-        "Négociations enlisées avec Nvidia sur les garanties de prêt nécessaires"
+        "L'action retombe à 124,70 dollars, annulant le bond spectaculaire de 30 % fin novembre.",
+        "Enquête du Congrès américain sur de potentiels détournements de semi-conducteurs vers Pékin.",
+        "Crise de gouvernance ouverte après la démission puis le retour express du dirigeant."
       ],
-      "explanation": "Le fournisseur de cloud d'infrastructure britannique Nscale a suspendu les travaux d'un gigantesque campus de centres de données aux États-Unis, initialement destiné à héberger les capacités de calcul d'Anthropic. L'entreprise peine à boucler ses tours de table alors que ses discussions avec Nvidia autour d'une garantie de prêt s'éternisent, sur fond de hausse générale des coûts d'emprunt.\n\nCe coup d'arrêt a immédiatement déclenché une onde de choc sur les marchés européens, pénalisant lourdement des équipementiers comme STMicroelectronics, Soitec ou Schneider Electric. Les investisseurs craignent une contagion de ces blocages de trésorerie à toute la chaîne logistique, remettant en cause le rythme effréné des investissements dans les infrastructures matérielles de l'IA.",
-      "analogy": "Quand le promoteur d'une tour géante suspend le chantier faute de crédit bancaire, les fabricants de béton, de câbles et d'ascenseurs voient instantanément leurs carnets de commandes gelés.",
-      "takeaway": "Ce que ça change concrètement : les valeurs industrielles et semi-conducteurs subissent le contrecoup du premier vrai goulot d'étranglement financier sur le déploiement physique de l'IA.",
+      "explanation": "Le soulagement aura été de courte durée pour les actionnaires du champion mondial des puces pour l'IA. En retombant à 124,70 dollars à Wall Street, Nvidia a entièrement effacé l'envolée boursière déclenchée le 23 novembre par le retour inattendu de Jensen Huang, son fondateur emblématique contraint à la démission une dizaine de jours plus tôt suite à des révélations intimes.\n\nMais le dossier a rapidement quitté la rubrique des faits divers pour le terrain géopolitique à haut risque. Soupçonné d'avoir frayé avec une femme d'affaires liée au renseignement chinois et interrogé sur d'éventuels contournements d'embargo sur ses puces les plus avancées, Jensen Huang subit les foudres d'auditions sous haute tension au Congrès américain, semant le doute sur la pérennité de son leadership.",
+      "analogy": "C'est comme un pilote d'élite rappelé au volant en catastrophe mais aussitôt convoqué par les juges de course pour infraction grave au règlement technique.",
+      "takeaway": "La valorisation de Nvidia redevient l'otage des tensions sino-américaines : toute sanction ou nouvelle crise de gouvernance fragiliserait l'ensemble de l'écosystème tech.",
       "tags": [
-        "Semi-conducteurs",
-        "Data Centers",
-        "Bourse"
+        "Nvidia",
+        "Bourse",
+        "Semi-conducteurs"
       ],
       "impact": "Fort",
       "source": "BFM Bourse",
-      "source_url": "https://www.tradingsat.com/stmicroelectronics-NL0000226223/actualites/stmicroelectronics-une-perspective-terrifiante-l-arret-d-un-gigantesque-chantier-de-centre-de-donnees-secoue-les-valeurs-de-l-ia-schneider-electric-et-stmicro-reculent-a-paris-1175440.html",
-      "published_at": "2026-12-11T08:57:42Z",
+      "source_url": "https://www.tradingsat.com/nvidia-US67066G1040/actualites/nvidia-retour-a-la-case-depart-en-bourse-pour-nvidia-qui-efface-tous-les-gains-realises-depuis-le-retour-de-jensen-huang-1175479.html",
+      "published_at": "2026-12-11T14:47:31Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2
     },
     {
-      "id": "finance-fn2",
+      "id": "finance-fn17",
       "category": "finance",
-      "title": "Wall Street reprend son souffle après les secousses sur l'IA",
-      "summary": "Les indices américains se stabilisent après de violents dégagements déclenchés par la perspective de taux d'intérêt durablement élevés. Le marché évalue la solidité du secteur technologique face au renchérissement du coût du capital.",
+      "title": "Panda bonds : pourquoi le Brésil emprunte en yuans pour esquiver le dollar",
+      "summary": "Le gouvernement brésilien se tourne vers le marché obligataire chinois afin de diversifier ses financements souverains. Une manœuvre stratégique pour réduire son exposition directe aux pressions diplomatiques et financières de Washington.",
       "tldr": [
-        "Stabilisation des valeurs tech américaines après une vague de ventes",
-        "Pression renouvelée par la perspective de taux directeurs plus élevés",
-        "Sensibilité accrue des investissements massifs dans l'IA au coût du crédit"
+        "Émission d'obligations en monnaie chinoise (Panda bonds) par l'État brésilien.",
+        "Stratégie délibérée du président Lula pour atténuer la dépendance au billet vert.",
+        "Tensions accrues avec Washington, qui scrute les partenariats avec la Chine."
       ],
-      "explanation": "Les marchés boursiers américains retrouvent un semblant de calme après une phase de correction brutale qui a frappé l'ensemble des valeurs technologiques. L'élément déclencheur réside dans les anticipations monétaires : la perspective de taux directeurs plus élevés renchérit immédiatement le coût de la dette et comprime les multiples de valorisation des entreprises de croissance.\n\nDans un secteur où les investissements matériels en intelligence artificielle se comptent en dizaines de milliards de dollars, chaque point de taux supplémentaire alourdit le fardeau financier. Les investisseurs opèrent désormais un tri rigoureux, exigeant des retours sur investissement plus rapides plutôt que des promesses à long terme.",
-      "analogy": "C'est comme souscrire un crédit immobilier à taux variable pour rénover une maison : si les taux grimpent en plein chantier, chaque nouvel étage coûte beaucoup plus cher à financer.",
-      "takeaway": "Ce que ça change concrètement : la fin de l'argent gratuit contraint les géants de la tech à justifier chaque euro de CapEx IA sous peine de sanctions boursières immédiates.",
+      "explanation": "Le président brésilien Lula accélère sa politique d'émancipation financière en recourant aux « Panda bonds », des titres de dette émis par des entités étrangères directement libellés en yuans sur le marché intérieur chinois. Cette initiative permet à Brasilia d'élargir son vivier de créanciers tout en contournant l'hégémonie traditionnelle des marchés new-yorkais.\n\nCette décision s'inscrit dans un climat géopolitique rugueux où les États-Unis multiplient les pressions diplomatiques contre leurs partenaires commerciaux trop proches de Pékin. En ancrant une partie de sa dette dans la devise de son premier partenaire commercial, le Brésil sécurise ses circuits financiers face aux risques de sanctions ou de chantage au dollar.",
+      "analogy": "C'est comme ouvrir un second compte bancaire dans un établissement étranger concurrent pour éviter qu'un créancier unique ne contrôle toutes vos marges de manœuvre.",
+      "takeaway": "Une étape symbolique mais concrète de dédollarisation des émergents, ouvrant la voie à d'autres souverains vers les capitaux chinois.",
       "tags": [
-        "Wall Street",
-        "Tech",
-        "Taux"
+        "Brésil",
+        "Dédollarisation",
+        "Chine"
       ],
       "impact": "Modéré",
-      "source": "Financial Times Tech",
-      "source_url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
-      "published_at": "2026-12-11T14:46:18Z",
+      "source": "Le Monde Économie",
+      "source_url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html",
+      "published_at": "2026-12-12T16:30:07Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2
     },
     {
-      "id": "finance-fn5",
-      "category": "finance",
-      "title": "IA : les modèles américains creusent l'écart sur la Chine",
-      "summary": "Aucun modèle d'intelligence artificielle chinois ne figure désormais dans le top 10 du classement de référence d'Artificial Analysis. Les firmes américaines compensent le différentiel de coût grâce à une avance nette en matière de performances pures.",
-      "tldr": [
-        "Absence totale de modèles chinois dans le top 10 d'Artificial Analysis",
-        "Avance technique marquée des laboratoires et géants américains",
-        "L'argument du coût plus faible ne suffit plus à combler l'écart technologique"
-      ],
-      "explanation": "Le classement de référence de l'organisme de benchmark Artificial Analysis révèle un décrochage des modèles chinois face à leurs concurrents américains. Malgré des tarifs souvent très agressifs sur l'inférence, aucune solution développée en Chine ne parvient aujourd'hui à se hisser parmi les dix meilleures architectures mondiales.\n\nCette situation souligne l'efficacité des investissements colossaux réalisés aux États-Unis dans l'infrastructure de calcul et les puces de pointe. La puissance de calcul et la sophistication algorithmique permettent aux modèles américains de dominer les cas d'usage à haute valeur ajoutée, reléguant la concurrence tarifaire au second plan.",
-      "analogy": "C'est l'équivalent d'une écurie de Formule 1 qui tente de compenser un moteur moins puissant en vendant ses pièces moins cher : sur la piste, seul le chrono final compte.",
-      "takeaway": "Ce que ça change concrètement : la dépendance de l'écosystème logiciel mondial aux API et modèles souverains américains reste écrasante sur les déploiements stratégiques.",
-      "tags": [
-        "IA",
-        "Benchmark",
-        "Géopolitique"
-      ],
-      "impact": "Modéré",
-      "source": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-      "published_at": "2026-12-11T01:35:49Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 2
-    },
-    {
-      "id": "culture-cu23",
+      "id": "culture-cu5",
       "category": "culture",
-      "title": "Cyberpunk Night City Stories : Netflix réinvite Keanu Reeves en animation",
-      "summary": "CD Projekt Red et Netflix poursuivent leur collaboration avec une série animée anthologique tirée du jeu vidéo. Keanu Reeves y reprendra vocalement son rôle culte du rockerboy Johnny Silverhand.",
+      "title": "Le Neveu du Magicien : Greta Gerwig dévoile sa vision de la création de Narnia",
+      "summary": "Netflix partage les premières images des coulisses de l'adaptation du Neveu du Magicien par Greta Gerwig. La cinéaste y explore la genèse de l'univers féerique avec Daniel Craig au casting.",
       "tldr": [
-        "Nouvelle série animée d'anthologie produite par Netflix et CD Projekt Red",
-        "Retour officiel de Keanu Reeves pour prêter sa voix à Johnny Silverhand",
-        "Format choral développé par une équipe de studios d'animation prestigieux"
+        "Vidéo exclusive mêlant extraits de tournage et réflexions artistiques de l'équipe.",
+        "Greta Gerwig sublime le chant originel d'Aslan donnant vie au monde magique.",
+        "Daniel Craig incarne l'oncle Andrew dans ce préquel fondateur de Narnia."
       ],
-      "explanation": "Après le triomphe critique et public de *Cyberpunk: Edgerunners*, l'univers dystopique de Mike Pondsmith s'étoffe sur Netflix avec un nouveau projet d'envergure baptisé *Cyberpunk: Night City Stories*. Révélée lors des Game Awards par une bande-annonce percutante, cette création adopte une structure anthologique pour explorer différentes tranches de vie criminelles et corporatistes au sein de la mégalopole.\n\nL'attraction majeure de cette série réside dans la participation confirmée de Keanu Reeves, qui réenfile le perfecto virtuel de Johnny Silverhand. Confiée à plusieurs studios d'animation renommés, cette production entend approfondir la mythologie d'un jeu qui s'est désormais vendu à plus de 40 millions d'exemplaires à travers le monde.",
-      "analogy": "Si vous avez dévoré l'intensité tragique de *Cyberpunk: Edgerunners* ou l'univers cyberpunk d'*Akira*, ce projet anthologique est incontournable.",
-      "takeaway": "Pourquoi le mettre sur votre radar : le retour du duo CD Projekt / Netflix avec Keanu Reeves au micro promet un nouvel étalon pour l'animation SF pour adultes.",
+      "explanation": "Le renouveau cinématographique du Monde de Narnia sur Netflix franchit une étape séduisante. Dans une vidéo dévoilant les coulisses de la production, la réalisatrice Greta Gerwig partage sa fascination d'enfance pour ce préquel mythique de C.S. Lewis, centré sur la création même du royaume par le chant souverain du lion Aslan.\n\nLe projet s'annonce visuellement audacieux et intimiste, porté par des décors soignés et une interprétation prestigieuse, avec notamment Daniel Craig dans le rôle du machiavélique et excentrique oncle Andrew. L'accent mis sur la poésie de la genèse promet une relecture bien plus littéraire et profonde que les précédentes adaptations du cycle fantastique.",
+      "analogy": "Si vous aimez les mythes fondateurs majestueux à la Tolkien et les grandes épopées féeriques d'apprentissage, surveillez ce renouveau de Narnia.",
+      "takeaway": "Un projet à surveiller de très près pour voir si Gerwig parvient à hisser Narnia au rang des sagas de fantasy d'auteur les plus ambitieuses du streaming.",
       "tags": [
-        "Cyberpunk",
-        "Netflix",
+        "Narnia",
+        "Fantasy",
+        "Netflix"
+      ],
+      "impact": "Modéré",
+      "source": "Elbakin.net",
+      "source_url": "https://www.elbakin.net/news/1905/un-nouvel-apercu-pour-le-neveu-du-magicien",
+      "published_at": "2026-12-12T10:29:00Z",
+      "media_type": "Film",
+      "release_fr": "À confirmer · FR",
+      "universe": "Fantasy",
+      "read_minutes": 2
+    },
+    {
+      "id": "culture-cu7",
+      "category": "culture",
+      "title": "Planeswalker : la série Netflix adaptée de Magic: The Gathering datée pour 2027",
+      "summary": "L'univers légendaire de cartes à collectionner prendra vie sur Netflix avec la série Planeswalker en 2027. Piloté par Terry Matalas, le projet vise un public très large sans trahir son lore mythologique.",
+      "tldr": [
+        "Lancement officiel de la série en prises de vues réelles prévu pour 2027.",
+        "Le showrunner Terry Matalas promet une accessibilité narrative totale.",
+        "Exploration des mondes infinis et des arpenteurs emblématiques du multivers de cartes."
+      ],
+      "explanation": "Après des années d'annonces et d'incertitudes, l'adaptation du multivers culte de Magic: The Gathering se concrétise enfin chez Netflix sous le titre Planeswalker. Le projet est désormais chapeauté par le showrunner Terry Matalas, bien décidé à concilier la complexité des intrigues magiques avec une narration accessible au grand public.\n\nLa promesse est de bâtir une grande saga de fantasy moderne à travers différents plans dimensionnels, en mettant en avant les mages d'élite capables de franchir les mondes. Une ambition d'envergure qui pourrait enfin donner à l'illustre jeu de stratégie sur table sa déclinaison narrative de référence à l'écran.",
+      "analogy": "Si vous aimez les vastes multivers magiques et les intrigues épiques d'arcanistes surpuissants, surveillez cette première incursion en live-action.",
+      "takeaway": "Le projet le plus ambitieux de transposition d'un univers ludique de fantasy depuis The Witcher, à surveiller dès ses premières images officielles.",
+      "tags": [
+        "Magic",
+        "Planeswalker",
         "Série"
       ],
-      "impact": "Fort",
-      "source": "Écran Large",
-      "source_url": "https://www.ecranlarge.com/series/news/netflix-serie-cyberpunk-night-city-stories-keanu-reeves",
-      "published_at": "2026-12-11T11:45:00Z",
+      "impact": "Veille",
+      "source": "Reactor Fantasy",
+      "source_url": "https://reactormag.com/planeswalker-netflix-magic-the-gathering-series-2027",
+      "published_at": "2026-12-11T15:38:01Z",
       "media_type": "Série",
-      "release_fr": "À confirmer · FR",
-      "universe": "Cinéma",
-      "read_minutes": 2
+      "release_fr": "2027",
+      "universe": "Fantasy",
+      "read_minutes": 1
     },
     {
-      "id": "culture-cu3",
+      "id": "culture-cu4",
       "category": "culture",
-      "title": "Witch on the Holy Night s'offre une sortie dans les salles françaises",
-      "summary": "L'adaptation cinématographique du visual novel culte du studio Type-Moon confirme son arrivée sur grand écran en France. Le long-métrage bénéficie pour l'occasion d'une bande-annonce officielle doublée en français.",
+      "title": "The Cat and the Dragon : saison 2 annoncée pour janvier 2027 chez OLM",
+      "summary": "La touchante fantasy féline The Cat and the Dragon s'offre une deuxième saison dès janvier 2027. Le studio OLM dévoile un nouveau trailer mêlant tendresse familiale et combats de protection féroces.",
       "tldr": [
-        "Sortie en salles françaises confirmée à partir du 27 janvier",
-        "Adaptation officielle du visual novel emblématique de Type-Moon",
-        "Diffusion d'un premier trailer officiel doublé en français"
+        "Diffusion de la saison 2 confirmée pour le 9 janvier 2027 (12 épisodes).",
+        "Nouveau trailer riche en action et émotion signé par le studio OLM.",
+        "Un dragon adopté par une portée de chats défend sa famille contre les chasseurs."
       ],
-      "explanation": "L'univers étendu du Nasuverse continue son expansion au cinéma avec l'arrivée sur les écrans français de *Witch on the Holy Night* (Mahoutsukai no Yoru). L'histoire plonge dans le Japon des années 1980 pour suivre l'apprentissage de la jeune magicienne Aoko Aozaki, contrainte de cohabiter avec une sorcière solitaire et un lycéen ordinaire dans un manoir chargé de mystères.\n\nSignée par le studio ufotable, reconnu mondialement pour son travail d'animation sur *Fate/stay night* et *Demon Slayer*, cette adaptation sur grand écran promet une maestria visuelle rare. La confirmation d'une sortie en salles et d'un doublage français témoigne de l'engouement croissant du public hexagonal pour les récits de fantasy urbaine japonaise.",
-      "analogy": "Si vous aimez la fantasy urbaine sombre et millimétrée de *Fate/Zero* ou les duels magiques spectaculaires, surveillez cette sortie en salle.",
-      "takeaway": "Pourquoi le mettre sur votre radar : une production de très haute volée visuelle par ufotable, distribuée en France pour un rendez-vous cinéma d'animation incontournable.",
+      "explanation": "Le studio OLM a révélé une seconde bande-annonce chargée d'émotion pour officialiser le retour de The Cat and the Dragon (Neko to Ryuu). Prévue sur douze épisodes à compter du 9 janvier 2027, cette nouvelle saison replonge dans la vie insolite d'un reptile colossal élevé avec bienveillance par une communauté de chats ordinaires.\n\nMais derrière cette façade bucolique et humoristique, le récit prend une teinte plus dramatique. Protecteur indéfectible des siens face à des braconniers humains impitoyables, ce dragon dévoué devra à nouveau mobiliser sa puissance primordiale pour repousser les assauts du monde des aventuriers.",
+      "analogy": "Si vous aimez la douceur feutrée de Natsume Yuujinchou alliée à la noblesse protectrice des créatures mythologiques, surveillez ce retour.",
+      "takeaway": "Une proposition originale au croisement de la tranche de vie tendre et de la fantasy animalière épique, idéale pour débuter l'année 2027.",
       "tags": [
-        "Animé",
-        "Cinéma",
-        "Type-Moon"
+        "Anime",
+        "Fantasy",
+        "Animation"
       ],
-      "impact": "Modéré",
-      "source": "Crunchyroll News FR",
-      "source_url": "https://crunchyroll.com/fr/news/latest/2026/12/11/witch-on-the-holy-night-film-trailer-doublage-vf",
-      "published_at": "2026-12-11T14:00:00Z",
-      "media_type": "Film",
+      "impact": "Veille",
+      "source": "Adala News",
+      "source_url": "https://adala-news.fr/2026/12/lanime-the-cat-and-the-dragon-saison-2-en-trailer-2",
+      "published_at": "2026-12-12T14:03:54Z",
+      "media_type": "Animé",
       "release_fr": "Janvier 2027",
       "universe": "Animé",
       "read_minutes": 1
     },
     {
-      "id": "culture-cu7",
+      "id": "culture-cu11",
       "category": "culture",
-      "title": "Insta360 dévoile sa caméra X6 collector aux couleurs de Harry Potter",
-      "summary": "Pour célébrer les 25 ans du premier volet de la saga, Insta360 lance une édition limitée de sa caméra d'action X6. L'appareil intègre un design inspiré de Poudlard, des accessoires thématisés et des contrôles par gestes magiques.",
+      "title": "The Unwanted Undead Adventurer : la saison 2 de l'odyssée squelettique pour avril 2027",
+      "summary": "L'aventurier Rentt Faina continuera son évolution existentielle au printemps 2027 avec la saison 2 de The Unwanted Undead Adventurer. Une annonce vidéo confirme la reprise de son ascension souterraine.",
       "tldr": [
-        "Coffret collector commercialisé à 849 € pour les 25 ans de la saga",
-        "Accessoires exclusifs dont une perche baguette et un cache Choixpeau",
-        "Interface logicielle aux couleurs des maisons de Poudlard et gestes magiques"
+        "Diffusion de la saison 2 officialisée pour avril 2027 avec un teaser vidéo.",
+        "Poursuite de la quête de Rentt, aventurier métamorphosé en mort-vivant.",
+        "Un système de progression méthodique au cœur des donjons et de la nécromancie."
       ],
-      "explanation": "Le fabricant de caméras à 360 degrés Insta360 s'associe à la franchise Harry Potter pour proposer un modèle X6 en édition limitée. Habillé d'une finition bleu et or avec des reliefs évoquant l'échiquier géant de *L'École des sorciers*, le boîtier s'accompagne d'une réplique de billet pour le Poudlard Express et d'une lettre d'admission personnalisée.\n\nOutre les objets physiques comme la perche télescopique façon baguette magique et la protection d'objectif en forme de Choixpeau magique, le constructeur a adapté son système embarqué. L'interface propose des thèmes visuels dédiés aux quatre maisons de l'école ainsi qu'un contrôle de la captation par des mouvements de sorts spécifiques.",
-      "analogy": "Si vous aimez le matériel tech haut de gamme et les objets de collection sous licence officielle du monde des sorciers, ce pack vise l'intersection exacte.",
-      "takeaway": "Pourquoi le mettre sur votre radar : un crossover technologique atypique et très soigné qui célèbre le quart de siècle de la saga cinématographique.",
+      "explanation": "Dévoré par un dragon au fond d'un labyrinthe inexploré puis réveillé sous la forme d'un modeste squelette, l'infatigable Rentt Faina reprendra du service en avril 2027. L'annonce vidéo diffusée confirme la mise en production de la saison 2 de cette adaptation très suivie du light novel éponyme.\n\nLoin des poncifs de surpuissance immédiate, la saga séduit par son approche patiente et quasi artisanale de l'exploration de donjons : privé de chair humaine, le héros compense par une décennie d'expérience tactique et absorbe patiemment l'énergie de ses proies pour franchir les paliers de l'évolution biologique et magique.",
+      "analogy": "Si vous aimez les sagas de donjons rigoureuses où la survie dépend de l'expérience tactique et de l'ingéniosité plutôt que de pouvoirs divins, surveillez Rentt.",
+      "takeaway": "Une suite attendue par les amateurs de dark fantasy d'exploration méthodique et de récits de résilience magique.",
       "tags": [
-        "Harry Potter",
-        "Tech",
-        "Collector"
+        "Anime",
+        "Fantasy",
+        "Donjon"
       ],
       "impact": "Veille",
-      "source": "La Gazette du Sorcier",
-      "source_url": "https://www.gazette-du-sorcier.com/artisanat-moldu/produits-derives/insta360-propose-de-controler-sa-camera-x6-avec-des-sorts-de-harry-potter",
-      "published_at": "2026-12-09T15:24:48Z",
-      "media_type": "Jeu / Univers",
-      "release_fr": "À confirmer · FR",
-      "universe": "Harry Potter",
-      "read_minutes": 2
-    },
-    {
-      "id": "culture-cu12",
-      "category": "culture",
-      "title": "Black Night Parade adapté en série animée pour 2027",
-      "summary": "Le manga décalé de Hikaru Nakamura va avoir droit à une adaptation télévisée sous l'égide de Good Smile Company. La série fera ses débuts sur les écrans au cours de l'année 2027.",
-      "tldr": [
-        "Diffusion programmée de la série animée pour le courant 2027",
-        "Adaptation du manga original signé par Hikaru Nakamura",
-        "Projet mené en production par le studio Good Smile Company"
-      ],
-      "explanation": "L'univers singulier de Hikaru Nakamura, autrice renommée de *Saint Young Men* et *Arakawa Under the Bridge*, prendra vie en animation avec *Black Night Parade*. Le récit suit Miharu Hino, un jeune homme sans perspective d'avenir embauché malgré lui par une entreprise secrète dirigée par un Père Noël noir, chargée de livrer des cadeaux douteux aux enfants peu sages.\n\nLa société de production Good Smile Company a officialisé le projet avec un premier visuel promotionnel, un extrait vidéo et la distribution des rôles principaux. Ce mélange d'absurde, de critique sociale du monde du travail et de conte fantastique hivernal s'annonce comme l'une des comédies fantastiques à suivre de près.",
-      "analogy": "Si vous aimez l'humour absurde et la fantaisie urbaine décalée d'œuvres comme *Arakawa Under the Bridge*, surveillez ce projet atypique.",
-      "takeaway": "Pourquoi le mettre sur votre radar : une comédie noire et fantastique portée par la plume d'une mangaka majeure, idéale pour renouveler le genre.",
-      "tags": [
-        "Animé",
-        "Manga",
-        "Fantasy"
-      ],
-      "impact": "Veille",
-      "source": "MyAnimeList News",
-      "source_url": "https://myanimelist.net/news/75043889?_location=rss",
-      "published_at": "2026-12-11T09:20:14Z",
+      "source": "Adala News",
+      "source_url": "https://adala-news.fr/2026/12/the-unwanted-undead-adventurer-saison-2-date-de-sortie-annonce-video",
+      "published_at": "2026-12-12T10:35:47Z",
       "media_type": "Animé",
       "release_fr": "Printemps 2027",
       "universe": "Animé",
-      "read_minutes": 2
+      "read_minutes": 1
     }
   ],
   "pipeline_stats": {
-    "feeds_total": 32,
-    "feeds_ok": 32,
-    "raw_items_scanned": 442,
+    "feeds_total": 33,
+    "feeds_ok": 31,
+    "raw_items_scanned": 451,
     "candidates_triaged": 104,
     "articles_published": 17,
     "triage_model": "gemini-flash-lite-latest",
     "writer_model": "gemini-flash-latest",
-    "prompt_tokens": 15404,
-    "completion_tokens": 9329,
-    "total_tokens": 24733,
-    "estimated_cost_usd": 0.02399,
+    "prompt_tokens": 39131,
+    "completion_tokens": 20560,
+    "total_tokens": 96678,
+    "estimated_cost_usd": 0.05031,
     "stages": [
       {
         "stage": "1 · Curateur",
         "role": "Triage, dédoublonnage et sélection des sujets à fort signal",
         "model": "gemini-flash-lite-latest",
-        "prompt_tokens": 8004,
-        "completion_tokens": 786,
-        "total_tokens": 8790,
-        "duration_ms": 2127,
-        "estimated_cost_usd": 0.001115
+        "prompt_tokens": 8190,
+        "completion_tokens": 775,
+        "total_tokens": 8965,
+        "duration_ms": 2232,
+        "estimated_cost_usd": 0.001129
       },
       {
         "stage": "3a · Rédacteur Tech",
         "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 3701,
-        "completion_tokens": 4861,
-        "total_tokens": 8562,
-        "duration_ms": 26997,
-        "estimated_cost_usd": 0.013263
+        "prompt_tokens": 3894,
+        "completion_tokens": 1502,
+        "total_tokens": 12082,
+        "duration_ms": 57409,
+        "estimated_cost_usd": 0.004923
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-flash-latest",
+        "prompt_tokens": 3894,
+        "completion_tokens": 2200,
+        "total_tokens": 12082,
+        "duration_ms": 64646,
+        "estimated_cost_usd": 0.006668
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-flash-latest",
+        "prompt_tokens": 3894,
+        "completion_tokens": 1255,
+        "total_tokens": 12082,
+        "duration_ms": 60477,
+        "estimated_cost_usd": 0.004306
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-3.5-flash",
+        "prompt_tokens": 3894,
+        "completion_tokens": 3396,
+        "total_tokens": 12082,
+        "duration_ms": 38751,
+        "estimated_cost_usd": 0.009658
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-3.5-flash",
+        "prompt_tokens": 3894,
+        "completion_tokens": 1926,
+        "total_tokens": 12082,
+        "duration_ms": 36863,
+        "estimated_cost_usd": 0.005983
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-3.5-flash",
+        "prompt_tokens": 3894,
+        "completion_tokens": 1862,
+        "total_tokens": 12082,
+        "duration_ms": 36797,
+        "estimated_cost_usd": 0.005823
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-flash-lite-latest",
+        "prompt_tokens": 3894,
+        "completion_tokens": 3909,
+        "total_tokens": 7803,
+        "duration_ms": 11912,
+        "estimated_cost_usd": 0.001953
       },
       {
         "stage": "3b · Rédacteur Finance & Culture",
-        "role": "Décryptage marchés & radar sorties France (fantasy, Harry Potter, animés)",
+        "role": "Décryptage marchés & radar sorties France (fantasy, imaginaire, livres, films & animés)",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 2171,
-        "completion_tokens": 3491,
-        "total_tokens": 5662,
-        "duration_ms": 34055,
-        "estimated_cost_usd": 0.009379
+        "prompt_tokens": 2352,
+        "completion_tokens": 3588,
+        "total_tokens": 5940,
+        "duration_ms": 28438,
+        "estimated_cost_usd": 0.009676
       },
       {
         "stage": "4 · Rédacteur en Chef",
-        "role": "Titre de Une, chapeau exécutif et 3 points clés à lire en premier",
+        "role": "Titre de Une, chapeau exécutif et 3 points clés avant le stand-up",
         "model": "gemini-flash-lite-latest",
-        "prompt_tokens": 1528,
-        "completion_tokens": 191,
-        "total_tokens": 1719,
-        "duration_ms": 1080,
-        "estimated_cost_usd": 0.000229
+        "prompt_tokens": 1331,
+        "completion_tokens": 147,
+        "total_tokens": 1478,
+        "duration_ms": 812,
+        "estimated_cost_usd": 0.000192
       }
     ]
   }
