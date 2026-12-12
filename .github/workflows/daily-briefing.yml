@@ -60,13 +60,7 @@ jobs:
           python3 pipeline/run_daily.py $ARGS
 
       - name: Valider les fichiers JSON générés
-        run: |
-          python3 -c '
-          import json, pathlib
-          latest = json.loads(pathlib.Path("docs/data/latest.json").read_text(encoding="utf-8"))
-          assert latest.get("articles"), "Aucun article dans latest.json"
-          print(f"OK: Édition n°{latest[\"edition_number\"]} — {len(latest[\"articles\"])} articles, {latest[\"pipeline_stats\"][\"total_tokens\"]} tokens.")
-          '
+        run: python3 pipeline/validate.py
 
       - name: Publier la nouvelle édition sur main
         run: |
