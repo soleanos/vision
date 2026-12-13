@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-12T21:26:34Z",
-  "latest": "2026-12-12",
+  "updated_at": "2026-12-13T20:14:15Z",
+  "latest": "2026-12-13",
   "editions": [
+    {
+      "date": "2026-12-13",
+      "date_label": "Dimanche 13 décembre 2026",
+      "edition_number": 3,
+      "headline": "IA : gains de code massifs et dépendance cognitive mesurée",
+      "article_count": 17,
+      "read_minutes": 14,
+      "file": "data/editions/2026-12-13.json"
+    },
     {
       "date": "2026-12-12",
       "date_label": "Samedi 12 décembre 2026",
