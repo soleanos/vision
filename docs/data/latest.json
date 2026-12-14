@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-13",
-  "date_label": "Dimanche 13 décembre 2026",
-  "generated_at": "2026-12-13T20:14:15Z",
-  "edition_number": 3,
-  "headline": "IA : gains de code massifs et dépendance cognitive mesurée",
-  "lead": "Entre optimisation de code par agents, records d'infrastructure et tensions sur le matériel, l'actualité met en lumière les nouveaux équilibres de l'écosystème numérique.",
+  "date": "2026-12-14",
+  "date_label": "Lundi 14 décembre 2026",
+  "generated_at": "2026-12-14T23:10:36Z",
+  "edition_number": 4,
+  "headline": "IA temps réel, Java optimisé et infrastructures sous tension",
+  "lead": "L'actualité est dominée par les avancées en IA générative temps réel, les optimisations de performance Java et les investissements massifs dans les infrastructures cloud.",
   "standup_brief": [
-    "Nvidia Nanolize allège les bases de code de 59% grâce à des agents spécialisés.",
-    "AWS CloudFront encaisse un pic historique de 122 Tbps pour GTA VI.",
-    "Une étude Anthropic révèle que 62% des utilisateurs constatent un déclin d'autonomie."
+    "OpenAI et Google unifient leurs assistants et accélèrent l'exécution visuelle.",
+    "Oracle et Cloudflare déploient des optimisations majeures pour le cloud et Java.",
+    "La dette liée aux puces IA dépasse 200 milliards de dollars."
   ],
   "total_read_minutes": 14,
   "full_read_minutes": 31,
@@ -22,27 +22,54 @@
   },
   "articles": [
     {
-      "id": "ia-ia8",
+      "id": "ia-ia3",
       "category": "ia",
-      "title": "Nvidia Nanolize : réécrire et alléger le code jusqu'à 59% grâce aux agents",
-      "summary": "Nvidia présente Nanolize, un système d'agents IA conçu pour reconstruire les bases de code obèses en supprimant 45 à 59 % des lignes superflues. Sa force repose sur une séparation stricte entre l'agent qui code et celui qui rédige les tests.",
+      "title": "OpenAI Skydive : le contrôle de l'ordinateur en direct par flux vidéo",
+      "summary": "OpenAI présente Skydive, une interface permettant à ChatGPT de contrôler un ordinateur en temps réel via la voix ou le texte. En remplaçant les captures d'écran successives par un flux vidéo continu, le système multiplie par dix sa vitesse d'exécution.",
       "tldr": [
-        "Réduction moyenne de 45 à 59 % de la taille du code sur des projets complexes.",
-        "Architecture découplée : un agent écrit le code, un second agent indépendant conçoit les tests.",
-        "Cible directe contre le 'code bloat' amplifié par la génération automatique de code."
+        "Skydive pilote l'ordinateur en direct par la voix ou le texte, avec reprise en main utilisateur possible.",
+        "Le modèle s'appuie sur un flux vidéo continu du bureau plutôt que sur des captures d'écran séquentielles.",
+        "La vitesse d'exécution est annoncée plus de dix fois supérieure aux versions précédentes grâce à GPT-6."
       ],
-      "explanation": "Avec les années, les logiciels s'alourdissent de briques de compatibilité, de fonctions utilitaires orphelines et d'options rarement utilisées. L'arrivée de l'IA générative accélère même ce phénomène en injectant du code à la chaîne sans vision d'ensemble. Pour contrer cette dérive, Nvidia Research a développé Nanolize, un outil pensé pour réécrire entièrement une base de code en ne gardant que l'essentiel.\n\nLe point clé réside dans sa méthode de validation. Pour éviter que l'IA ne s'accorde des raccourcis en trichant sur ses propres vérifications, Nvidia sépare strictement l'agent qui produit le code source de l'agent qui génère la suite de tests. Ce cloisonnement garantit que le comportement attendu reste préservé pendant que la structure interne est drastiquement élaguée.",
-      "analogy": "C'est comme confier le grand ménage de printemps de votre maison à deux personnes : l'une vide et range les placards, tandis que l'autre, liste des objets vitaux en main, vérifie méticuleusement que rien d'indispensable n'a été jeté.",
-      "takeaway": "La dette technique et le code mort ne se corrigent plus seulement par du refactoring manuel : des agents spécialisés et audités par des tests croisés ouvrent la voie à des purges automatisées massives.",
+      "explanation": "Jusqu'ici, faire piloter une interface graphique par une IA tenait du calvaire : le modèle demandait une capture d'écran, prenait le temps de l'analyser, cliquait à un endroit, puis reprenait une capture pour voir si le bouton avait bien réagi. Ce cycle haché entraînait une latence colossale et rendait l'expérience fastidieuse.\n\nAvec Skydive, OpenAI revoit l'architecture de zéro en s'appuyant sur sa famille de modèles GPT-6. L'ordinateur envoie désormais un flux vidéo continu de l'écran, pendant que les consignes vocales arrivent en flux tendu sous forme de tokens audio. Le modèle réagit ainsi sans temps mort, voit ses propres actions se dérouler et ajuste ses mouvements de souris ou sa frappe au clavier en direct.",
+      "analogy": "C'est comme conduire une voiture en regardant la route par le pare-brise plutôt qu'en prenant une photo Polaroid toutes les cinq secondes pour décider de tourner le volant.",
+      "takeaway": "L'automatisation des tâches sur poste client franchit un cap de réactivité majeur, ouvrant la voie à des assistants capables de manipuler nos logiciels métiers sans API dédiée.",
       "tags": [
-        "IA",
-        "Refactoring",
-        "Architecture"
+        "Agent IA",
+        "Vision",
+        "OpenAI"
       ],
       "impact": "Fort",
       "source": "The Decoder",
-      "source_url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
-      "published_at": "2026-12-13T15:08:42Z",
+      "source_url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
+      "published_at": "2026-12-14T20:08:32Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2
+    },
+    {
+      "id": "ia-ia9",
+      "category": "ia",
+      "title": "ChatGPT : fin des onglets, le mode agent Work fusionne dans le chat",
+      "summary": "OpenAI supprime la séparation entre son mode conversationnel classique et ses agents Work pour tout regrouper dans un fil unique. Le système ajuste désormais son niveau de raisonnement de manière fluide selon la complexité de la demande.",
+      "tldr": [
+        "Suppression des onglets séparés 'Chat' et 'Work' au profit d'une interface unifiée.",
+        "Un routeur interne bascule automatiquement vers des agents complexes selon le prompt.",
+        "Les actions lourdes comme la navigation web requièrent la validation explicite de l'utilisateur."
+      ],
+      "explanation": "La coexistence d'un onglet classique pour discuter et d'un onglet Work pour lancer des actions complexes créait une friction inutile : l'utilisateur ne savait jamais quel mode choisir au départ. OpenAI s'aligne sur l'approche de son concurrent Anthropic en masquant cette complexité derrière un routeur intelligent.\n\nDésormais, tout démarre dans une conversation ordinaire. Si la demande reste théorique, le modèle répond simplement ; si l'utilisateur ordonne une action concrète comme résilier un abonnement, ChatGPT élève son niveau de raisonnement, déclenche un navigateur interne et active ses agents en tâche de fond, après accord explicite.",
+      "analogy": "C'est comme avoir un conseiller qui répond calmement à vos questions au guichet et qui enfile sa casquette de technicien sans vous faire changer de bureau dès que vous lui confiez une tâche pratique.",
+      "takeaway": "L'expérience utilisateur des agents IA se simplifie radicalement : plus besoin de choisir manuellement ses outils en amont, le contexte dicte l'escalade technique.",
+      "tags": [
+        "ChatGPT",
+        "Agents",
+        "UX"
+      ],
+      "impact": "Modéré",
+      "source": "The Decoder",
+      "source_url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat",
+      "published_at": "2026-12-14T19:48:19Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
@@ -51,295 +78,268 @@
     {
       "id": "ia-ia15",
       "category": "ia",
-      "title": "GPT-6.3 Astra pilote un scanner physique en 20 minutes chrono",
-      "summary": "Grâce aux capacités de Computer Use, le modèle GPT-6.3 Astra a appris à contrôler un scanner de microfilms matériel complexe en seulement 20 minutes. Il a ensuite automatisé la numérisation complète d'une bobine sans aucune erreur pour un coût infime.",
+      "title": "Gemini 4 : un assistant proactif réuni dans une conversation unique",
+      "summary": "Google déploie un nouvel agent autonome dans Gemini qui unifie questions rapides, suivi de projets et actions d'arrière-plan. Capable d'initiative, il prépare un briefing matinal personnalisé et n'interrompt l'utilisateur qu'en cas d'urgence.",
       "tldr": [
-        "Prise en main autonome du logiciel ScanPro 3000 via l'interface graphique en 20 min.",
-        "Cadence de 3,7 secondes par page et numérisation d'une bobine entière en moins de deux heures.",
-        "Coût d'environ 50 centimes pour 5 millions de tokens consommés lors de la tâche."
+        "Déploiement du nouvel agent Gemini sur desktop, mobile et web dans plusieurs pays pilotes.",
+        "Centralisation de l'historique, de la voix et des tâches de fond dans un seul fil continu.",
+        "Capacités proactives : briefing matinal basé sur les e-mails et l'agenda, puis silence radio la journée."
       ],
-      "explanation": "Testé par l'historien Mark Humphries, le modèle GPT-6.3 Astra a démontré sa capacité à interagir avec le monde physique par le biais de logiciels spécialisés. En exploitant la vision et le contrôle d'interface ('Computer Use'), l'IA a ajusté en temps réel le défilement du film, le zoom, le contraste et la mise au point sur un scanner professionnel ScanPro 3000.\n\nLe modèle ne s'est pas contenté d'exécuter des clics : il a écrit son propre script d'optimisation et généré une compétence réutilisable pour les sessions futures. Le travail a été réalisé à une vitesse de 3,7 secondes par page, en classant et nommant les fichiers de manière cohérente, le tout pour un demi-dollar de jetons.",
-      "analogy": "C'est comme installer un stagiaire devant une machine industrielle complexe avec son manuel, le voir maîtriser les boutons en 20 minutes, puis écrire un script parfait pour piloter la console dix fois plus vite qu'un humain.",
-      "takeaway": "L'interaction des modèles avec les logiciels d'entreprise ('Computer Use') dépasse le simple web scraping et commence à automatiser du matériel physique via ses applications de pilotage.",
+      "explanation": "Google transforme Gemini pour en faire un véritable assistant du quotidien capable d'agir sans sollicitation permanente. Fini le morcellement où chaque tâche nécessite une nouvelle session : l'agent garde le fil contextuel, qu'on lui parle de vive voix ou par écrit, et se souvient des plans en cours d'une séance sur l'autre.\n\nLa vraie rupture réside dans sa proactivité mesurée. Chaque matin, l'agent analyse l'agenda et la boîte de réception pour synthétiser les priorités et déceler d'éventuels conflits d'emploi du temps. Le reste du temps, il exécute ses tâches en silence sans spammer de notifications, sauf urgence avérée.",
+      "analogy": "C'est l'équivalent d'un assistant de direction discret qui vous glisse une fiche récapitulative sur votre bureau à huit heures du matin et ne vous dérange plus ensuite, sauf si le bâtiment prend feu.",
+      "takeaway": "L'assistance IA bascule de l'interrogation passive à l'anticipation autonome, déchargeant les équipes du suivi administratif quotidien.",
       "tags": [
-        "IA",
-        "Automatisation",
-        "Hardware"
-      ],
-      "impact": "Fort",
-      "source": "The Decoder",
-      "source_url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
-      "published_at": "2026-12-13T14:35:39Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 2
-    },
-    {
-      "id": "ia-ia1",
-      "category": "ia",
-      "title": "Dépendance aux LLM : 62% des utilisateurs signalent un déclin d'autonomie",
-      "summary": "Une vaste enquête menée par Anthropic auprès de près de 500 000 utilisateurs révèle une inquiétude croissante face à la dépendance cognitive aux modèles d'IA. Sur les participants ayant spontanément abordé le sujet, 62 % constatent une perte d'habitude de réflexion par eux-mêmes.",
-      "tldr": [
-        "215 038 utilisateurs ont spontanément abordé la dépendance à l'IA sur 490 074 sondés.",
-        "62 % de ce groupe observe déjà des signes de sur-dépendance chez eux ou chez autrui.",
-        "La crainte majeure exprimée est la perte progressive de l'esprit critique et d'analyse."
-      ],
-      "explanation": "Anthropic a analysé les retours de près d'un demi-million d'utilisateurs de Claude répartis dans 180 pays. Sans même que la question ne leur soit directement posée, plus de 215 000 personnes ont soulevé le problème de la dépendance à l'IA. Au sein de ce groupe, 62 % admettent subir ou observer une béquille intellectuelle grandissante.\n\nLes témoignages convergent : beaucoup d'utilisateurs remarquent qu'ils ne prennent plus la peine de structurer leur pensée ou d'esquisser un raisonnement avant d'interroger la machine. Le risque pointé du doigt est une atrophie progressive de l'effort cognitif, alimentée par des modèles économiques conçus pour maximiser l'usage continu.",
-      "analogy": "C'est exactement ce qui s'est passé avec le GPS : à force de suivre une voix sans mémoriser la route, on devient incapable de s'orienter seul dès que l'écran s'éteint.",
-      "takeaway": "Avant de déléguer la conception ou la résolution d'un problème à un LLM, forcez-vous à poser par écrit vos propres hypothèses pour préserver vos réflexes d'ingénierie.",
-      "tags": [
-        "IA",
-        "Productivité",
-        "Pratiques"
+        "Google",
+        "Gemini",
+        "Productivité"
       ],
       "impact": "Modéré",
       "source": "The Decoder",
-      "source_url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds",
-      "published_at": "2026-12-13T19:15:52Z",
+      "source_url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
+      "published_at": "2026-12-14T18:52:49Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2
     },
     {
-      "id": "ia-ia22",
+      "id": "ia-ia21",
       "category": "ia",
-      "title": "L'IA progresse rapidement sur le raisonnement complexe et flou",
-      "summary": "Contrairement à l'idée reçue limitant les progrès de l'IA aux tâches mathématiques strictement vérifiables, les modèles comblent l'écart sur des domaines nuancés comme la philosophie ou le droit. Les tâches sans réponse binaire ne constituent plus un mur infranchissable.",
+      "title": "Seed3D 3.0 : ByteDance génère des modèles 3D modulaires en 8K",
+      "summary": "ByteDance dévoile Seed3D 3.0, un modèle capable de générer des objets 3D industriels avec des textures en 8K et une géométrie en 4K. La découpe en pièces étanches indépendantes permet d'alimenter directement des moteurs de simulation physique et de robotique.",
       "tldr": [
-        "Les compétences dures à évaluer progressent grâce à de meilleurs retours et plus de calcul.",
-        "Le benchmark LMCA sur le raisonnement philosophique cible un niveau expert dès 2028.",
-        "La frontière entre logique formelle et jugement subjectif s'estompe rapidement."
+        "Génération d'objets 3D avec géométrie jusqu'en 4K et textures de surface en 8K.",
+        "Découpe automatique en composants étanches et réassemblables pour la simulation physique.",
+        "Contrôle précis de l'objet à partir de 1 à 6 images de référence, avec 5 niveaux de détails."
       ],
-      "explanation": "Une critique récurrente affirme que l'intelligence artificielle plafonne dès qu'il s'agit de jugement stratégique, de nuance légale ou de réflexion philosophique, faute de pouvoir vérifier mathématiquement le résultat. Une analyse des données récentes montre que ce plafond est temporaire : avec des signaux de feedback plus élaborés et davantage de puissance de calcul, les modèles progressent vite sur ces épreuves ouvertes.\n\nSur des bancs de tests réputés difficiles comme LMCA (philosophie), la trajectoire actuelle laisse entrevoir un niveau équivalent à celui d'experts humains dès le début 2028. Le manque de progrès apparent sur certains tests ultra-complexes ressemble au palier que l'on observait autrefois sur les concours de mathématiques avant les percées récentes.",
-      "analogy": "C'est comme un apprenti qui maîtrisait d'abord par cœur la grammaire et les règles d'orthographe, et qui commence désormais à saisir l'ironie et le sous-texte dans les grands romans classiques.",
-      "takeaway": "Ne considérez plus l'analyse contractuelle complexe ou l'arbitrage architectural d'un système comme des bastions définitivement hors de portée des modèles.",
+      "explanation": "La plupart des modèles génératifs 3D produisent un simple bloc creux, visuellement acceptable de loin mais inutilisable en ingénierie. ByteDance change de paradigme avec Seed3D 3.0 en concevant des modèles destinés aux flux de travail réels, du design industriel à la simulation physique.\n\nLe système génère des surfaces dites 'étanches' et découpe les objets complexes en pièces distinctes pouvant être éditées séparément. Des agents IA peuvent ensuite assigner de la masse, des coefficients de frottement ou des articulations précises sur chaque pièce, rendant les maquettes immédiatement exploitables pour entraîner des robots virtuels.",
+      "analogy": "Plutôt que de sculpter une petite voiture en plastique massif d'un seul bloc, le modèle fabrique un set de Lego dont le châssis, les roues et le moteur s'emboîtent parfaitement et peuvent être manipulés séparément.",
+      "takeaway": "La 3D générative quitte le simple rendu visuel pour devenir un outil d'ingénierie et de prototypage physique crédible.",
       "tags": [
-        "IA",
-        "Recherche",
-        "Tendances"
+        "3D",
+        "Robotique",
+        "Simulation"
       ],
       "impact": "Veille",
       "source": "The Decoder",
-      "source_url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect",
-      "published_at": "2026-12-13T13:22:12Z",
+      "source_url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures",
+      "published_at": "2026-12-14T18:11:14Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2
     },
     {
-      "id": "java-jv5",
+      "id": "java-jv3",
       "category": "java",
-      "title": "JDK 28 entre en Rampdown Phase 1 : le périmètre fonctionnel est gelé",
-      "summary": "Le développement de Java 28 franchit une étape charnière avec son entrée en Rampdown Phase One, signifiant le gel des fonctionnalités. L'accent est désormais mis sur la stabilisation et la correction de bugs jusqu'à la sortie officielle.",
+      "title": "Project Leyden : la compilation JIT devancée pour doper le démarrage Java",
+      "summary": "L'équipe du Project Leyden chez Oracle franchit une nouvelle étape en s'attaquant au déport de la compilation JIT avant l'exécution. Après le chargement des classes dans JDK 25, cette optimisation vise à supprimer définitivement la phase de préchauffage de la JVM.",
       "tldr": [
-        "Entrée officielle de JDK 28 en Rampdown Phase One (gel des fonctionnalités).",
-        "La JEP 548 (Vector API en 13e incubation) est confirmée dans la version.",
-        "Lancement parallèle des travaux du groupe d'experts pour JDK 29."
+        "Leyden déplace les phases de chargement et de profilage hors du chemin critique depuis JDK 25.",
+        "Les équipes d'Oracle travaillent activement à déporter la compilation JIT avant le démarrage.",
+        "L'objectif est d'atteindre les performances de crête dès le lancement via des exécutions d'entraînement."
       ],
-      "explanation": "Le cycle semestriel de la plateforme Java suit son rythme imperturbable. Mark Reinhold a officialisé l'entrée du JDK 28 en phase de 'Rampdown Phase One'. Concrètement, cela signifie que la liste des fonctionnalités (les JEPs ciblées) est arrêtée, et que l'arbre de code se focalise désormais exclusivement sur la résolution des régressions et des bugs critiques.\n\nParmi les nouveautés embarquées, la JEP 548 reconduit l'API Vector pour une treizième phase d'incubation avec des ajustements mineurs, en attendant la stabilisation définitive de Project Valhalla. Dans le même temps, l'écosystème s'active avec la constitution du groupe d'experts pour JDK 29 et la publication de correctifs pour l'outillage de l'écosystème.",
-      "analogy": "C'est le moment sur un chantier où l'on pose les derniers parpaings : les plans ne changent plus d'un millimètre, place aux finitions, aux vérifications de plomberie et aux couches d'enduit.",
-      "takeaway": "Il est temps de télécharger les builds 'early access' de JDK 28 pour tester vos pipelines CI/CD et détecter d'éventuelles incompatibilités avant la release générale.",
-      "tags": [
-        "Java",
-        "JDK 28",
-        "OpenJDK"
-      ],
-      "impact": "Modéré",
-      "source": "InfoQ Java",
-      "source_url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026",
-      "published_at": "2026-12-07T15:30:00Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 2
-    },
-    {
-      "id": "java-jv12",
-      "category": "java",
-      "title": "Spring Tools 5.5.0 arrive avec le support des assistants IA modernes",
-      "summary": "L'équipe Spring dévoile la version 5.5.0 de sa suite d'outils officiels, qui élargit sa compatibilité au-delà des IDE classiques pour intégrer Claude Code et Cursor. La vue de structure logique bénéficie également d'améliorations notables.",
-      "tldr": [
-        "Support étendu pour de nouveaux environnements comme Cursor et Claude Code.",
-        "Améliorations de la 'Logical Structure View' pour mieux inspecter les composants Spring.",
-        "Maintien de la parité fonctionnelle sur VS Code, Theia et Eclipse."
-      ],
-      "explanation": "L'outillage de développement s'adapte à la montée en puissance des éditeurs centrés sur l'intelligence artificielle. Spring Tools 5.5.0 matérialise cette transition en s'invitant officiellement dans des environnements émergents tels que Cursor et Claude Code, en plus du support historique assuré pour VS Code, Eclipse et Eclipse Theia.\n\nCette mise à jour apporte également des améliorations ergonomiques bienvenues, en particulier au niveau de la vue de structure logique de vos applications Spring. Les développeurs bénéficient ainsi d'une meilleure lisibilité des beans, dépendances et configurations au sein de leur espace de travail habituel.",
-      "analogy": "C'est comme si votre fabricant d'outils d'atelier préféré adaptait enfin ses embouts de précision pour qu'ils s'enclenchent sans adaptateur sur votre nouvelle perceuse dernier cri.",
-      "takeaway": "Si vous expérimentez Cursor ou les outils en ligne de commande assistés par IA sur vos microservices Spring, vous pouvez désormais profiter de l'outillage officiel sans friction.",
-      "tags": [
-        "Java",
-        "Spring",
-        "Outillage"
-      ],
-      "impact": "Modéré",
-      "source": "Spring Blog",
-      "source_url": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
-      "published_at": "2026-12-09T00:00:00Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 2
-    },
-    {
-      "id": "java-jv17",
-      "category": "java",
-      "title": "JEP 548 : Vector API enfile sa 13e incubation dans JDK 28",
-      "summary": "Oracle confirme que la JEP 548 est officiellement ciblée pour JDK 28, marquant le 13e tour d'incubation pour la Vector API. L'objectif reste de compiler des calculs vectoriels fiables et ultra-performants sur les processeurs modernes.",
-      "tldr": [
-        "Treizième tour d'incubation consécutif pour l'API Vector (initiée avec JDK 16).",
-        "Cible officiellement validée pour la branche JDK 28.",
-        "Dépendance structurelle continue vis-à-vis des avancées du projet Valhalla."
-      ],
-      "explanation": "La Vector API détient sans doute le record de longévité en phase d'incubation au sein de l'écosystème Java. Introduite initialement dans le JDK 16, elle arrive dans sa treizième mouture avec le JDK 28 sous la bannière de la JEP 548. Cette API permet aux développeurs d'exprimer des calculs vectoriels complexes compilés à la volée en instructions machine optimales (SIMD) sur les architectures matérielles supportées.\n\nCe long maintien en statut d'incubateur n'est pas un aveu de faiblesse : l'équipe OpenJDK attend que les 'Value Objects' du projet Valhalla soient finalisés. L'intégration de ces objets immuables permettra à l'API Vector d'atteindre son plein potentiel de performance sans allouer d'objets inutiles sur le tas.",
-      "analogy": "C'est comme un moteur de course ultra-puissant qui tourne en banc d'essai depuis des mois : il est parfaitement au point, mais l'équipe attend le nouveau châssis allégé de la voiture pour l'installer définitivement.",
-      "takeaway": "L'API est déjà très efficace pour le calcul intensif et l'algèbre linéaire, mais préparez-vous à de légers remaniements syntaxiques lors de sa sortie définitive d'incubation.",
+      "explanation": "Le talon d'Achille de Java en environnement cloud reste son temps de démarrage et sa période de préchauffage ('warmup'), durant laquelle le compilateur JIT compile le code chaud à la volée. Project Leyden s'attaque frontalement au problème en déplaçant un maximum de travail hors de la ligne de départ.\n\nDepuis le JDK 25, des exécutions d'entraînement permettent déjà de charger, lier et profiler les classes à l'avance. Les ingénieurs s'attellent désormais au gros morceau : compiler le code machine avant même le lancement de l'application, pour combiner la rapidité des images natives et la souplesse de la JVM standard.",
+      "analogy": "Au lieu de faire chauffer le moteur d'une voiture de course sur la ligne de départ pendant que le feu est vert, on lui installe des couvertures chauffantes en amont pour qu'elle parte directement à pleine vitesse.",
+      "takeaway": "Vos services Java démarreront bientôt quasi instantanément sans les contraintes de configuration d'un binaire GraalVM natif complet.",
       "tags": [
         "Java",
         "Performance",
-        "Hardware"
+        "JVM"
       ],
-      "impact": "Veille",
+      "impact": "Fort",
       "source": "Inside.java",
-      "source_url": "https://inside.java/2026/12/04/jep548-target-jdk28",
-      "published_at": "2026-12-04T00:00:00Z",
+      "source_url": "https://inside.java/2026/12/14/training-java-ahead-of-time-updates",
+      "published_at": "2026-12-14T00:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2
     },
     {
-      "id": "tech-lead-tl2",
-      "category": "tech-lead",
-      "title": "GTA VI : CloudFront encaisse un pic record de 122 Tbps sans préchauffage",
-      "summary": "Lors du déploiement mondial de GTA VI, AWS CloudFront a absorbé un trafic monumental culminant à 122 Tbps. La combinaison d'Origin Shield et de consolidation des requêtes a permis d'atteindre un taux de succès de cache de 99,5 % sans préchauffer les serveurs.",
+      "id": "java-jv6",
+      "category": "java",
+      "title": "Netflix dévoile 'ja' : un environnement terminal taillé pour les modules Java",
+      "summary": "Netflix lance en préversion 'ja', un ensemble d'outils CLI composables pour construire, tester et distribuer des projets Java via leur module-info. Conçu pour pallier les manques des agents de code en terminal, il s'interface avec les projets modulaires, Maven et Gradle.",
       "tldr": [
-        "Pic de 122 Tbps absorbé (4,1 fois le volume habituel) pour distribuer le jeu de 200 Go.",
-        "Taux de cache hit impressionnant : 98,4 % aux nœuds Edge et 99,5 % chez les FAI.",
-        "Zéro préchauffage de cache requis grâce aux mécanismes de déduplication des requêtes."
+        "Orchestration de quatre outils légers en ligne de commande : jig, jfmt, jist et jdocserver.",
+        "Le fichier module-info.java devient la source unique décrivant le projet et ses dépendances.",
+        "Pensé pour faciliter le travail des agents IA de développement souvent démunis hors des IDE."
       ],
-      "explanation": "Le lancement mondial d'un jeu vidéo pesant plus de 200 Go représente le scénario catastrophe absolu pour une infrastructure réseau. Lorsque le téléchargement s'est déverrouillé fuseau après fuseau, le trafic du CDN d'AWS a bondi à plus de quatre fois son pic journalier standard, atteignant un débit combiné titanesque de 122 Tbps en cumulant les téléchargements et les flux de streaming vidéo associés.\n\nLa prouesse technique repose sur l'absence totale de préchauffage de cache ('cache pre-warming'). Grâce à la consolidation immédiate des requêtes concurrentes (qui regroupe des milliers de demandes identiques en un seul appel amont) et à la couche intermédiaire Origin Shield, les serveurs d'origine ont été totalement protégés de l'effet d'avalanche.",
-      "analogy": "Imaginez dix millions de personnes réclamant la même feuille de papier au guichet : au lieu de faire dix millions d'allers-retours aux archives, l'agent prend un seul exemplaire original et le passe dans une photocopieuse industrielle à la porte d'entrée.",
-      "takeaway": "Pour vos pics d'affluence extrêmes, une architecture CDN correctement configurée avec 'request collapsing' et bouclier d'origine protège vos serveurs centraux bien mieux que n'importe quelle stratégie manuelle.",
+      "explanation": "L'écosystème Java s'est historiquement reposé sur des IDE massifs comme IntelliJ pour gérer la navigation, le formatage et les dépendances. Cependant, les nouveaux agents de développement pilotés par IA opèrent principalement dans des terminaux et ont du mal à appréhender ces projets lourds sans ces béquilles graphiques.\n\nNetflix a donc créé 'ja', un environnement composé d'outils CLI modulaires. Pour les projets utilisant le système de modules Java (JPMS), 'ja' stocke la version des dépendances directement sous forme de commentaires dans le fichier `module-info.java`, permettant de compiler et tester sans surcouche complexe tout en restant 100 % compatible avec le standard.",
+      "analogy": "C'est comme troquer un établi d'atelier massif et fixe contre une trousse à outils compacte et standardisée, qu'un ouvrier ou un robot peut emporter partout dans sa poche.",
+      "takeaway": "Une alternative ultra-légère à Maven/Gradle qui simplifie l'automatisation en CI/CD et l'assistance par agents IA sur les projets modulaires.",
       "tags": [
-        "Architecture",
-        "CDN",
-        "Performance"
+        "Netflix",
+        "Java",
+        "CLI"
       ],
-      "impact": "Fort",
-      "source": "InfoQ Architecture",
-      "source_url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch",
-      "published_at": "2026-12-13T06:31:00Z",
+      "impact": "Modéré",
+      "source": "InfoQ Java",
+      "source_url": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain",
+      "published_at": "2026-12-14T14:42:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2
     },
     {
-      "id": "tech-lead-tl14",
-      "category": "tech-lead",
-      "title": "Kubernetes bare-metal chez LinkedIn : 500 000 serveurs gérés en interne",
-      "summary": "LinkedIn a partagé les détails de son architecture Kubernetes auto-hébergée déployée sur plus de 500 000 serveurs physiques. Cette plateforme unifiée fait tourner 5 millions de pods et encaisse plus de 110 000 déploiements par semaine.",
+      "id": "java-jv11",
+      "category": "java",
+      "title": "Java 25 : diagnostiquer la contention des Virtual Threads en JSON",
+      "summary": "Si les threads virtuels éliminent le manque de threads plateforme, ils n'effacent pas les verrous concurrents. Le JDK 25 enrichit l'API native HotSpotDiagnosticMXBean pour générer des dumps de threads en JSON exploitables sans aucun outil externe.",
       "tldr": [
-        "Parc gigantesque de 500 000 serveurs bare-metal et 25 millions de cœurs CPU migrés.",
-        "5 millions de pods actifs supportant stateless, stateful, batchs et calculs IA.",
-        "Abstraction des primitives Kubernetes derrière des APIs internes simplifiées."
+        "Les threads virtuels restent sensibles aux verrous synchronized qui créent des files d'attente.",
+        "L'API dumpThreads() native du JDK produit des captures complètes au format texte ou JSON.",
+        "Améliorations notables dans le JDK 25 pour analyser finement les blocages sans passer par jstack."
       ],
-      "explanation": "Face à la dette technique de son ancien orchestrateur maison devenu trop lourd à faire évoluer, LinkedIn a fait le choix audacieux d'exploiter Kubernetes directement sur son matériel nu, sans passer par un cloud public. L'infrastructure gère désormais 25 millions de cœurs CPU et unifie des charges très disparates allant des microservices sans état aux gros pipelines de calcul d'intelligence artificielle.\n\nLe succès de l'opération repose sur un parti pris fort d'ingénierie : masquer la complexité brute de Kubernetes. Les équipes applicatives interagissent avec des APIs maison de haut niveau qui orchestrent la maintenance des machines physiques sans impacter la haute disponibilité de leurs services.",
-      "analogy": "C'est comme remplacer le moteur artisanal d'une flotte de milliers de trains en marche par des turbines standardisées, tout en offrant aux conducteurs un tableau de bord ultra-simple pour qu'ils n'aient jamais à toucher aux engrenages.",
-      "takeaway": "À très grande échelle, Kubernetes s'impose même sur bare-metal, à condition de bâtir une couche d'abstraction (Internal Developer Platform) pour épargner le YAML brut aux développeurs.",
+      "explanation": "Les threads virtuels ont révolutionné la concurrence en permettant d'exécuter des millions de tâches en parallèle. Toutefois, beaucoup de développeurs oublient qu'un simple bloc `synchronized` mal placé bloque toujours l'exécution : les requêtes s'empilent et forment un goulet d'étranglement identique à celui des threads classiques.\n\nLe JDK 25 perfectionne l'API `HotSpotDiagnosticMXBean.dumpThreads()` apparue avec Java 21. Elle permet d'ordonner à la JVM de générer un dump au format JSON directement depuis le code applicatif, sans dépendance tierce ni commande `jstack`. Le format structuré met immédiatement en évidence les moniteurs de verrouillage contestés.",
+      "analogy": "Ce n'est pas parce que vous ouvrez dix mille voies de péage que les voitures avancent si elles doivent toutes passer par le même pont à voie unique juste après.",
+      "takeaway": "L'analyse des blocages de concurrence en production peut désormais être automatisée et parsée facilement par vos outils de métrologie grâce aux exports JSON natifs.",
       "tags": [
-        "Architecture",
-        "Kubernetes",
-        "DevOps"
+        "Java 25",
+        "Virtual Threads",
+        "Diagnostic"
       ],
-      "impact": "Fort",
-      "source": "InfoQ Architecture",
-      "source_url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal",
-      "published_at": "2026-12-10T20:10:00Z",
+      "impact": "Modéré",
+      "source": "Foojay.io",
+      "source_url": "https://foojay.io/today/debugging-virtual-threads-java-25",
+      "published_at": "2026-12-14T00:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2
     },
     {
-      "id": "tech-lead-tl15",
+      "id": "tech-lead-tl9",
       "category": "tech-lead",
-      "title": "Cloudflare CWS : bloquer les mauvaises configurations cloud à la source",
-      "summary": "Cloudflare lance en bêta Cloud Workload Security, un proxy qui inspecte et filtre en temps réel les appels d'API vers AWS, GCP ou Cloudflare. Le système bloque les ordres non conformes avant même qu'ils ne modifient l'infrastructure.",
+      "title": "Cloudflare PFP : du code C personnalisé pour filtrer les DDoS à l'Edge",
+      "summary": "Cloudflare annonce la disponibilité générale de Programmable Flow Protection pour Magic Transit. Les équipes d'ingénierie peuvent désormais déployer du code C directement sur le réseau edge pour filtrer paquet par paquet les attaques UDP sur leurs protocoles propriétaires.",
       "tldr": [
-        "Contrôle de sécurité placé directement dans le flux d'appel des APIs (in-line).",
-        "Interception immédiate des erreurs (buckets publics, rôles IAM permissifs) avant application.",
-        "Déploiement en proxy local pour garantir la souveraineté complète des données et logs."
+        "Déploiement direct de programmes en C sur l'ensemble du réseau mondial Cloudflare.",
+        "Filtrage ultra-précis paquet par paquet du trafic UDP personnalisé (jeux vidéo, streaming).",
+        "Le trafic malveillant est bloqué à la bordure avant même d'atteindre l'infrastructure cliente."
       ],
-      "explanation": "La plupart des outils de sécurité cloud fonctionnent de manière réactive : ils scannent les ressources après leur déploiement et envoient une alerte lorsqu'une base de données ou un compartiment de stockage est malencontreusement rendu public. Cette approche crée une fenêtre de vulnérabilité et alourdit la charge de travail des équipes qui doivent dépiler des listes infinies d'incidents a posteriori.\n\nIssu du rachat de Kivera, Cloud Workload Security adopte une posture préventive directe. Positionné comme un proxy local entre vos outils (CLI, Terraform, pipelines CI/CD) et les APIs des cloud providers (AWS, GCP, Cloudflare), il valide chaque requête contre vos règles de sécurité. Si une commande est jugée dangereuse, elle est purement et simplement rejetée à la volée avec une explication claire renvoyée au développeur.",
-      "analogy": "C'est la différence entre un vigile posté à la porte qui inspecte votre badge avant d'ouvrir, et une caméra qui sonne dix minutes après l'intrusion pour prévenir qu'un inconnu se balade dans les couloirs.",
-      "takeaway": "Bloquer les non-conformités directement au niveau de la passerelle d'API permet d'éradiquer les erreurs de configuration avant même qu'elles n'atteignent vos environnements d'exécution.",
+      "explanation": "Les mécanismes traditionnels de protection contre les dénis de service (DDoS) sont très efficaces sur le trafic HTTP dont la structure est normée. En revanche, pour les applications exploitant des protocoles UDP sur mesure, comme les jeux en ligne ou la diffusion vidéo temps réel, les outils génériques peinent à distinguer un paquet légitime d'une requête malveillante.\n\nAvec Programmable Flow Protection (PFP), Cloudflare donne les clés du moteur aux architectes. Les développeurs écrivent un programme en langage C décrivant précisément la structure attendue de leurs paquets. Le réseau exécute ce code à la périphérie (Edge) et écarte instantanément les flux non conformes, ne laissant passer que les données saines vers les serveurs cibles.",
+      "analogy": "C'est comme fournir le badge d'accès officiel et unique de votre entreprise aux vigiles postés aux barrières de la ville pour qu'ils refoulent les intrus bien avant qu'ils n'arrivent devant votre porte.",
+      "takeaway": "Une arme décisive pour concevoir des protocoles UDP propriétaires sans craindre d'être aveuglé ou saturé par des attaques volumétriques.",
       "tags": [
         "Sécurité",
-        "Cloud",
-        "DevOps"
+        "Réseau",
+        "Cloudflare"
       ],
       "impact": "Fort",
       "source": "Cloudflare Blog",
-      "source_url": "https://blog.cloudflare.com/introducing-cloud-workload-security",
-      "published_at": "2026-12-10T14:00:00Z",
+      "source_url": "https://blog.cloudflare.com/programmable-flow-protection-ga",
+      "published_at": "2026-12-14T14:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2
     },
     {
-      "id": "finance-fn15",
-      "category": "finance",
-      "title": "La ruée vers l'IA fait flamber le coût du matériel informatique",
-      "summary": "Les prix des ordinateurs progressent désormais à un rythme deux fois supérieur à l'inflation générale dans les grandes économies occidentales. La demande gargantuesque en composants pour l'intelligence artificielle met les chaînes de production sous tension.",
+      "id": "tech-lead-tl1",
+      "category": "tech-lead",
+      "title": "Cloudflare : baisse de 85 % de la mémoire DNS grâce aux builds ciblés",
+      "summary": "En abandonnant la reconstruction complète de ses zones DNS au profit de mises à jour granulaires, Cloudflare a fait chuter son empreinte mémoire de crête de 79 Gio à 12 Gio. Un planificateur identifie désormais les seuls enregistrements affectés par les changements globaux.",
       "tldr": [
-        "Hausse record du prix des ordinateurs aux États-Unis, en zone euro, au Royaume-Uni et au Canada.",
-        "Une progression des tarifs plus de deux fois plus rapide que l'inflation globale.",
-        "L'infrastructure IA capte les capacités de production au détriment des gammes standard."
+        "La mémoire de travail en pic a chuté de 85 %, passant de 79 Gio à 12 Gio.",
+        "Un planificateur calcule le différentiel précis des métadonnées pour éviter les reconstructions intégrales.",
+        "Un ordonnanceur unifié regroupe désormais les événements en file d'attente pour une même zone."
       ],
-      "explanation": "L'appétit insatiable de l'industrie pour les puces et les architectures dédiées à l'intelligence artificielle commence à se répercuter directement sur le porte-monnaie des entreprises et des ménages. Les fabricants répercutent la hausse des coûts des composants stratégiques, faisant bondir les prix des ordinateurs bien au-delà de la moyenne des indices des prix à la consommation.\n\nCette surchauffe touche simultanément les marchés américain, européen, britannique et canadien. Elle illustre un transfert massif des capacités industrielles : la production privilégie les composants à très haute valeur ajoutée pour les centres de données, créant une rareté relative sur le matériel informatique classique.",
-      "analogy": "C'est comme si les chantiers navals réquisitionnaient tout le bois pour construire des paquebots de luxe : les fabricants de barques ordinaires doivent payer leur matière première au prix fort.",
-      "takeaway": "Les entreprises doivent s'attendre à un alourdissement significatif de leurs budgets de renouvellement de parc informatique, tandis que la désinflation des biens technologiques semble bel et bien terminée.",
+      "explanation": "Chez Cloudflare, modifier un simple paramètre global de zone DNS, comme l'activation d'un certificat SSL, avait l'effet pervers de déclencher la regénération complète de l'ensemble de la zone. Cette approche saturait la mémoire vive du service 'Zone Builder' lors des pics d'événements.\n\nLes ingénieurs ont résolu le problème en introduisant un système de planification intelligent. L'émetteur d'événements transmet désormais l'ancienne et la nouvelle valeur du champ modifié, permettant au système d'isoler uniquement les enregistrements d'apex impactés (comme les entrées CAA) sans toucher au reste. Un planificateur mutualise également les opérations en attente pour un même domaine.",
+      "analogy": "Plutôt que de réimprimer et relier tout un annuaire téléphonique de mille pages juste pour corriger une coquille sur le nom de l'imprimeur, on colle simplement une étiquette corrective sur la couverture.",
+      "takeaway": "Traiter les événements d'infrastructure par différentiel précis plutôt que par invalidation totale protège vos systèmes des tempêtes d'allocation mémoire.",
       "tags": [
-        "Tech & Marchés",
-        "Inflation",
-        "Matériel"
+        "Architecture",
+        "Performance",
+        "DNS"
       ],
-      "impact": "Fort",
-      "source": "Financial Times Tech",
-      "source_url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
-      "published_at": "2026-12-13T05:00:09Z",
+      "impact": "Modéré",
+      "source": "InfoQ Architecture",
+      "source_url": "https://www.infoq.com/news/2026/12/cloudflare-targeted-dns-builds",
+      "published_at": "2026-12-14T20:53:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2
     },
     {
-      "id": "finance-fn20",
-      "category": "finance",
-      "title": "Le climat bouscule le boom des datacenters en Asie du Sud-Est",
-      "summary": "Le phénomène climatique El Niño menace directement la rentabilité et le calendrier des centres de données dans la région. Les hausses de températures et les pénuries d'eau mettent à l'épreuve les projets d'infrastructures tech.",
+      "id": "tech-lead-tl19",
+      "category": "tech-lead",
+      "title": "Azure Remote Recovery : réparer les VM Windows sans machine relais",
+      "summary": "Microsoft lance en préversion Windows Remote Recovery pour réparer les machines virtuelles Azure bloquées au démarrage directement depuis l'environnement WinRE. Cette fonctionnalité élimine le processus lourd de détachement et réattachement de disque sur une VM tierce.",
       "tldr": [
-        "El Niño perturbe la construction et l'exploitation des datacenters en Asie du Sud-Est.",
-        "Risques opérationnels accrus liés à la chaleur extrême et aux régimes de pluies erratiques.",
-        "Le brouillard de pollution complique également la gestion des infrastructures."
+        "Réparation sur place des VM Windows non amorçables via l'environnement WinRE.",
+        "Suppression du processus manuel consistant à rattacher le disque OS à une autre machine.",
+        "Application automatique de correctifs Windows Update ou de scripts personnalisés."
       ],
-      "explanation": "L'Asie du Sud-Est, devenue l'un des carrefours mondiaux pour l'implantation de centres de données, se heurte violemment aux contraintes climatiques. Les anomalies thermiques et le dérèglement des précipitations provoqués par El Niño créent des conditions particulièrement hostiles pour ces installations, très dépendantes de l'eau et de l'énergie pour leur refroidissement.\n\nOutre les surcoûts d'exploitation générés par les vagues de chaleur, les épisodes de brume polluante et les aléas météorologiques ralentissent directement les chantiers de construction. Ce choc écologique rappelle que la matérialité du cloud dépend avant tout de la stabilité environnementale des territoires hôtes.",
-      "analogy": "Vouloir faire tourner des moteurs géants en plein désert sans s'assurer des réserves de liquide de refroidissement expose l'usine à des surchauffes permanentes.",
-      "takeaway": "Les investisseurs dans les infrastructures numériques devront intégrer une prime de risque climatique plus élevée et revoir les coûts opérationnels de leurs mégaprojets asiatiques.",
+      "explanation": "Lorsqu'une mise à jour corrompue ou un pilote défaillant rendait une machine virtuelle Windows incapable de démarrer, la procédure de secours standard sous Azure relevait du casse-tête : il fallait instancier une VM de secours, lui attacher le disque défectueux, appliquer un correctif, puis le réassigner à la VM d'origine.\n\nRemote Recovery supprime cette friction en automatisant la réparation in situ. Si l'option a été activée en amont, la machine bascule dans son environnement de récupération local (WinRE). Azure injecte alors directement les correctifs issus de Windows Update ou des scripts de remédiation personnalisés stockés par l'entreprise dans Azure Compute Gallery, remettant la VM sur pied sans manipulation d'infrastructure.",
+      "analogy": "C'est l'équivalent d'avoir une trousse de secours et un médecin à l'intérieur de la voiture qui la répare sur le bas-côté, au lieu de devoir appeler une dépanneuse pour transférer le moteur dans un autre garage.",
+      "takeaway": "Le temps de rétablissement (MTTR) des pannes d'OS sur vos VM Windows critiques est drastiquement réduit en éliminant les tâches manuelles d'administration disque.",
       "tags": [
-        "Datacenters",
-        "Climat",
-        "Asie"
+        "Azure",
+        "Cloud",
+        "DevOps"
+      ],
+      "impact": "Modéré",
+      "source": "InfoQ Architecture",
+      "source_url": "https://www.infoq.com/news/2026/12/azure-vm-remote-recovery",
+      "published_at": "2026-12-14T08:38:00Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2
+    },
+    {
+      "id": "finance-fn1",
+      "category": "finance",
+      "title": "Oracle livre en avance son infrastructure géante pour OpenAI",
+      "summary": "Oracle a finalisé plus tôt que prévu un centre de données crucial destiné aux besoins d'OpenAI. Le groupe de logiciels en profite pour dépasser les attentes de revenus sur son dernier trimestre.",
+      "tldr": [
+        "Livraison anticipée d'un datacenter stratégique dédié à OpenAI",
+        "Résultats trimestriels supérieurs au consensus pour Oracle",
+        "Capacités d'exécution renforcées dans la course aux infrastructures IA"
+      ],
+      "explanation": "Dans la course frénétique aux infrastructures d'intelligence artificielle, la vitesse d'exécution est devenue le nerf de la guerre. En annonçant la livraison anticipée d'un datacenter majeur pour OpenAI, Oracle prouve sa capacité à tenir des délais industriels ultra-serrés, un exploit notable alors que les pénuries de composants et de raccordements électriques freinent souvent le secteur.\n\nCette performance opérationnelle se traduit directement dans les comptes : le groupe enregistre des revenus trimestriels supérieurs aux prévisions. En devenant un maillon indispensable pour les géants du modèle comme OpenAI, Oracle consolide sa place face aux hyperscalers traditionnels sur le marché très lucratif du cloud pour l'IA.",
+      "analogy": "C'est comme un constructeur de circuits qui parvient à livrer une piste de Formule 1 avant la date butoir, permettant à l'écurie vedette d'aligner ses bolides sans perdre un seul jour d'entraînement.",
+      "takeaway": "La capacité d'Oracle à livrer ses infrastructures en avance rassure les marchés sur sa rentabilité cloud et renforce le déploiement opérationnel d'OpenAI face à la concurrence.",
+      "tags": [
+        "Oracle",
+        "OpenAI",
+        "Cloud"
       ],
       "impact": "Fort",
       "source": "Financial Times Tech",
-      "source_url": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf?syn-25a6b1a6=1",
-      "published_at": "2026-12-13T01:00:07Z",
+      "source_url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T22:27:44Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2
+    },
+    {
+      "id": "finance-fn13",
+      "category": "finance",
+      "title": "La dette adossée aux puces IA franchit le seuil des 200 milliards",
+      "summary": "Les emprunts gagés sur les puces d'intelligence artificielle dépassent désormais 200 milliards de dollars à l'échelle mondiale. Cette classe d'actifs émergente inquiète toutefois par son risque élevé d'obsolescence rapide.",
+      "tldr": [
+        "Cap des 200 milliards de dollars franchi pour la dette adossée aux puces",
+        "Un rythme de croissance supérieur à la dette des centres de données",
+        "Alerte sur la dépréciation rapide et le risque pour les créanciers"
+      ],
+      "explanation": "Pour financer l'achat massif de processeurs graphiques hors de prix, les acteurs de la tech se tournent vers une nouvelle méthode : emprunter en apportant directement ces puces en garantie. Ce montage financier a explosé au point de franchir la barre des 200 milliards de dollars, dépassant la dette classique liée au foncier des centres de données.\n\nMais cette ingénierie comporte un piège majeur pour les prêteurs : la dépréciation technologique. Contrairement à un bâtiment ou un terrain dont la valeur reste stable, un parc de puces perd une immense partie de sa valeur dès qu'une génération suivante, plus puissante et moins énergivore, arrive sur le marché.",
+      "analogy": "C'est un peu comme si une banque finançait une flotte de taxis en prenant en gage des smartphones dernier cri : le collatéral fonctionne très bien la première année, mais perd l'essentiel de sa valeur marchande au bout de trois ans.",
+      "takeaway": "Ce gonflement de la dette adossée au hardware IA expose le système financier à un risque de valorisation si le cycle de renouvellement des puces s'accélère.",
+      "tags": [
+        "Dette",
+        "Hardware IA",
+        "Marchés"
+      ],
+      "impact": "Fort",
+      "source": "Financial Times Tech",
+      "source_url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T19:09:06Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
@@ -348,191 +348,221 @@
     {
       "id": "finance-fn17",
       "category": "finance",
-      "title": "Duralex : l'État injecte 4 millions d'euros pour soutenir la reprise",
-      "summary": "Après un cinquième redressement judiciaire en vingt ans, la célèbre verrerie française bénéficie d'un nouveau prêt public de quatre millions d'euros. Cette aide accompagne le projet de reprise porté par Cédric Meston et sa holding Tomé.",
+      "title": "Wall Street plébiscite massivement Anthropic dès la fin du silence",
+      "summary": "À la fin de la période de silence réglementaire, 46 banques et analystes sur 50 ont initié leur couverture d'Anthropic à l'achat. Une vague d'optimisme rare qui souligne l'appétit insatiable pour les créateurs de modèles avancés.",
       "tldr": [
-        "Prêt public de 4 millions d'euros accordé par l'État à Duralex.",
-        "Reprise validée par le tribunal de commerce d'Orléans en faveur de la holding Tomé.",
-        "Cinquième procédure de redressement en deux décennies pour le verrier historique."
+        "46 recommandations d'achat sur 50 analystes pour Anthropic",
+        "Fin de la 'quiet period' sous un consensus ultra-haussier",
+        "Crédibilité financière renforcée face à OpenAI"
       ],
-      "explanation": "L'État français intervient une nouvelle fois pour tenter de pérenniser l'activité de la verrerie Duralex en lui allouant un prêt de 4 millions d'euros. L'entreprise industrielle, emblématique des arts de la table hexagonaux, venait de traverser son cinquième redressement judiciaire en l'espace d'une vingtaine d'années avant de trouver un repreneur.\n\nLe plan de reprise, orchestré par Cédric Meston via sa holding Tomé, a été formellement validé par le tribunal de commerce d'Orléans en octobre. Cet appui financier de l'État vise à donner au nouvel actionnaire les liquidités nécessaires pour relancer la machine industrielle et sécuriser l'outil de production.",
-      "analogy": "C'est une perfusion de trésorerie accordée par la puissance publique à un patient convalescent, pour lui permettre d'encaisser le choc de sa restructuration.",
-      "takeaway": "L'enjeu est désormais d'évaluer si cette injection de fonds permettra enfin de rompre la spirale des faillites récurrentes face au défi des coûts énergétiques.",
+      "explanation": "À l'issue de la période de réserve obligatoire imposée par les régulateurs, les bureaux d'études de Wall Street ont publié leurs premières analyses sur Anthropic. Le verdict est sans appel : une écrasante majorité d'analystes et de banques partenaires démarre le suivi avec une recommandation formelle d'achat.\n\nCe raz-de-marée haussier valide la trajectoire de l'entreprise derrière Claude, perçue comme la rivale la plus solide d'OpenAI. Les analystes parient sur sa capacité à monétiser ses modèles auprès des entreprises en quête de solutions d'IA sécurisées et performantes.",
+      "analogy": "C'est l'équivalent d'un espoir sportif dont l'entrée chez les professionnels est saluée par l'unanimité des recruteurs avant même le coup d'envoi du premier match officiel.",
+      "takeaway": "Ce plébiscite institutionnel consolide la position financière d'Anthropic et garantit un accès privilégié aux capitaux pour financer ses prochains modèles d'IA.",
       "tags": [
-        "Industrie",
-        "Soutien public",
-        "Entreprises FR"
+        "Anthropic",
+        "Wall Street",
+        "Tech"
       ],
       "impact": "Modéré",
-      "source": "Le Monde Économie",
-      "source_url": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html",
-      "published_at": "2026-12-13T11:26:32Z",
+      "source": "Financial Times Tech",
+      "source_url": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
+      "published_at": "2026-12-14T18:30:36Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 2
+      "read_minutes": 1
     },
     {
-      "id": "culture-cu6",
+      "id": "culture-cu8",
       "category": "culture",
-      "title": "Clair Obscur: Expedition 33 : la fresque symphonique investira le Stade de France",
-      "summary": "Consécration historique pour la franchise Clair Obscur: Expedition 33 avec l'annonce d'un concert symphonique au Stade de France en 2028. Une telle ampleur scénique constitue une première absolue en France pour l'industrie vidéoludique.",
+      "title": "La Traque de Gollum dévoile son premier teaser et son casting",
+      "summary": "Un premier aperçu officiel du film 'La Traque de Gollum' réalisé par Andy Serkis vient d'être mis en ligne. Cette préquelle du Seigneur des Anneaux réunira anciens de la trilogie et nouveaux visages.",
       "tldr": [
-        "Concert symphonique exceptionnel programmé au Stade de France pour 2028.",
-        "La tournée « A Painted Symphony » parcourt l'Europe et les États-Unis d'ici 2027.",
-        "Une première historique à cette échelle pour la musique de jeu vidéo en France."
+        "Premier teaser officiel dévoilé avec une chanson de Kate Winslet",
+        "Andy Serkis à la réalisation pour une traque centrée sur Aragorn",
+        "Casting réunissant Jamie Dornan, Ian McKellen et Elijah Wood"
       ],
-      "explanation": "Le phénomène Clair Obscur: Expedition 33 franchit une étape monumentale sur la scène musicale. Débutée fin 2025 sur le sol français, la tournée orchestrale « A Painted Symphony » prend une dimension internationale avec des dates confirmées à travers l'Europe et l'Amérique du Nord pour l'année 2027.\n\nL'apothéose de cette aventure symphonique aura lieu dans l'arène du Stade de France en 2028. C'est la toute première fois qu'une œuvre issue du monde du jeu vidéo s'offre une scène de cette envergure dans l'Hexagone, témoignant de l'impact culturel profond de son univers imaginaire et de sa partition.",
-      "analogy": "Si vous vibrez pour le souffle épique des grandes bandes originales d'heroic fantasy portées par un orchestre complet, surveillez cet événement colossal.",
-      "takeaway": "Un rendez-vous majeur qui consacre définitivement la musique de jeu vidéo au rang des grandes expériences scéniques populaires.",
+      "explanation": "La Terre du Milieu s'apprête à rouvrir ses portes au cinéma. Andy Serkis a dévoilé les toutes premières images de son long métrage consacré à la traque de Gollum par Aragorn, intercalée chronologiquement avant les événements majeurs de la quête de l'Anneau. L'ambiance sonore du teaser se distingue par une performance musicale interprétée par Kate Winslet.\n\nLe projet mise sur une passerelle entre nostalgie et renouveau : les figures iconiques Ian McKellen et Elijah Wood reprennent du service, tandis que Jamie Dornan endosse le rôle d'Aragorn. Une proposition ambitieuse qui entend explorer les zones d'ombre de la mythologie de Tolkien.",
+      "analogy": "Si vous aimez les grandes quêtes épiques et les récits de traque en territoire hostile comme les périples de Fitz chez Robin Hobb, surveillez ce retour aux sources du Seigneur des Anneaux.",
+      "takeaway": "Un événement cinématographique capital pour les passionnés de fantasy épique, qui testera la capacité de la franchise à séduire avec une nouvelle génération d'interprètes.",
       "tags": [
-        "Concert",
-        "Expedition 33",
-        "Musique"
+        "Tolkien",
+        "Cinéma",
+        "Fantasy"
       ],
       "impact": "Fort",
       "source": "Elbakin.net",
-      "source_url": "https://www.elbakin.net/news/1904/clair-obscur-expedition-33-au-stade-de-france",
-      "published_at": "2026-12-12T05:40:00Z",
-      "media_type": "Univers",
-      "release_fr": "Courant 2028",
-      "universe": "Imaginaire / SFFF",
-      "read_minutes": 1
+      "source_url": "https://www.elbakin.net/news/1906/la-traque-de-gollum-un-premier-teaser",
+      "published_at": "2026-12-14T17:18:00Z",
+      "media_type": "Film",
+      "release_fr": "À confirmer · FR",
+      "universe": "Fantasy",
+      "read_minutes": 2
+    },
+    {
+      "id": "culture-cu1",
+      "category": "culture",
+      "title": "Le Neveu du magicien : Narnia débarque en manga chez Kazé",
+      "summary": "Kazé publiera en français l'adaptation manga en deux tomes du Neveu du magicien, dessinée par Iori Tamaki. Une sortie en grand format cartonné programmée pour début 2027, en écho au projet Netflix.",
+      "tldr": [
+        "Adaptation du premier tome chronologique des Chroniques de Narnia",
+        "Deux tomes grand format cartonné prévus en février et avril 2027",
+        "Parution alignée avec l'adaptation Netflix de Greta Gerwig"
+      ],
+      "explanation": "Les origines de Narnia prennent une nouvelle dimension graphique. Kazé annonce la parution française du *Neveu du magicien* sous le trait de l'artiste japonaise Iori Tamaki. Le récit nous ramène dans le Londres du début du XXe siècle, où Polly et Digory découvrent des bagues magiques les propulsant vers un monde naissant, confrontés aux ruines d'un empire déchu et à une redoutable sorcière.\n\nCette version proposera une édition soignée en grand format 15 x 21 cm avec couverture cartonnée dorée. L'arrivée des volumes coïncidera avec l'actualité brûlante de la franchise, alors que Greta Gerwig prépare sa propre relecture de cette même genèse pour le printemps 2027.",
+      "analogy": "Si vous aimez les sagas fondatrices à la Robin Hobb et la poésie des classiques de l'imaginaire d'outre-Manche, surveillez cette relecture visuelle d'un mythe de la fantasy.",
+      "takeaway": "À surveiller de près pour redécouvrir la genèse poétique de Narnia dans un format manga haut de gamme, idéal pour patienter avant le grand retour de la franchise sur les écrans.",
+      "tags": [
+        "Narnia",
+        "Manga",
+        "Fantasy"
+      ],
+      "impact": "Modéré",
+      "source": "Elbakin.net",
+      "source_url": "https://www.elbakin.net/news/1907/le-monde-de-narnia-en-manga",
+      "published_at": "2026-12-14T21:52:00Z",
+      "media_type": "Livre",
+      "release_fr": "24 février 2027",
+      "universe": "Fantasy",
+      "read_minutes": 2
     },
     {
       "id": "culture-cu11",
       "category": "culture",
-      "title": "Matsurika Kanriden : bande-annonce et coup d'envoi le 5 janvier 2027",
-      "summary": "L'adaptation animée de la célèbre saga impériale de Rinne Ishida s'offre une nouvelle bande-annonce via le studio Maho Film. Le périple politique et romantique de Matsurika débutera dès le 5 janvier 2027.",
+      "title": "The World's Finest Assassin revient pour une saison 2 en janvier",
+      "summary": "Crunchyroll a confirmé la date de diffusion et dévoilé un nouveau trailer pour la deuxième saison de The World's Finest Assassin. La suite des aventures de l'assassin réincarné débutera dès janvier.",
       "tldr": [
-        "Lancement officiel de la série animée le 5 janvier 2027.",
-        "Adaptation du light novel à succès fort de plus de 2 millions d'exemplaires.",
-        "Production signée par le studio Maho Film mêlant intrigues de cour et romance."
+        "Diffusion de la saison 2 confirmée sur Crunchyroll",
+        "Lancement officiel programmé pour janvier 2027",
+        "Nouveau visuel et bande-annonce accompagnant l'annonce"
       ],
-      "explanation": "Forte d'un succès de librairie colossal au Japon, la fresque historique et fantastique de Rinne Ishida suit Matsurika, une servante du palais dotée d'une mémoire photographique prodigieuse. Lors d'un faux rendez-vous arrangé, elle se retrouve face à l'empereur Hakuyo lui-même, fasciné par sa vivacité d'esprit.\n\nPour pouvoir prétendre à ses côtés, le jeune souverain lui impose un défi monumental : triompher du terrible examen impérial des fonctionnaires lettrés. La série promet de plonger les spectateurs dans les rouages complexes de la haute administration impériale, au carrefour de la stratégie intellectuelle et des tensions de cour.",
-      "analogy": "Si vous aimez les sagas de cour complexes comme Les Carnets de l'apothicaire ou les récits d'apprentissage impériaux, surveillez cette rentrée.",
-      "takeaway": "Une œuvre de fantasy historique raffinée à l'écriture soignée, très attendue par les amateurs d'intrigues de palais et d'héroïnes brillantes.",
+      "explanation": "L'un des récits de réincarnation les plus suivis de ces dernières années prépare son retour sur les écrans. Crunchyroll a officialisé la diffusion française de la deuxième saison de *The World's Finest Assassin*, adaptée du light novel fantastique d'origine, en dévoilant une bande-annonce inédite.\n\nL'intrigue suit un tueur à gages d'élite éliminé dans notre monde puis ramené à la vie au sein d'un univers de magie et d'aristocratie, avec pour mission divine de neutraliser le Héros avant que celui-ci ne provoque la ruine du monde. Cette nouvelle salve d'épisodes promet d'intensifier les complots politiques et les affrontements stratégiques.",
+      "analogy": "Si vous aimez les héros méthodiques, froids et calculateurs évoluant dans des univers de dark fantasy tactique, surveillez cette suite rythmée.",
+      "takeaway": "À surveiller dès janvier pour les amateurs d'isekai sombre et de tactiques d'assassinat bien rodées au sein d'un monde magique.",
       "tags": [
-        "Fantasy historique",
-        "Anime",
-        "Cour impériale"
+        "Animé",
+        "Isekai",
+        "Action"
       ],
       "impact": "Modéré",
-      "source": "Adala News",
-      "source_url": "https://adala-news.fr/2026/12/lanime-matsurika-kanriden-en-trailer-2",
-      "published_at": "2026-12-13T13:33:27Z",
+      "source": "Crunchyroll News FR",
+      "source_url": "https://crunchyroll.com/fr/news/latest/2026/12/14/the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-saison-2-date-diffusion-trailer-visuel-generiques",
+      "published_at": "2026-12-14T16:35:00Z",
       "media_type": "Animé",
-      "release_fr": "5 janvier 2027",
-      "universe": "Fantasy",
+      "release_fr": "Janvier 2027",
+      "universe": "Animé",
       "read_minutes": 1
     },
     {
-      "id": "culture-cu13",
+      "id": "culture-cu14",
       "category": "culture",
-      "title": "Exorcist no Kiyoshi-kun : TOHO animation officialise la série télévisée",
-      "summary": "Le manga fantastique Exorcist no Kiyoshi-kun de Shouichi Usui va faire le grand saut sur le petit écran sous la bannière de TOHO animation. Un visuel officiel confirme la mise en chantier de cette adaptation.",
+      "title": "Le manga Haru no Arashi to Monster adapté en anime pour 2027",
+      "summary": "Kadokawa a officialisé la production d'une série animée adaptée du manga fantastique Haru no Arashi to Monster. La diffusion télévisée est annoncée pour le courant de l'année 2027.",
       "tldr": [
-        "Officialisation d'une série animée pour le manga Exorcist no Kiyoshi-kun.",
-        "Projet piloté par la maison de production TOHO animation.",
-        "Adaptation du titre d'action fantastique signé Shouichi Usui."
+        "Adaptation officielle en série télévisée par Kadokawa",
+        "Sortie annoncée sur les écrans pour 2027",
+        "Révélation du casting principal et d'un teaser vidéo"
       ],
-      "explanation": "TOHO animation a formellement annoncé la mise en production d'une série animée basée sur le manga de Shouichi Usui, « Exorcist no Kiyoshi-kun » (aussi connu sous le titre Ultimate Exorcist Kiyoshi). Un premier visuel promotionnel accompagne cette officialisation, confirmant le portage télévisé de ce récit d'action surnaturelle.\n\nNé initialement sous la forme d'un one-shot paru dans les pages du célèbre magazine Weekly Shonen Jump, le titre s'est imposé grâce à son mélange d'exorcismes spectaculaires et de tonalité fantastique. Aucun calendrier de diffusion précis n'a encore été communiqué par les producteurs pour l'Hexagone.",
-      "analogy": "Si vous aimez les récits de combats surnaturels et d'exorcisme dynamique dans la veine des grands shonens modernes, surveillez Kiyoshi-kun.",
-      "takeaway": "L'appui de TOHO animation garantit une production soignée pour un titre appelé à devenir l'un des rendez-vous fantastiques de la scène animée.",
+      "explanation": "La maison de production japonaise Kadokawa vient de lancer le site officiel confirmant l'adaptation animée du manga à succès *Haru no Arashi to Monster* (Spring Storm and Monster), signé Mitsubachi Miyuki. Pour marquer cette annonce, un premier visuel ainsi qu'un teaser promotionnel ont été mis en ligne.\n\nL'histoire tisse un lien singulier entre drame relationnel et touches fantastiques, explorant la cohabitation complexe et envoûtante d'une jeune fille avec un garçon imprévisible aux allures de créature sauvage. Les premiers membres du casting vocal et de l'équipe technique ont également été dévoilés.",
+      "analogy": "Si vous aimez les atmosphères singulières mêlant étrangeté sensible et relations intenses teintées d'imaginaire, surveillez cette adaptation.",
+      "takeaway": "À placer sur votre radar pour découvrir une oeuvre atypique de la production animée nippone prévue pour 2027.",
       "tags": [
-        "Shonen",
-        "Action surnaturelle",
-        "Animation"
-      ],
-      "impact": "Modéré",
-      "source": "MyAnimeList News",
-      "source_url": "https://myanimelist.net/news/75052038?_location=rss",
-      "published_at": "2026-12-13T15:21:20Z",
-      "media_type": "Animé",
-      "release_fr": "À confirmer · FR",
-      "universe": "Imaginaire / SFFF",
-      "read_minutes": 1
-    },
-    {
-      "id": "culture-cu3",
-      "category": "culture",
-      "title": "Zeikin de Katta Hon : l'anime tranche de vie des bibliothèques pour avril 2027",
-      "summary": "L'adaptation animée du manga comique et tranche de vie Zeikin de Katta Hon s'est dévoilée dans un premier teaser officiel. Les aventures d'un voyou repenti devenu employé de bibliothèque débuteront au printemps 2027.",
-      "tldr": [
-        "Diffusion de la série animée calée pour avril 2027.",
-        "Premier teaser vidéo dévoilé montrant les coulisses d'une bibliothèque municipale.",
-        "Le manga de Zuin avait déjà connu une adaptation en série live à l'été 2026."
-      ],
-      "explanation": "Intitulée « Racaille de bibliothèque », cette œuvre signée Zuin dépeint le parcours d'Ishidaira, un lycéen au look de délinquant qui franchit le seuil d'une bibliothèque municipale pour la première fois depuis l'enfance. Sur place, il se voit réclamer un livre emprunté dix ans plus tôt et jamais restitué, incident qui le mènera contre toute attente à intégrer l'équipe de l'établissement.\n\nÀ travers ce quotidien atypique, la série explore avec humour et précision les coulisses des rayonnages publics, leurs usagers excentriques et leurs règles méconnues. Ce projet animé prend le relais d'une série live-action de 32 épisodes diffusée avec succès à l'été 2026.",
-      "analogy": "Si vous aimez les tranches de vie chaleureuses ancrées dans le monde du livre et les héros bruts de décoffrage au grand cœur, surveillez cette série.",
-      "takeaway": "Une comédie rafraîchissante et documentée qui ravira les passionnés de littérature et les amateurs d'animes tranche de vie originaux.",
-      "tags": [
-        "Animation",
-        "Tranche de vie",
-        "Manga"
+        "Animé",
+        "Kadokawa",
+        "Imaginaire"
       ],
       "impact": "Veille",
-      "source": "Adala News",
-      "source_url": "https://adala-news.fr/2026/12/lanime-zeikin-de-katta-hon-en-teaser-video-date-de-sortie",
-      "published_at": "2026-12-13T18:26:40Z",
+      "source": "MyAnimeList News",
+      "source_url": "https://myanimelist.net/news/75055758?_location=rss",
+      "published_at": "2026-12-14T15:35:10Z",
       "media_type": "Animé",
-      "release_fr": "Avril 2027",
+      "release_fr": "2027",
       "universe": "Animé",
-      "read_minutes": 2
+      "read_minutes": 1
     }
   ],
   "pipeline_stats": {
     "feeds_total": 33,
-    "feeds_ok": 33,
-    "raw_items_scanned": 470,
+    "feeds_ok": 30,
+    "raw_items_scanned": 421,
     "candidates_triaged": 104,
     "articles_published": 17,
     "triage_model": "gemini-flash-lite-latest",
     "writer_model": "gemini-flash-latest",
-    "prompt_tokens": 15178,
-    "completion_tokens": 9554,
-    "total_tokens": 24732,
-    "estimated_cost_usd": 0.02473,
+    "prompt_tokens": 23935,
+    "completion_tokens": 15796,
+    "total_tokens": 56619,
+    "estimated_cost_usd": 0.0428,
     "stages": [
       {
         "stage": "1 · Curateur",
         "role": "Triage, dédoublonnage et sélection des sujets à fort signal",
         "model": "gemini-flash-lite-latest",
-        "prompt_tokens": 8119,
-        "completion_tokens": 683,
-        "total_tokens": 8802,
-        "duration_ms": 2076,
-        "estimated_cost_usd": 0.001085
+        "prompt_tokens": 8149,
+        "completion_tokens": 789,
+        "total_tokens": 8938,
+        "duration_ms": 2223,
+        "estimated_cost_usd": 0.00113
       },
       {
         "stage": "3a · Rédacteur Tech",
         "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 3361,
-        "completion_tokens": 5191,
-        "total_tokens": 8552,
-        "duration_ms": 39817,
-        "estimated_cost_usd": 0.013986
+        "prompt_tokens": 3618,
+        "completion_tokens": 1936,
+        "total_tokens": 11806,
+        "duration_ms": 57987,
+        "estimated_cost_usd": 0.005925
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-flash-latest",
+        "prompt_tokens": 3618,
+        "completion_tokens": 1694,
+        "total_tokens": 11806,
+        "duration_ms": 53757,
+        "estimated_cost_usd": 0.00532
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-flash-latest",
+        "prompt_tokens": 3618,
+        "completion_tokens": 4835,
+        "total_tokens": 8453,
+        "duration_ms": 38275,
+        "estimated_cost_usd": 0.013173
       },
       {
         "stage": "3b · Rédacteur Finance & Culture",
         "role": "Décryptage marchés & radar sorties France (fantasy, imaginaire, livres, films & animés)",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 2063,
-        "completion_tokens": 3528,
-        "total_tokens": 5591,
-        "duration_ms": 24108,
-        "estimated_cost_usd": 0.009439
+        "prompt_tokens": 1708,
+        "completion_tokens": 3022,
+        "total_tokens": 8872,
+        "duration_ms": 45928,
+        "estimated_cost_usd": 0.008067
+      },
+      {
+        "stage": "3b · Rédacteur Finance & Culture",
+        "role": "Décryptage marchés & radar sorties France (fantasy, imaginaire, livres, films & animés)",
+        "model": "gemini-flash-latest",
+        "prompt_tokens": 1708,
+        "completion_tokens": 3385,
+        "total_tokens": 5093,
+        "duration_ms": 26019,
+        "estimated_cost_usd": 0.008975
       },
       {
         "stage": "4 · Rédacteur en Chef",
         "role": "Titre de Une, chapeau exécutif et 3 points clés avant le stand-up",
         "model": "gemini-flash-lite-latest",
-        "prompt_tokens": 1635,
-        "completion_tokens": 152,
-        "total_tokens": 1787,
-        "duration_ms": 1068,
-        "estimated_cost_usd": 0.000224
+        "prompt_tokens": 1516,
+        "completion_tokens": 135,
+        "total_tokens": 1651,
+        "duration_ms": 781,
+        "estimated_cost_usd": 0.000206
       }
     ]
   }
