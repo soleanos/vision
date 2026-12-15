@@ -2,7 +2,6 @@ name: Veille quotidienne Vision (Gemini)
 
 on:
   schedule:
-    # Tous les jours à 05h30 UTC (06h30 hiver / 07h30 été à Paris)
     # Cible : 19h à Paris. Créneaux UTC multiples (été/hiver + retards GitHub) ;
     # le garde ignore les lancements avant 19h Paris ou si l'édition du jour existe.
     - cron: "0 17 * * *"
