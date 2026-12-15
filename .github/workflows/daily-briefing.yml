@@ -3,11 +3,11 @@ name: Veille quotidienne Vision (Gemini)
 on:
   schedule:
     # Tous les jours à 05h30 UTC (06h30 hiver / 07h30 été à Paris)
-    # Plusieurs créneaux : GitHub retarde/saute parfois les crons. Les suivants sont ignorés si l'édition du jour existe déjà.
-    - cron: "30 4 * * *"
-    - cron: "30 5 * * *"
-    - cron: "30 7 * * *"
-    - cron: "30 10 * * *"
+    # Cible : 19h à Paris. Créneaux UTC multiples (été/hiver + retards GitHub) ;
+    # le garde ignore les lancements avant 19h Paris ou si l'édition du jour existe.
+    - cron: "0 17 * * *"
+    - cron: "0 18 * * *"
+    - cron: "0 20 * * *"
   workflow_dispatch:
     inputs:
       ignore_history:
@@ -25,6 +25,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: vision-daily-briefing
@@ -41,8 +42,13 @@ jobs:
         id: guard
         run: |
           today=$(date -u +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "docs/data/editions/$today.json" ]; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Édition $today déjà publiée."
+          hour=$(TZ=Europe/Paris date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "$((10#$hour))" -lt 19 ]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Il n'est pas encore 19h à Paris."
+            elif [ -f "docs/data/editions/$today.json" ]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Édition $today déjà publiée."
+            fi
           fi
 
       - name: Setup Python 3.12
@@ -91,3 +97,12 @@ jobs:
           DATE_STR=$(date -u +%Y-%m-%d)
           git commit -m "edition: briefing quotidien du ${DATE_STR}"
           git push
+
+      - name: Envoyer le brief par notification GitHub (issue)
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 pipeline/make_brief.py
+          gh issue create --title "$(cat brief_title.txt)" --body-file brief.md --assignee soleanos \
+            || gh issue create --title "$(cat brief_title.txt)" --body-file brief.md
