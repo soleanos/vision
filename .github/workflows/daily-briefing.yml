@@ -3,7 +3,11 @@ name: Veille quotidienne Vision (Gemini)
 on:
   schedule:
     # Tous les jours à 05h30 UTC (06h30 hiver / 07h30 été à Paris)
+    # Plusieurs créneaux : GitHub retarde/saute parfois les crons. Les suivants sont ignorés si l'édition du jour existe déjà.
+    - cron: "30 4 * * *"
     - cron: "30 5 * * *"
+    - cron: "30 7 * * *"
+    - cron: "30 10 * * *"
   workflow_dispatch:
     inputs:
       ignore_history:
@@ -33,12 +37,22 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Ignorer si l'édition du jour existe déjà (déclenchements planifiés)
+        id: guard
+        run: |
+          today=$(date -u +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "docs/data/editions/$today.json" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Édition $today déjà publiée."
+          fi
+
       - name: Setup Python 3.12
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Vérifier la présence de GEMINI_API_KEY
+        if: steps.guard.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
@@ -48,6 +62,7 @@ jobs:
           fi
 
       - name: Exécuter le pipeline agentique Vision
+        if: steps.guard.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_TRIAGE_MODEL: ${{ inputs.triage_model || 'gemini-flash-lite-latest' }}
@@ -60,9 +75,11 @@ jobs:
           python3 pipeline/run_daily.py $ARGS
 
       - name: Valider les fichiers JSON générés
+        if: steps.guard.outputs.skip != 'true'
         run: python3 pipeline/validate.py
 
       - name: Publier la nouvelle édition sur main
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "Vision Bot"
           git config user.email "vision-bot@users.noreply.github.com"
