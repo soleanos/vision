@@ -1434,5 +1434,6 @@
     }
   }
 
+  window.__vision = { state, openReader, loadEditionByFile, closeTopLayer, CATEGORY_META };
   bootstrap();
 })();

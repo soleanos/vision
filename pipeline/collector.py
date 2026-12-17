@@ -197,12 +197,15 @@ def collect_candidates(
     sources_cfg: dict[str, Any],
     seen_urls: set[str],
     now_utc: dt.datetime,
-) -> tuple[dict[str, list[RawItem]], dict[str, int]]:
+    skip_feeds: set[str] | None = None,
+) -> tuple[dict[str, list[RawItem]], dict[str, Any]]:
     """Collect, deduplicate, and pre-rank RSS/Atom candidates across all categories."""
     tasks: list[tuple[str, str, str, int]] = []
     for cat_key, cat_cfg in sources_cfg["categories"].items():
         max_age = int(cat_cfg.get("max_age_days", 7))
         for feed in cat_cfg["feeds"]:
+            if skip_feeds and feed["url"] in skip_feeds:
+                continue
             tasks.append((cat_key, feed["name"], feed["url"], max_age))
 
     raw_by_cat: dict[str, list[RawItem]] = {k: [] for k in sources_cfg["categories"]}
@@ -212,12 +215,14 @@ def collect_candidates(
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=14) as pool:
         futs = {
-            pool.submit(_fetch_single_feed, cat, name, url, now_utc, max_age): cat
+            pool.submit(_fetch_single_feed, cat, name, url, now_utc, max_age): (cat, name, url)
             for cat, name, url, max_age in tasks
         }
+        feed_report: list[dict[str, Any]] = []
         for fut in concurrent.futures.as_completed(futs):
-            cat = futs[fut]
+            cat, fname, furl = futs[fut]
             feed_items, ok = fut.result()
+            feed_report.append({"name": fname, "url": furl, "category": cat, "ok": bool(ok), "items": len(feed_items)})
             if ok:
                 feeds_ok += 1
             raw_scanned += len(feed_items)
@@ -272,6 +277,7 @@ def collect_candidates(
     stats = {
         "feeds_total": feeds_total,
         "feeds_ok": feeds_ok,
+        "feed_report": feed_report,
         "raw_items_scanned": raw_scanned,
         "candidates_sent_to_triage": sum(len(v) for v in curated_candidates.values()),
     }

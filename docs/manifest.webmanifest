@@ -1,0 +1,12 @@
+{
+  "name": "Vision — Briefing quotidien",
+  "short_name": "Vision",
+  "description": "IA, Java, ingénierie, finance et sorties FR en un briefing.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "lang": "fr",
+  "icons": [{ "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

@@ -27,7 +27,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/tokens.css">
   <link rel="stylesheet" href="assets/components.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="Vision — briefing quotidien" href="feed.xml">
   <script defer src="assets/app.js"></script>
+  <script defer src="assets/extras.js"></script>
 </head>
 <body>
   <div class="scroll-rail" aria-hidden="true"><span class="scroll-rail__bar" id="scroll-bar"></span></div>
@@ -228,12 +231,13 @@
                 </table>
               </div>
 
-              <div class="cascade" style="--i:2">
+              <div class="cascade" style="--i:3">
                 <span class="eyebrow" style="margin-bottom:10px">ARCHIVES DES ÉDITIONS</span>
                 <div class="archive-list" id="archive-list"></div>
               </div>
             </div>
           </div>
+          <div class="cascade" style="--i:4; margin-top:32px" id="insights-slot"></div>
         </div>
       </section>
     </div>
@@ -244,6 +248,7 @@
       <span><strong>VISION</strong> · Veille quotidienne automatisée · ADS 1.0 (Atlas × Blueprint)</span>
       <span>
         <button type="button" class="btn small ghost" id="footer-system-btn">Architecture &amp; Archives</button> ·
+        <a href="feed.xml">RSS</a> ·
         <a href="https://github.com/soleanos/vision" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </span>
     </div>

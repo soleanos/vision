@@ -1,0 +1,269 @@
+{
+  "updated": "2026-12-17",
+  "feeds": {
+    "https://deepmind.google/blog/rss.xml": {
+      "name": "DeepMind",
+      "category": "ia",
+      "fails": 1,
+      "last_items": 0,
+      "paused_runs": 0
+    },
+    "https://simonwillison.net/atom/everything/": {
+      "name": "Simon Willison",
+      "category": "ia",
+      "fails": 0,
+      "last_items": 17,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://spring.io/blog.atom": {
+      "name": "Spring Blog",
+      "category": "java",
+      "fails": 0,
+      "last_items": 4,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://blog.google/technology/ai/rss/": {
+      "name": "Google AI",
+      "category": "ia",
+      "fails": 0,
+      "last_items": 5,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://inside.java/feed.xml": {
+      "name": "Inside.java",
+      "category": "java",
+      "fails": 0,
+      "last_items": 6,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://openai.com/news/rss.xml": {
+      "name": "OpenAI",
+      "category": "ia",
+      "fails": 0,
+      "last_items": 13,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://www.technologyreview.com/topic/artificial-intelligence/feed": {
+      "name": "MIT Tech Review AI",
+      "category": "ia",
+      "fails": 0,
+      "last_items": 6,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://foojay.io/feed/": {
+      "name": "Foojay.io",
+      "category": "java",
+      "fails": 0,
+      "last_items": 30,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://feed.infoq.com/java/news/": {
+      "name": "InfoQ Java",
+      "category": "java",
+      "fails": 0,
+      "last_items": 5,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://feed.infoq.com/architecture-design/": {
+      "name": "InfoQ Architecture",
+      "category": "tech-lead",
+      "fails": 0,
+      "last_items": 15,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://blog.cloudflare.com/rss/": {
+      "name": "Cloudflare Blog",
+      "category": "tech-lead",
+      "fails": 0,
+      "last_items": 10,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://huggingface.co/blog/feed.xml": {
+      "name": "Hugging Face",
+      "category": "ia",
+      "fails": 0,
+      "last_items": 7,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://stripe.com/blog/feed.rss": {
+      "name": "Stripe Blog",
+      "category": "tech-lead",
+      "fails": 0,
+      "last_items": 2,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://martinfowler.com/feed.atom": {
+      "name": "Martin Fowler",
+      "category": "tech-lead",
+      "fails": 0,
+      "last_items": 1,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://feeds.content.dowjones.io/public/rss/mw_topstories": {
+      "name": "MarketWatch",
+      "category": "finance",
+      "fails": 0,
+      "last_items": 10,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://techcrunch.com/category/venture/feed/": {
+      "name": "TechCrunch Venture",
+      "category": "finance",
+      "fails": 0,
+      "last_items": 5,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://github.blog/engineering/feed/": {
+      "name": "GitHub Engineering",
+      "category": "tech-lead",
+      "fails": 0,
+      "last_items": 3,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://leaddev.com/rss.xml": {
+      "name": "LeadDev",
+      "category": "tech-lead",
+      "fails": 0,
+      "last_items": 5,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://feeds.feedblitz.com/baeldung": {
+      "name": "Baeldung",
+      "category": "java",
+      "fails": 0,
+      "last_items": 3,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://www.lemonde.fr/economie/rss_full.xml": {
+      "name": "Le Monde Économie",
+      "category": "finance",
+      "fails": 0,
+      "last_items": 20,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://hnrss.org/frontpage?points=150": {
+      "name": "Hacker News",
+      "category": "tech-lead",
+      "fails": 0,
+      "last_items": 20,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://reactormag.com/feed/": {
+      "name": "Reactor Fantasy",
+      "category": "culture",
+      "fails": 0,
+      "last_items": 30,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://www.allocine.fr/rss/news.xml": {
+      "name": "AlloCiné",
+      "category": "culture",
+      "fails": 0,
+      "last_items": 20,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://www.ft.com/technology?format=rss": {
+      "name": "Financial Times Tech",
+      "category": "finance",
+      "fails": 0,
+      "last_items": 25,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://www.tradingsat.com/rssbourse.xml": {
+      "name": "BFM Bourse",
+      "category": "finance",
+      "fails": 0,
+      "last_items": 35,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://adala-news.fr/feed/": {
+      "name": "Adala News",
+      "category": "culture",
+      "fails": 0,
+      "last_items": 20,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664": {
+      "name": "CNBC Finance",
+      "category": "finance",
+      "fails": 0,
+      "last_items": 10,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://the-decoder.com/feed/": {
+      "name": "The Decoder",
+      "category": "ia",
+      "fails": 0,
+      "last_items": 10,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://myanimelist.net/rss/news.xml": {
+      "name": "MyAnimeList News",
+      "category": "culture",
+      "fails": 0,
+      "last_items": 20,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://www.unificationfrance.com/spip.php?page=backend": {
+      "name": "Unification France",
+      "category": "culture",
+      "fails": 0,
+      "last_items": 33,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://www.ecranlarge.com/feed": {
+      "name": "Écran Large",
+      "category": "culture",
+      "fails": 0,
+      "last_items": 35,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/fr-FR/rss": {
+      "name": "Crunchyroll News FR",
+      "category": "culture",
+      "fails": 0,
+      "last_items": 35,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    },
+    "https://www.elbakin.net/rss/": {
+      "name": "Elbakin.net",
+      "category": "culture",
+      "fails": 0,
+      "last_items": 28,
+      "paused_runs": 0,
+      "last_ok": "2026-12-17"
+    }
+  },
+  "broken": []
+}

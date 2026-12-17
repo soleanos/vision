@@ -37,17 +37,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Ignorer si l'édition du jour existe déjà (déclenchements planifiés)
+      - name: Ignorer si l'édition due est déjà publiée (déclenchements planifiés)
         id: guard
         run: |
-          today=$(date -u +%F)
-          hour=$(TZ=Europe/Paris date +%H)
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            if [ "$((10#$hour))" -lt 19 ]; then
-              echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Il n'est pas encore 19h à Paris."
-            elif [ -f "docs/data/editions/$today.json" ]; then
-              echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Édition $today déjà publiée."
-            fi
+          # Édition "due" = celle du dernier créneau de 19h (Paris), même si GitHub retarde le cron.
+          due=$(TZ=Europe/Paris date -d '19 hours ago' +%F)
+          latest=$(ls docs/data/editions | sort | tail -1 | sed 's/.json//')
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -n "$latest" ] && [[ ! "$latest" < "$due" ]]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Édition $latest déjà publiée (due : $due)."
           fi
 
       - name: Setup Python 3.12
@@ -88,14 +85,18 @@ jobs:
         run: |
           git config user.name "Vision Bot"
           git config user.email "vision-bot@users.noreply.github.com"
-          git add docs/data/
+          git add docs/data/ docs/feed.xml
           if git diff --cached --quiet; then
             echo "Aucun changement à committer."
             exit 0
           fi
           DATE_STR=$(date -u +%Y-%m-%d)
           git commit -m "edition: briefing quotidien du ${DATE_STR}"
-          git push
+          for i in 1 2 3 4; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            echo "Push refusé, nouvel essai ($i)…"; sleep 5
+          done
+          exit 1
 
       - name: Envoyer le brief par notification GitHub (issue)
         if: steps.guard.outputs.skip != 'true'
@@ -105,3 +106,12 @@ jobs:
           python3 pipeline/make_brief.py
           gh issue create --title "$(cat brief_title.txt)" --body-file brief.md --assignee soleanos \
             || gh issue create --title "$(cat brief_title.txt)" --body-file brief.md
+
+      - name: Fermer les anciens briefs (> 7 jours)
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          limit=$(date -u -d '7 days ago' +%FT%TZ)
+          gh issue list --state open --search "Vision n° in:title" --json number,createdAt \
+            --jq ".[] | select(.createdAt < \"$limit\") | .number" | xargs -r -n1 gh issue close || true

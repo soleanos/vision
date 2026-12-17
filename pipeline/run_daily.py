@@ -22,6 +22,7 @@ from typing import Any
 
 from collector import RawItem, collect_candidates, enrich_selected_items
 from gemini_client import GeminiClient
+import extras
 
 ROOT_DIR = pathlib.Path(__file__).resolve().parent.parent
 PIPELINE_DIR = ROOT_DIR / "pipeline"
@@ -312,7 +313,9 @@ def main() -> int:
     seen_urls = set() if args.ignore_history else set(history.keys())
 
     print(f"[0/4] Collecte déterministe des flux RSS/Atom ({edition_date})...")
-    candidates, collect_stats = collect_candidates(sources_cfg, seen_urls, now_utc)
+    candidates, collect_stats = collect_candidates(
+        sources_cfg, seen_urls, now_utc, skip_feeds=extras.paused_feeds()
+    )
     candidate_map: dict[str, RawItem] = {
         it.item_id: it for items in candidates.values() for it in items
     }
@@ -321,6 +324,7 @@ def main() -> int:
         f"{collect_stats['raw_items_scanned']} items scannés -> "
         f"{collect_stats['candidates_sent_to_triage']} candidats compacts."
     )
+    extras.update_feed_health(collect_stats.pop("feed_report"), edition_date)
     if not candidate_map:
         print("Aucun candidat collecté, arrêt sans écraser l'édition existante.", file=sys.stderr)
         return 1
@@ -421,6 +425,15 @@ def main() -> int:
         key=lambda a: (cat_order.get(a["category"], 9), impact_order.get(a["impact"], 9))
     )
 
+    # Post-traitements déterministes (0 token)
+    src_text = {}
+    for it, _ in selected_pairs:
+        src_text[f"{it.category}-{it.item_id}"] = f"{it.title} {it.snippet}"
+    for a in written_articles:
+        a["source_kind"] = extras.source_kind(a["source"])
+        extras.flag_unverified_numbers(a, src_text.get(a["id"], ""))
+    extras.attach_related(written_articles, edition_date)
+
     # Stage 4: Agent Rédacteur en Chef (Flash-Lite, tiny input!)
     print(f"[4/4] Agent Rédacteur en Chef ({args.triage_model})...")
     editor_input = "\n".join(
@@ -482,6 +495,9 @@ def main() -> int:
     edition_path.write_text(serialized, encoding="utf-8")
     LATEST_FILE.write_text(serialized, encoding="utf-8")
     update_index(edition)
+    extras.build_trends()
+    extras.build_rss()
+    extras.budget_warning(usage_summary["estimated_cost_usd"])
 
     for art in written_articles:
         history[art["source_url"]] = edition_date

@@ -1,0 +1,96 @@
+{
+  "generated": "2026-12-17",
+  "window_days": 30,
+  "top": [
+    {
+      "tag": "Java",
+      "count": 11,
+      "days": 5,
+      "category": "java"
+    },
+    {
+      "tag": "Performance",
+      "count": 10,
+      "days": 5,
+      "category": "java"
+    },
+    {
+      "tag": "Architecture",
+      "count": 10,
+      "days": 5,
+      "category": "tech-lead"
+    },
+    {
+      "tag": "Fantasy",
+      "count": 7,
+      "days": 4,
+      "category": "culture"
+    },
+    {
+      "tag": "Sécurité",
+      "count": 6,
+      "days": 4,
+      "category": "ia"
+    },
+    {
+      "tag": "Cloud",
+      "count": 5,
+      "days": 4,
+      "category": "tech-lead"
+    },
+    {
+      "tag": "IA",
+      "count": 12,
+      "days": 3,
+      "category": "finance"
+    },
+    {
+      "tag": "Animé",
+      "count": 5,
+      "days": 3,
+      "category": "culture"
+    },
+    {
+      "tag": "OpenAI",
+      "count": 5,
+      "days": 3,
+      "category": "ia"
+    },
+    {
+      "tag": "DevOps",
+      "count": 4,
+      "days": 3,
+      "category": "tech-lead"
+    },
+    {
+      "tag": "Animation",
+      "count": 4,
+      "days": 3,
+      "category": "culture"
+    },
+    {
+      "tag": "Productivité",
+      "count": 3,
+      "days": 3,
+      "category": "ia"
+    },
+    {
+      "tag": "Gemini",
+      "count": 3,
+      "days": 3,
+      "category": "ia"
+    },
+    {
+      "tag": "Semi-conducteurs",
+      "count": 3,
+      "days": 3,
+      "category": "finance"
+    },
+    {
+      "tag": "Netflix",
+      "count": 3,
+      "days": 3,
+      "category": "culture"
+    }
+  ]
+}
