@@ -1,5 +1,5 @@
-const CACHE = "vision-v1";
-const SHELL = ["./", "assets/app.js", "assets/extras.js", "assets/tokens.css", "assets/components.css", "assets/favicon.svg"];
+const CACHE = "vision-v2";
+const SHELL = ["./", "assets/app.js", "assets/extras.js", "assets/tokens.css", "assets/components.css", "assets/favicon.svg", "assets/icon-192.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });

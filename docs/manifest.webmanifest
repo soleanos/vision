@@ -2,11 +2,17 @@
   "name": "Vision — Briefing quotidien",
   "short_name": "Vision",
   "description": "IA, Java, ingénierie, finance et sorties FR en un briefing.",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/vision/",
+  "start_url": "/vision/",
+  "scope": "/vision/",
   "display": "standalone",
   "background_color": "#0b1220",
-  "theme_color": "#0b1220",
+  "theme_color": "#006E82",
   "lang": "fr",
-  "icons": [{ "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
 }

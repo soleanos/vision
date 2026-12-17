@@ -30,7 +30,6 @@ jobs:
       - name: Lighthouse (accessibilité ≥ 90, bonnes pratiques ≥ 90)
         uses: treosh/lighthouse-ci-action@v12
         with:
-          staticDistDir: ./docs
           uploadArtifacts: false
           temporaryPublicStorage: false
           configPath: ./.lighthouserc.json
