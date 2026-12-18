@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-17T05:56:28Z",
-  "latest": "2026-12-17",
+  "updated_at": "2026-12-18T20:02:44Z",
+  "latest": "2026-12-18",
   "editions": [
+    {
+      "date": "2026-12-18",
+      "date_label": "Vendredi 18 décembre 2026",
+      "edition_number": 6,
+      "headline": "IA et monnaie : entre accélération technologique et pressions",
+      "article_count": 17,
+      "read_minutes": 12,
+      "file": "data/editions/2026-12-18.json"
+    },
     {
       "date": "2026-12-17",
       "date_label": "Jeudi 17 décembre 2026",

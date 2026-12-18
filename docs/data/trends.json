@@ -1,24 +1,42 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "window_days": 30,
   "top": [
     {
+      "tag": "Architecture",
+      "count": 13,
+      "days": 6,
+      "category": "tech-lead"
+    },
+    {
       "tag": "Java",
-      "count": 11,
-      "days": 5,
+      "count": 12,
+      "days": 6,
       "category": "java"
     },
     {
       "tag": "Performance",
-      "count": 10,
-      "days": 5,
+      "count": 11,
+      "days": 6,
       "category": "java"
     },
     {
-      "tag": "Architecture",
-      "count": 10,
+      "tag": "Sécurité",
+      "count": 8,
+      "days": 5,
+      "category": "ia"
+    },
+    {
+      "tag": "Cloud",
+      "count": 6,
       "days": 5,
       "category": "tech-lead"
+    },
+    {
+      "tag": "Animé",
+      "count": 7,
+      "days": 4,
+      "category": "culture"
     },
     {
       "tag": "Fantasy",
@@ -27,16 +45,22 @@
       "category": "culture"
     },
     {
-      "tag": "Sécurité",
-      "count": 6,
+      "tag": "OpenAI",
+      "count": 7,
       "days": 4,
       "category": "ia"
     },
     {
-      "tag": "Cloud",
-      "count": 5,
+      "tag": "Gemini",
+      "count": 4,
       "days": 4,
-      "category": "tech-lead"
+      "category": "ia"
+    },
+    {
+      "tag": "Manga",
+      "count": 4,
+      "days": 4,
+      "category": "culture"
     },
     {
       "tag": "IA",
@@ -45,14 +69,8 @@
       "category": "finance"
     },
     {
-      "tag": "Animé",
-      "count": 5,
-      "days": 3,
-      "category": "culture"
-    },
-    {
-      "tag": "OpenAI",
-      "count": 5,
+      "tag": "Agents IA",
+      "count": 4,
       "days": 3,
       "category": "ia"
     },
@@ -73,24 +91,6 @@
       "count": 3,
       "days": 3,
       "category": "ia"
-    },
-    {
-      "tag": "Gemini",
-      "count": 3,
-      "days": 3,
-      "category": "ia"
-    },
-    {
-      "tag": "Semi-conducteurs",
-      "count": 3,
-      "days": 3,
-      "category": "finance"
-    },
-    {
-      "tag": "Netflix",
-      "count": 3,
-      "days": 3,
-      "category": "culture"
     }
   ]
 }
