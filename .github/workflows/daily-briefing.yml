@@ -87,6 +87,7 @@ jobs:
         run: python3 pipeline/validate.py
 
       - name: Publier la nouvelle édition sur main
+        id: publish
         if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "Vision Bot"
@@ -98,15 +99,15 @@ jobs:
           fi
           DATE_STR=$(date -u +%Y-%m-%d)
           git commit -m "edition: briefing quotidien du ${DATE_STR}"
-          for i in 1 2 3 4; do
+          for i in 1 2 3 4 5 6 7 8; do
             git pull --rebase -X theirs origin main && git push && exit 0
-            echo "Push refusé, nouvel essai ($i)…"; sleep 5
+            echo "Push échoué, nouvel essai ($i)…"; sleep $((i * 15))
           done
           exit 1
 
       - name: Envoyer le brief par notification GitHub (issue)
         # Indépendant de la génération : envoie le brief de la dernière édition s'il n'a pas encore été envoyé.
-        if: always() && steps.guard.conclusion == 'success' && (steps.guard.outputs.skip != 'true' || github.event_name == 'schedule' || inputs.brief_only)
+        if: always() && steps.guard.conclusion == 'success' && steps.publish.conclusion != 'failure' && (steps.guard.outputs.skip != 'true' || github.event_name == 'schedule' || inputs.brief_only)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
