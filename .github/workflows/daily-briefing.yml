@@ -105,11 +105,17 @@ jobs:
           exit 1
 
       - name: Envoyer le brief par notification GitHub (issue)
-        if: steps.guard.outputs.skip != 'true' || inputs.brief_only
+        # Indépendant de la génération : envoie le brief de la dernière édition s'il n'a pas encore été envoyé.
+        if: always() && steps.guard.conclusion == 'success' && (steps.guard.outputs.skip != 'true' || github.event_name == 'schedule' || inputs.brief_only)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 pipeline/make_brief.py
+          num=$(jq -r '.edition_number' docs/data/latest.json)
+          prefix=$(printf 'Vision n°%03d' "$num")
+          if [ -n "$(gh issue list --state all --search "\"$prefix\" in:title" --json number -q '.[0].number')" ]; then
+            echo "Brief $prefix déjà envoyé."; exit 0
+          fi
           gh issue create --title "$(cat brief_title.txt)" --body-file brief.md --assignee soleanos \
             || gh issue create --title "$(cat brief_title.txt)" --body-file brief.md
 
