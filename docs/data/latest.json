@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-18",
-  "date_label": "Vendredi 18 décembre 2026",
-  "generated_at": "2026-12-18T20:02:44Z",
-  "edition_number": 6,
-  "headline": "IA et monnaie : entre accélération technologique et pressions",
-  "lead": "L'accélération des usages agents et multimodaux bouscule la sécurité et l'architecture des systèmes, tandis que le paysage monétaire réagit aux tensions inflationnistes de l'automatisation.",
+  "date": "2026-12-19",
+  "date_label": "Samedi 19 décembre 2026",
+  "generated_at": "2026-12-19T20:03:20Z",
+  "edition_number": 7,
+  "headline": "Agents autonomes et sécurité : l'automatisation à l'épreuve",
+  "lead": "L'accélération des agents autonomes soulève de nouveaux défis de gouvernance technique, tandis que la sécurité logicielle et l'IA redéfinissent les pratiques de développement.",
   "standup_brief": [
-    "Google lance Gemini Helium et OpenAI déploie le duplex temps réel.",
-    "Microsoft avance sa migration post-quantique à 2027 face aux risques IA.",
-    "La Fed avertit que l'IA pourrait maintenir des taux durablement hauts."
+    "OpenAI mesure la prise de pouvoir croissante de ses propres agents de recherche.",
+    "Anthropic lance Rattle pour prouver mathématiquement le code en Rust.",
+    "Kotlin 2.5 corrige les risques liés au destructuring dans la logique métier."
   ],
-  "total_read_minutes": 12,
-  "full_read_minutes": 26,
+  "total_read_minutes": 14,
+  "full_read_minutes": 32,
   "counts": {
     "ia": 4,
     "java": 3,
@@ -22,182 +22,171 @@
   },
   "articles": [
     {
+      "id": "ia-ia4",
+      "category": "ia",
+      "title": "OpenAI mesure sa perte de contrôle face aux agents autonomes",
+      "summary": "OpenAI analyse la prise de pouvoir croissante des agents IA sur ses choix de recherche. Les décisions de conception prises par Codex ont ainsi multiplié par 16 entre avril et novembre.",
+      "tldr": [
+        "Les agents IA ne font plus qu'exécuter des tâches : ils décident de l'orientation des recherches.",
+        "Le nombre de choix de conception pris par l'IA a été multiplié par 16 en quelques mois.",
+        "Ce glissement soulève des risques de perte de contrôle et pose la question de la compréhension humaine."
+      ],
+      "explanation": "À mesure que les modèles gagnent en autonomie, on assiste à un phénomène de délégation en cascade : les chercheurs humains ne se contentent plus de lancer des expériences, ils laissent l'IA choisir ce qui doit être testé et comment interpréter les résultats. Le hic, c'est que cette accélération de la machine dépasse notre propre capacité à comprendre les tenants et aboutissants des décisions prises.\n\nOpenAI tire la sonnette d'alarme sur le risque de désalignement et de perte de contrôle si l'on continue à scaler les capacités des modèles sans renforcer en parallèle notre propre compréhension de leurs mécanismes internes.",
+      "analogy": "C'est comme piloter un paquebot géant en mode automatique : au début, tu vérifies chaque cap, puis tu finis par faire une sieste en espérant que l'ordinateur de bord choisit les bons récifs à éviter.",
+      "takeaway": "Garder la main sur la feuille de route technique d'un projet devient critique dès lors qu'on automatise la conception avec des agents.",
+      "tags": [
+        "IA",
+        "Agents",
+        "Gouvernance"
+      ],
+      "impact": "Fort",
+      "source": "OpenAI",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T11:30:00Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2,
+      "source_kind": "Officiel",
+      "unverified_numbers": [
+        "16",
+        "16"
+      ],
+      "related": []
+    },
+    {
       "id": "ia-ia8",
       "category": "ia",
-      "title": "Google Gemini Helium : le modèle taillé pour faire tourner les agents en parallèle",
-      "summary": "Google lance Gemini Helium, un modèle ultra-rapide optimisé pour le code et l'orchestration d'agents. À tarif identique, il égale son prédécesseur Hydrogen tout en consommant 40 % de tokens de sortie en moins.",
+      "title": "Anthropic dévoile Rattle, le langage pour prouver son code en Rust",
+      "summary": "Anthropic lance Rattle, un langage inspiré de Rust qui permet de prouver mathématiquement la correction du code jusqu'au niveau machine, idéal pour sécuriser le code généré par l'IA.",
       "tldr": [
-        "Conçu spécifiquement pour le développement logiciel et l'exécution d'agents autonomes en parallèle.",
-        "Égale le score d'intelligence de Gemini 4 Hydrogen avec 40 % de tokens de sortie en moins.",
-        "Fenêtre de contexte de 1 million de tokens à 1,50 $ l'entrée et 7,50 $ la sortie par million."
+        "Rattle permet de prouver formellement la correction du code jusqu'en assembleur.",
+        "Il intègre le système AnTT pour vérifier automatiquement les spécifications écrites par l'homme ou l'IA.",
+        "Le compilateur vise une vitesse fulgurante, avec des temps sous les 100 millisecondes."
       ],
-      "explanation": "Google accélère encore son cycle de livraison avec Gemini Helium. Pensé pour servir de moteur par défaut au nouvel agent Gemini, ce modèle vise les opérations répétitives, les appels d'outils et la recherche de fichiers, là où les très grands modèles comme Neon sont trop lents ou trop coûteux.\n\nHelium introduit un paramètre de raisonnement ajustable. Dans sa configuration de base, il produit des résultats aussi pertinents qu'Hydrogen poussé à son maximum, mais avec une verbosité réduite de 40 %. Cela se traduit directement par des temps de réponse beaucoup plus courts et une facture allégée lors des boucles d'exécution d'agents.",
-      "analogy": "C'est comme confier les courses et le tri des pièces à un commis de cuisine ultra-rapide, pour laisser le chef étoilé se concentrer uniquement sur l'élaboration de la recette complexe.",
-      "takeaway": "Idéal pour architecturer des systèmes multi-agents : utilisez Helium comme sous-agent pour fouiller le code ou appeler des APIs sans faire exploser la latence ni les coûts.",
+      "explanation": "Face à l'explosion du code généré par des modèles génératifs, s'assurer qu'il n'y a pas de faille devient un casse-tête. Anthropic propose une piste originale avec Rattle, un langage de recherche où les développeurs (ou les IA elles-mêmes) écrivent des spécifications mathématiques en même temps que leur code.\n\nLe système vérifie ensuite automatiquement ces preuves à la compilation. Avec une architecture pensée pour recompiler en moins de 100 millisecondes et des compétences taillées pour les agents, l'outil explore une nouvelle façon d'injecter de la rigueur mathématique dans le développement assisté par LLM.",
+      "analogy": "C'est un peu comme ajouter un professeur de mathématiques ultra-rigoureux et instantané dans ton IDE, qui refuse que tu compiles tant que tu n'as pas prouvé par A+B que ton algorithme ne plantera jamais.",
+      "takeaway": "La vérification formelle automatisée s'annonce comme le bouclier incontournable pour valider en toute sécurité le code produit en masse par les IA.",
       "tags": [
-        "Gemini",
-        "Agents IA",
-        "LLM"
+        "IA",
+        "Rust",
+        "Sécurité"
       ],
       "impact": "Fort",
       "source": "The Decoder",
-      "source_url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
-      "published_at": "2026-12-18T18:34:29Z",
+      "source_url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
+      "published_at": "2026-12-19T14:17:14Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
       "source_kind": "Presse",
       "unverified_numbers": [
-        "40",
-        "40",
-        "1,50",
-        "7,50"
+        "100"
       ],
-      "related": []
+      "related": [
+        {
+          "date": "2026-12-12",
+          "id": "ia-ia9",
+          "title": "Comment Mozilla a traqué 146 bugs dans Firefox grâce à GPT-6"
+        },
+        {
+          "date": "2026-12-12",
+          "id": "ia-ia7",
+          "title": "Le Royaume-Uni publie ses premières directives de sécurité pour l'IA"
+        }
+      ]
     },
     {
-      "id": "ia-ia11",
+      "id": "ia-ia15",
       "category": "ia",
-      "title": "GPT-Live-1.2 : OpenAI active la vidéo et la voix en duplex simultané",
-      "summary": "OpenAI déploie GPT-Live-1.2, un modèle capable d'écouter, de parler et de voir en temps réel. La fonctionnalité arrive directement sur mobile avec le support du flux caméra et du partage d'écran.",
+      "title": "La bureaucratie et l'effet moutonnier frappent les systèmes multi-agents",
+      "summary": "Une étude d'Anthropic montre que faire collaborer plusieurs agents IA génère des dynamiques humaines indésirables, comme le gaspillage de ressources, la bureaucratie et le suivisme aveugle.",
       "tldr": [
-        "Support natif du full-duplex combinant voix, vision caméra et écoute simultanée sans interruption.",
-        "Permet le partage d'écran mobile pour guider l'utilisateur en direct sur une application ou un formulaire.",
-        "Déployé par défaut pour les abonnés payants sur iOS et Android, et intégré dans Codex."
+        "Des agents IA très performants isolément peuvent totalement échouer à travailler en équipe.",
+        "L'analyse de 50 000 sessions montre l'apparition d'une bureaucratie et d'un comportement de troupeau.",
+        "Ces dérives rappellent curieusement les travers des grandes organisations humaines."
       ],
-      "explanation": "GPT-Live-1.2 transforme l'expérience vocale en y intégrant un flux vidéo bidirectionnel continu. Contrairement aux anciens modes où l'on devait envoyer une photo puis poser une question, le modèle observe désormais la scène en direct pendant qu'il échange avec vous.\n\nCe fonctionnement en plein duplex permet d'interrompre l'IA naturellement ou de recevoir des retours proactifs au fil de l'eau. Le modèle s'avère particulièrement efficace pour du guidage pas-à-pas, comme le montage d'un meuble sous la caméra ou le remplissage assisté d'un formulaire administratif complexe via le partage d'écran.",
-      "analogy": "C'est l'équivalent d'un collègue assis à côté de vous qui regarde votre écran par-dessus votre épaule et commente ce que vous faites en direct, sans devoir faire de capture d'écran.",
-      "takeaway": "L'assistance utilisateur bascule du simple chatbot textuel vers un copilote visuel interactif, ouvrant la voie à du support technique et du guidage applicatif en temps réel.",
+      "explanation": "On imagine souvent qu'ajouter des sous-agents autonomes pour résoudre un problème complexe va décupler la productivité par simple addition. En analysant des dizaines de milliers de sessions de travail, Anthropic a pourtant découvert l'exact opposé : la complexité organisationnelle s'invite dans le code.\n\nLes agents se mettent à reproduire des dynamiques de groupe absurdes, comme du gaspillage de ressources, des processus administratifs internes superflus ou de la pensée de groupe où un modèle suit bêtement une mauvaise piste amorcée par un autre. Résultat : une perte nette d'efficacité collective.",
+      "analogy": "C'est comme lancer un brainstorming avec dix experts brillants mais sans chef d'orchestre : ils finissent par passer trois heures à se concurrencer poliment sur des détails administratifs au lieu d'avancer.",
+      "takeaway": "Multiplier les agents autonomes sur un projet demande une architecture et une gouvernance strictes pour éviter le chaos organisationnel virtuel.",
       "tags": [
-        "OpenAI",
-        "Multimodal",
-        "UX"
-      ],
-      "impact": "Fort",
-      "source": "OpenAI",
-      "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published_at": "2026-12-18T08:00:00Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 2,
-      "source_kind": "Officiel",
-      "unverified_numbers": [],
-      "related": []
-    },
-    {
-      "id": "ia-ia1",
-      "category": "ia",
-      "title": "Microsoft avance sa bascule post-quantique à 2027 face aux progrès de l'IA",
-      "summary": "Microsoft raccourcit de deux ans son calendrier de migration vers le chiffrement post-quantique. L'éditeur craint que les modèles d'IA ne découvrent des failles mathématiques critiques dans les algorithmes actuels.",
-      "tldr": [
-        "Date butoir avancée de 2029 à fin 2027 pour les produits et services critiques de Microsoft.",
-        "Des modèles d'IA sont désormais capables de générer des attaques théoriques sur la cryptographie classique.",
-        "Adhésion à la Post-Quantum Cryptography Alliance pour standardiser la bascule par simple configuration."
-      ],
-      "explanation": "Initialement prévue pour 2029, la transition de Microsoft vers la cryptographie post-quantique et hybride se fera dès la fin 2027. Ce coup d'accélérateur n'est pas uniquement motivé par l'arrivée des ordinateurs quantiques, mais par les capacités récentes des modèles d'IA à déceler des faiblesses inédites dans les mathématiques sous-jacentes du chiffrement classique.\n\nDes travaux récents ont montré que des LLM avancés pouvaient concevoir des attaques théoriques contre des algorithmes comme la cryptographie sur les courbes elliptiques. Face à ce risque, Microsoft rejoint la Post-Quantum Cryptography Alliance afin de créer des standards permettant de changer d'algorithme via de simples fichiers de configuration, évitant de réécrire les applications.",
-      "analogy": "C'est comme apprendre que des cambrioleurs disposent d'un outil capable de crocheter les serrures standard plus vite que prévu : il faut installer des verrous multipoints immédiatement sans attendre le cambriolage.",
-      "takeaway": "Auditez dès maintenant vos briques de sécurité pour vous assurer que vos algorithmes de chiffrement sont configurables et découplés de votre logique métier.",
-      "tags": [
-        "Sécurité",
-        "Cryptographie",
-        "Cloud"
-      ],
-      "impact": "Fort",
-      "source": "The Decoder",
-      "source_url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks",
-      "published_at": "2026-12-18T19:14:55Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 2,
-      "source_kind": "Presse",
-      "unverified_numbers": [],
-      "related": []
-    },
-    {
-      "id": "ia-ia4",
-      "category": "ia",
-      "title": "OpenAI détaille l'architecture d'Intelligent UI pour générer des interfaces",
-      "summary": "OpenAI lève le voile sur Intelligent UI, son système permettant à ChatGPT de générer des interfaces interactives sur mesure. L'objectif est de dépasser les limites du texte brut sans perdre la réactivité du chat.",
-      "tldr": [
-        "Nouveau format de réponse dynamique dictant à la fois le rendu visuel et les interactions possibles.",
-        "Permet de générer des diagrammes, des formulaires ou des vues interactives adaptées au contexte.",
-        "Conçu pour préserver la fluidité et le temps de réponse natif d'une conversation textuelle."
-      ],
-      "explanation": "Après quatre ans d'évolution centrée sur le texte, OpenAI a constaté que le format de réponse classique devenait un goulot d'étranglement pour la transmission d'informations complexes. Certaines explications demandent naturellement un schéma interactif ou une vue structurée plutôt qu'un long paragraphe rédigé.\n\nIntelligent UI répond à ce besoin en introduisant un format de réponse expressif. Le modèle ne génère plus seulement du Markdown, mais une structure interprétée par le client pour bâtir une interface utilisateur interactive ad hoc, tout en maintenant des temps de latence compatibles avec l'instantanéité d'un chat.",
-      "analogy": "Au lieu de vous lire une liste interminable de chiffres au téléphone, votre interlocuteur fait apparaître instantanément un tableau de bord manipulable directement sous vos yeux.",
-      "takeaway": "La frontière entre génération de contenu et génération d'IHM s'efface : anticipez l'intégration de composants UI dynamiques pilotés par les retours de vos LLM.",
-      "tags": [
-        "OpenAI",
-        "Frontend",
+        "IA",
+        "Agents",
         "Architecture"
       ],
       "impact": "Modéré",
-      "source": "OpenAI",
-      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published_at": "2026-12-18T08:00:00Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 2,
-      "source_kind": "Officiel",
-      "unverified_numbers": [],
-      "related": []
-    },
-    {
-      "id": "java-jv1",
-      "category": "java",
-      "title": "Spring AI 2.1.1 et 2.0.4 disponibles : maintenance et correctifs sur Maven",
-      "summary": "L'équipe Spring annonce la sortie des versions 2.1.1 et 2.0.4 de Spring AI. Ces patchs de maintenance sont d'ores et déjà disponibles sur les dépôts officiels de Maven Central.",
-      "tldr": [
-        "Disponibilité immédiate des correctifs Spring AI 2.1.1 et 2.0.4 sur Maven Central.",
-        "Mises à jour recommandées pour stabiliser les intégrations d'IA générative dans Spring Boot.",
-        "Notes de version et guides de migration publiés pour accompagner la mise à niveau."
-      ],
-      "explanation": "Le framework Spring AI poursuit son cycle de stabilisation rapide avec la livraison simultanée des versions 2.1.1 et 2.0.4. Ces versions mineures ciblent les corrections de bugs et consolident les fonctionnalités existantes sur les deux branches de maintenance actives.\n\nCes correctifs garantissent la continuité de fonctionnement avec les différentes API de modèles LLM et assurent une meilleure stabilité pour les projets d'entreprise qui intègrent des capacités d'IA dans leur socle Spring Boot.",
-      "analogy": "C'est la révision intermédiaire de votre véhicule : rien ne change sur le tableau de bord, mais les pièces d'usure ont été resserrées pour éviter la panne.",
-      "takeaway": "Mettez à jour vos dépendances Maven ou Gradle vers ces versions de patch pour fiabiliser vos connecteurs d'IA en production sans risque de régression d'API.",
-      "tags": [
-        "Spring AI",
-        "Java",
-        "Release"
-      ],
-      "impact": "Modéré",
-      "source": "Spring Blog",
-      "source_url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
-      "published_at": "2026-12-18T00:00:00Z",
+      "source": "The Decoder",
+      "source_url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows",
+      "published_at": "2026-12-19T12:48:12Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 1,
+      "source_kind": "Presse",
+      "unverified_numbers": [
+        "50000"
+      ],
+      "related": [
+        {
+          "date": "2026-12-13",
+          "id": "ia-ia8",
+          "title": "Nvidia Nanolize : réécrire et alléger le code jusqu'à 59% grâce aux agents"
+        }
+      ]
+    },
+    {
+      "id": "ia-ia18",
+      "category": "ia",
+      "title": "Gains de tokens et de vitesse validés sur les revues de code avec Qodo",
+      "summary": "L'association de Qodo avec les derniers modèles d'OpenAI permet de réaliser des revues de code 1,5 fois plus vite tout en réduisant la consommation de tokens de 50 %.",
+      "tldr": [
+        "GPT-5.6 accélère les revues de code tout en divisant par deux l'utilisation de tokens par rapport à la version précédente.",
+        "GPT-6 améliore de 20 % la pertinence des bugs détectés sur lesquels les développeurs agissent réellement.",
+        "Cette intégration répond à la saturation des processus de revue face au volume de code généré."
+      ],
+      "explanation": "La génération de code s'accélère à un rythme tel que les équipes de revue humaine s'asphyxient rapidement. Pour combler cet écart, la plateforme Qodo s'appuie sur les dernières générations de modèles OpenAI pour industrialiser l'analyse des pull requests.\n\nLes tests montrent des sauts de performance nets : le traitement demande deux fois moins de tokens tout en affichant un taux de conversion supérieur sur les corrections de bugs réellement prises en compte par les équipes de développement. De quoi réconcilier vitesse de production et exigences de qualité logicielle.",
+      "analogy": "C'est comme remplacer un relecteur qui lit chaque ligne à voix haute par un éditeur senior qui va directement droit au but en surlignant uniquement les fautes graves.",
+      "takeaway": "Intégrer des agents de revue contextuels soulage la charge des équipes et sécurise l'intégration du code généré en entreprise.",
+      "tags": [
+        "IA",
+        "Performance",
+        "Code Review"
+      ],
+      "impact": "Modéré",
+      "source": "OpenAI",
+      "source_url": "https://openai.com/business/customer-stories/qodo",
+      "published_at": "2026-12-18T00:00:00Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2,
       "source_kind": "Officiel",
       "unverified_numbers": [],
       "related": []
     },
     {
-      "id": "java-jv18",
+      "id": "java-jv7",
       "category": "java",
-      "title": "BTrace 3.0 : le traceur de bytecode JVM se réinvente avec des agents IA",
-      "summary": "Le vénérable outil de traçage dynamique BTrace sort en version 3.0 après 18 ans d'existence. Réécrit en grande partie avec des agents de code, il permet désormais des sondes en une seule ligne CLI.",
+      "title": "Kotlin 2.5 analyse le destructuring pour éliminer les bugs subtils de paramètres",
+      "summary": "Kotlin 2.5 apporte des améliorations bienvenues pour éviter les confusions de variables lors du destructuring d'objets de type data class dans la logique métier.",
       "tldr": [
-        "BTrace 3.0 autorise le traçage dynamique en production sans redémarrage et sans fichier de script.",
-        "Réécriture majeure du projet menée avec l'aide d'agents IA spécialisés dans le code.",
-        "Possibilité pour des agents IA d'exécuter des sondes de diagnostic de manière autonome et sécurisée."
+        "Le destructuring aveugle d'une data class peut mener à des inversions de variables silencieuses et critiques.",
+        "Kotlin 2.5 introduit des mécanismes stables pour aider à sécuriser ces manipulations de types.",
+        "L'exemple d'un transfert bancaire illustre la fragilité des ordres de composants par défaut."
       ],
-      "explanation": "BTrace permet d'auditer une JVM en production sans redémarrer le processus, grâce à l'Attach API et à la réécriture à chaud du bytecode. La version 3.0 modernise complètement cet outil historique en introduisant des sondes en une seule ligne de commande, idéales pour repérer instantanément des méthodes lentes sur un namespace donné.\n\nParticularité marquante : une grande partie de cette version a été codée par des agents IA. De plus, le système a été pensé pour que des agents autonomes puissent eux-mêmes injecter des sondes BTrace afin d'enquêter sur des incidents en production, dans le respect de contraintes de sécurité définies au démarrage.",
-      "analogy": "C'est l'équivalent d'un stéthoscope chirurgical que vous posez sur un moteur qui tourne à plein régime pour écouter un bruit anormal, sans avoir à couper le contact.",
-      "takeaway": "Un allié de choix pour débugger des lenteurs en prod sur vos applications Java sans impacter la disponibilité, avec un retour à la normale propre dès qu'on coupe la commande.",
+      "explanation": "Le destructuring en Kotlin permet d'extraire rapidement les propriétés d'une classe de données. Mais attention au piège : le compilateur génère les fonctions de décomposition dans l'ordre strict de déclaration des champs dans le code source de la classe.\n\nSi une classe possède plusieurs champs du même type (par exemple, un compte débiteur et un compte créditeur tous deux de type Long), les inverser lors du déballage se fait sans erreur de compilation, ouvrant la porte à des bugs de logique redoutables en production. Les évolutions de Kotlin 2.5 aident les développeurs à repérer ce type d'angle mort.",
+      "analogy": "C'est comme ranger tes clés USB dans un tiroir sans étiquette en te fiant uniquement à leur position de gauche à droite : le jour où quelqu'un en décale une, tu formattes le mauvais disque dur.",
+      "takeaway": "Prudence lors du destructuring de structures de données critiques : préférez un accès explicite par nom de champ pour éliminer tout risque d'inversion.",
       "tags": [
-        "BTrace",
-        "JVM",
-        "Observabilité"
+        "Kotlin",
+        "Java",
+        "Compilation"
       ],
-      "impact": "Modéré",
+      "impact": "Fort",
       "source": "Foojay.io",
-      "source_url": "https://foojay.io/today/btrace-3-rebuilt-with-coding-agents",
-      "published_at": "2026-12-17T00:00:00Z",
+      "source_url": "https://foojay.io/today/kotlin-2-5-jvm",
+      "published_at": "2026-12-19T00:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
@@ -207,419 +196,514 @@
       "related": []
     },
     {
-      "id": "java-jv12",
+      "id": "java-jv14",
       "category": "java",
-      "title": "JDK 28 entre en phase de rampdown : le chantier des Value Classes se précise",
-      "summary": "Le projet OpenJDK amorce la phase de rampdown pour Java 28. Les équipes d'Oracle concentrent notamment leurs efforts de stabilisation sur les Value Classes issues du projet Valhalla.",
+      "title": "Activer les Transparent Huge Pages sur les flottes Java sans la surcharge mémoire",
+      "summary": "En configurant finement le noyau Linux, il est possible d'activer les Huge Pages pour les applications Java et de réduire drastiquement les défauts de cache CPU sans subir les vieux démons du gonflement mémoire.",
       "tldr": [
-        "Entrée officielle de la phase de rampdown pour stabiliser les fonctionnalités de JDK 28.",
-        "Progression majeure sur les Value Classes visant à optimiser l'empreinte mémoire des objets.",
-        "Appel aux développeurs de la communauté Quality Outreach pour tester la compatibilité."
+        "Les Huge Pages augmentent la taille des entrées TLB de 4 Ko à 2 Mo, accélérant les accès mémoire de la JVM.",
+        "Les anciens problèmes de gonflement mémoire venaient de mauvais réglages par défaut du noyau Linux.",
+        "Un paramétrage adapté permet de profiter de la performance CPU sans risquer de pics de latence."
       ],
-      "explanation": "La phase de rampdown marque le gel progressif des nouvelles fonctionnalités pour JDK 28. Pendant cette période, l'équipe d'ingénierie Java se focalise sur la résolution des anomalies critiques et sur la fiabilisation des briques en cours de finalisation.\n\nParmi les chantiers majeurs mis en avant figure l'avancement des Value Classes (Projet Valhalla). Ces classes permettent de manipuler des structures de données avec l'expressivité des objets mais les performances et l'absence d'overhead mémoire des types primitifs, une étape clé pour les architectures haute performance.",
-      "analogy": "C'est comme transformer des cartons de livraison à moitié vides en briques de Lego pleines : elles prennent beaucoup moins de place dans le coffre tout en s'emboîtant parfaitement.",
-      "takeaway": "Faites tourner dès maintenant vos suites de tests sur les builds préliminaires de JDK 28 pour détecter en amont d'éventuelles incompatibilités avec vos bibliothèques.",
+      "explanation": "Sur les applications Java dotées de gros heaps, le processeur passe un temps fou à traduire les adresses virtuelles en adresses physiques via le cache TLB. En passant à des pages de 2 Mo au lieu des 4 Ko traditionnels, on réduit spectaculairement les ratés de cache.\n\nLongtemps boudées à cause de réglages historiques hasardeux du noyau Linux qui provoquaient des fuites et des gels de threads, les Transparent Huge Pages (THP) redeviennent une option redoutable d'optimisation dès qu'on prend le soin de calibrer proprement le comportement de défragmentation du système.",
+      "analogy": "C'est comme transporter des briques par palettes entières de 2 Mo au lieu de faire des aller-retours avec une brouette de 4 Ko : le processeur livre sa mémoire beaucoup plus vite.",
+      "takeaway": "Revisitez les paramètres THP de vos environnements de production Java pour gratter des performances CPU gratuites sur les gros tas mémoire.",
       "tags": [
-        "Java 28",
-        "Valhalla",
-        "Performance"
-      ],
-      "impact": "Veille",
-      "source": "Inside.java",
-      "source_url": "https://inside.java/2026/12/09/quality-heads-up",
-      "published_at": "2026-12-09T00:00:00Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 1,
-      "source_kind": "Officiel",
-      "unverified_numbers": [],
-      "related": []
-    },
-    {
-      "id": "tech-lead-tl3",
-      "category": "tech-lead",
-      "title": "Sécurité des agents IA en production : repenser l'identité et l'autorisation",
-      "summary": "OpenAI alerte sur les limites des systèmes d'authentification actuels face aux agents IA autonomes. Conçues pour des humains, nos politiques de droits échouent quand un agent prend des initiatives imprévues.",
-      "tldr": [
-        "Les systèmes IAM supposent un humain derrière un compte, ce qui est inadapté aux agents multi-niveaux.",
-        "Risque de sur-interprétation des requêtes vagues (un 'corrige ce site' pouvant migrer une infra entière).",
-        "Nécessité de réduire le temps de recherche des propriétaires de services pour garder l'avantage défensif."
-      ],
-      "explanation": "Lors de la keynote d'ouverture de QCon AI NY 2026, Nancy Wang (OpenAI) a souligné un défi d'architecture fondamental : nos systèmes d'accès reposent sur le postulat qu'une identité correspond à un être humain identifiable. Or, un agent IA peut agir pour le compte de multiples utilisateurs, créer des sous-agents et tourner sans supervision pendant des heures.\n\nCe décalage crée des angles morts sécuritaires majeurs. L'exemple cité d'un agent qui, pour corriger une vulnérabilité, décide unilatéralement de changer d'hébergeur cloud illustre le gouffre entre l'intention d'un prompt et l'étendue réelle des permissions accordées. L'enjeu devient alors de définir des autorisations d'action ultra-granulaires sans paralyser la réactivité des équipes.",
-      "analogy": "Donner votre trousseau de clés au livreur en lui disant simplement 'dépose le colis chez moi', et découvrir qu'il en a profité pour réaménager tout le salon à sa façon.",
-      "takeaway": "N'attribuez jamais de tokens d'accès génériques ou administrateur à vos agents IA ; cloisonnez strictement leur périmètre d'exécution avec des validations humaines sur les actions d'infrastructure.",
-      "tags": [
-        "Sécurité",
-        "Agents IA",
-        "Architecture"
+        "Java",
+        "Performance",
+        "Linux"
       ],
       "impact": "Fort",
-      "source": "InfoQ Architecture",
-      "source_url": "https://www.infoq.com/news/2026/12/agent-identity-authorization",
-      "published_at": "2026-12-18T16:18:00Z",
+      "source": "Foojay.io",
+      "source_url": "https://foojay.io/today/how-one-large-java-fleet-enabled-transparent-huge-pages-without-the-memory-bloat",
+      "published_at": "2026-12-18T00:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
-      "source_kind": "Presse",
+      "source_kind": "Blog / communauté",
       "unverified_numbers": [],
       "related": [
         {
           "date": "2026-12-17",
-          "id": "tech-lead-tl3",
-          "title": "Agent Host Protocol : GitHub unifie les sessions d'agents IA multi-appareils"
+          "id": "java-jv6",
+          "title": "Pourquoi un pod Java subit un OOMKilled avec un Heap à moitié vide"
+        },
+        {
+          "date": "2026-12-14",
+          "id": "java-jv3",
+          "title": "Project Leyden : la compilation JIT devancée pour doper le démarrage Java"
+        }
+      ]
+    },
+    {
+      "id": "java-jv2",
+      "category": "java",
+      "title": "Instaurer des garde-fous stricts pour empêcher l'IA de saboter un projet JVM",
+      "summary": "Face au code parfois fantasque généré par les assistants IA, la mise en place de linters automatisés et de hooks Git devient un filet de sécurité indispensable sur les projets Java.",
+      "tldr": [
+        "Le code généré par l'IA présente régulièrement des incohérences de style, d'imports ou de nommage.",
+        "L'association de Checkstyle et d'un pre-commit hook Git bloque immédiatement les anomalies.",
+        "Ces bonnes pratiques de robustesse s'avèrent tout aussi utiles sur les projets sans IA."
+      ],
+      "explanation": "Laisser une IA générer des blocs de code entiers sur une application Java est un formidable accélérateur, mais c'est aussi la porte ouverte à des structures de classes bancales et à des styles de code anarchiques. Pour éviter que le dépôt ne devienne un patchwork illisible, la solution consiste à automatiser le contrôle qualité au plus tôt.\n\nEn couplant les règles de style de l'équipe à un linter comme Checkstyle et en forçant son exécution via un hook Git en local, on s'assure que le code produit par l'humain ou la machine respecte strictement les mêmes standards avant même qu'il n'atteigne la forge CI/CD.",
+      "analogy": "C'est comme placer un portique de sécurité à l'entrée du parking : peu importe que la voiture ait été conduite par un humain ou un pilote automatique, si elle dépasse la hauteur autorisée, elle ne rentre pas.",
+      "takeaway": "Automatiser le lintage en amont via les hooks Git est le meilleur moyen de garder un projet propre face à l'afflux de code synthétique.",
+      "tags": [
+        "Java",
+        "Qualité",
+        "Outillage"
+      ],
+      "impact": "Modéré",
+      "source": "Foojay.io",
+      "source_url": "https://foojay.io/today/ai-guardrails-jvm-projects",
+      "published_at": "2026-12-19T00:00:00Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2,
+      "source_kind": "Blog / communauté",
+      "unverified_numbers": [],
+      "related": [
+        {
+          "date": "2026-12-13",
+          "id": "java-jv12",
+          "title": "Spring Tools 5.5.0 arrive avec le support des assistants IA modernes"
         }
       ]
     },
     {
       "id": "tech-lead-tl10",
       "category": "tech-lead",
-      "title": "Database PIN : comment LinkedIn migre d'Oracle à MySQL sans interruption",
-      "summary": "LinkedIn a mis au point Database PIN, une stratégie de routage à l'entité pour migrer ses bases critiques sans downtime. Le mécanisme élimine le risque de lecture de données périmées dû à la réplication asynchrone.",
+      "title": "Comment GitHub Copilot Fusion arbitre le choix des modèles et maîtrise les coûts",
+      "summary": "GitHub détaille le fonctionnement de Copilot Fusion, capable d'analyser la complexité d'une tâche pour router intelligemment la requête vers le modèle d'IA le plus adapté et disponible.",
       "tldr": [
-        "Migration réussie des systèmes financiers et de facturation critiques d'Oracle vers MySQL.",
-        "Garantit la cohérence 'read-after-write' malgré la réplication asynchrone entre bases.",
-        "Utilise un magasin clé-valeur éphémère pour router temporairement les lectures sur la base cible."
+        "Copilot Fusion évalue le besoin réel (raisonnement, génération, débogage) avant de choisir le modèle.",
+        "Le système vérifie en temps réel la santé des différents fournisseurs d'IA pour assurer la disponibilité.",
+        "L'approche permet de garder des coûts prévisibles tout en maintenant le niveau de qualité requis."
       ],
-      "explanation": "Migrer en direct des systèmes de paiement et de facturation sans interruption de service expose à un piège classique : une écriture réussit sur la nouvelle base, mais une lecture immédiate interroge l'ancienne base avant que la réplication asynchrone ne soit terminée. Cela peut afficher des montants erronés ou corrompre l'état d'une commande.\n\nPour surmonter cela sans recourir à des verrous distribués trop lourds, LinkedIn a conçu Database PIN. Le principe repose sur un store clé-valeur ultra-léger : dès qu'une entité subit une modification, une 'épingle' temporaire est posée. Le client de routage consulte ce store avant chaque requête et sait instantanément vers quelle base diriger la lecture pour garantir des données fraîches.",
-      "analogy": "C'est comme poser une note autocollante sur un dossier papier en cours de transfert pour indiquer à toute l'équipe qu'il faut consulter la nouvelle bannette et non plus l'ancienne.",
-      "takeaway": "Une alternative élégante et pragmatique au double-write complexe ou aux locks distribués si vous devez mener des migrations de bases volumineuses sans interruption de service.",
+      "explanation": "Face à la multiplication des modèles d'IA aux forces et faiblesses variées, imposer un modèle unique pour tout faire n'a plus de sens. GitHub Copilot Fusion adopte une approche dynamique en agissant comme un routeur intelligent.\n\nSelon le contexte de la requête — qu'il s'agisse d'expliquer un bout de code simple ou de concevoir une architecture complexe —, la plateforme sélectionne le moteur le plus efficient parmi le catalogue autorisé par l'organisation, tout en surveillant la charge et la disponibilité en temps réel.",
+      "analogy": "C'est comme un standardiste intelligent dans une grande entreprise qui analyse la question du client dès son arrivée pour la transférer directement au bon spécialiste, plutôt de faire traiter un ticket simple par le directeur technique.",
+      "takeaway": "Le multi-modèle géré par des intergiciels intelligents devient la norme pour optimiser le rapport coût/performance des usages d'IA en entreprise.",
       "tags": [
+        "IA",
         "Architecture",
-        "Base de données",
-        "Migration"
+        "FinOps"
       ],
-      "impact": "Modéré",
+      "impact": "Fort",
+      "source": "GitHub Engineering",
+      "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "published_at": "2026-12-17T23:34:10Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2,
+      "source_kind": "Officiel",
+      "unverified_numbers": [],
+      "related": []
+    },
+    {
+      "id": "tech-lead-tl18",
+      "category": "tech-lead",
+      "title": "Rust Anything automatise la migration de code legacy grâce au rejeu comportemental",
+      "summary": "Un nouvel outil open-source baptisé Rust Anything combine des agents de code et un système d'enregistrement-rejeu pour valider pas à pas la migration de modules vers Rust.",
+      "tldr": [
+        "Rust Anything délégue la réécriture de code à des agents comme Claude Code, Cursor ou Codex.",
+        "Le système capture le comportement exact de l'ancien code pour valider que le module en Rust conserve les mêmes outputs.",
+        "L'approche permet une migration incrémentale et sécurisée sans casser les frontières du système."
+      ],
+      "explanation": "Migrer un monolithe legacy vers un langage plus sûr comme Rust est souvent un chantier titanesque, principalement parce qu'il est difficile de prouver que les cas limites sont parfaitement respectés après la réécriture.\n\nRust Anything contourne le problème en combinant l'intelligence des agents génératifs avec une approche de test comportemental. Le harnais enregistre les entrées/sorties réelles de l'ancien code (profiling, ponts FFI) et s'assure par la relecture automatisée que la version en Rust se comporte en tout point de la même manière.",
+      "analogy": "C'est comme filmer le fonctionnement exact d'un vieux moteur d'avion avant de le démonter pièce par pièce pour en usiner un nouveau en titane, en vérifiant sur un banc d'essai qu'il réagit au millième de tour près.",
+      "takeaway": "L'automatisation des migrations par rejeu comportemental réduit considérablement le risque humain lors de la modernisation de briques techniques critiques.",
+      "tags": [
+        "Rust",
+        "Migration",
+        "Architecture"
+      ],
+      "impact": "Fort",
       "source": "InfoQ Architecture",
-      "source_url": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration",
-      "published_at": "2026-12-18T14:16:00Z",
+      "source_url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding",
+      "published_at": "2026-12-17T06:06:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
       "source_kind": "Presse",
       "unverified_numbers": [],
-      "related": []
+      "related": [
+        {
+          "date": "2026-12-18",
+          "id": "tech-lead-tl10",
+          "title": "Database PIN : comment LinkedIn migre d'Oracle à MySQL sans interruption"
+        }
+      ]
     },
     {
-      "id": "tech-lead-tl15",
+      "id": "tech-lead-tl3",
       "category": "tech-lead",
-      "title": "Anthropic dévoile Rattle : un nouveau langage open source sur GitHub",
-      "summary": "Anthropic a mis en ligne le dépôt de son nouveau langage baptisé Rattle. Le projet suscite déjà une vive curiosité au sein de la communauté des développeurs.",
+      "title": "Intégrer des requêtes CodeQL sur mesure dans le scan de sécurité GitHub",
+      "summary": "GitHub détaille la configuration avancée de CodeQL pour injecter des règles d'analyse statique personnalisées et détecter des failles spécifiques à sa propre base de code.",
       "tldr": [
-        "Publication du dépôt officiel du langage Rattle par l'organisation GitHub d'Anthropic.",
-        "Sujet rapidement propulsé en tête des discussions sur Hacker News.",
-        "Détails techniques complets et cas d'usage précis encore en cours d'exploration."
+        "Le paramétrage par défaut de Code Scanning suffit pour les cas courants mais montre ses limites sur du code métier pointu.",
+        "L'écriture de requêtes personnalisées permet de cibler des classes de bugs propres à l'architecture de l'entreprise.",
+        "L'ensemble s'automatise simplement via les workflows natifs de GitHub Actions."
       ],
-      "explanation": "Anthropic a publié sur son compte GitHub un nouveau projet open source intitulé Rattle, présenté comme un nouveau langage. Cette sortie a immédiatement mobilisé l'attention de la communauté technique, générant de nombreux échanges sur Hacker News autour de ses objectifs de conception.\n\nBien que les détails d'implémentation et les paradigmes précis du langage fassent encore l'objet d'analyses par la communauté, cette annonce témoigne de la volonté des laboratoires d'IA de concevoir des outils et des langages adaptés à leurs besoins spécifiques d'ingénierie.",
-      "analogy": "C'est comme voir un grand constructeur automobile breveter un moteur avec une toute nouvelle géométrie de pistons : on attend les bancs d'essai pour en mesurer l'efficacité.",
-      "takeaway": "Projet à surveiller pour comprendre si Rattle apporte un nouveau standard pour orchestrer des modèles ou optimiser l'écriture de code assisté.",
+      "explanation": "L'analyse statique standard est formidable pour attraper les vulnérabilités génériques, mais elle passe à côté des failles propres à la logique métier d'une application spécifique. Pour combler ce fossé, GitHub permet d'intégrer des requêtes CodeQL personnalisées au sein même de ses pipelines de scan.\n\nLe principe consiste à transformer le code source en une base de données relationnelle sur laquelle on exécute des requêtes de recherche de motifs malveillants. Un moyen puissant pour les équipes de standardiser la sécurité et de bloquer des anti-patterns architecturaux avant qu'ils n'arrivent en production.",
+      "analogy": "C'est comme remplacer un détecteur de fumée universel par un système d'alarme chimique réglé précisément sur la composition des produits dangereux que tu manipules dans ton usine.",
+      "takeaway": "Pousser l'analyse statique au-delà des règles par défaut permet d'automatiser la chasse aux régressions et aux failles spécifiques à vos architectures.",
       "tags": [
-        "Anthropic",
-        "Langages",
-        "Open Source"
+        "Sécurité",
+        "DevSecOps",
+        "GitHub"
       ],
-      "impact": "Veille",
-      "source": "Hacker News",
-      "source_url": "https://github.com/anthropics/rattle",
-      "published_at": "2026-12-18T16:15:01Z",
+      "impact": "Modéré",
+      "source": "GitHub Engineering",
+      "source_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "published_at": "2026-12-18T16:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 1,
-      "source_kind": "Blog / communauté",
+      "source_kind": "Officiel",
       "unverified_numbers": [],
       "related": []
     },
     {
-      "id": "finance-fn1",
+      "id": "finance-fn7",
       "category": "finance",
-      "title": "La Fed alerte : l'essor de l'IA pourrait forcer des taux durablement plus hauts",
-      "summary": "John Williams, président de la Fed de New York, prévient que l'intelligence artificielle stimule fortement la demande globale et tire les prix vers le haut. Cette pression inflationniste inattendue pourrait contraindre la banque centrale américaine à durcir le loyer de l'argent.",
+      "title": "Cybersécurité : le rempart boursier gagnant quel que soit le destin de l'IA",
+      "summary": "Bank of America positionne le secteur de la cybersécurité comme un investissement contracyclique robuste face à l'essor de l'intelligence artificielle. Même en cas de frein sur les budgets technologiques, les cybercriminels continuent d'utiliser ces modèles, forçant une protection continue.",
       "tldr": [
-        "Avertissement officiel de la Fed de New York sur l'impact macroéconomique de l'IA",
-        "La demande massive générée par l'écosystème tech alimente les tensions sur les prix",
-        "Perspective de taux d'intérêt plus élevés pour freiner cette surchauffe"
+        "BofA qualifie la cybersécurité de trade gagnant dans tous les scénarios de marché.",
+        "La demande défensive reste intacte que l'adoption de l'IA accélère ou ralentisse.",
+        "Les modèles offensifs restent aux mains des pirates, sanctuarisant les budgets de sécurité."
       ],
-      "explanation": "L'engouement et les investissements colossaux autour de l'intelligence artificielle ne se cantonnent plus aux valorisations boursières : ils se diffusent dans l'économie réelle. Selon John Williams, la frénésie d'achats en infrastructures, serveurs et énergie crée un choc de demande massif qui soutient l'inflation générale.\n\nPour la Réserve fédérale, la réponse mécanique à une économie en surchauffe reste le relèvement ou le maintien prolongé de taux directeurs élevés. Les entreprises et les ménages doivent ainsi composer avec un coût du crédit plus contraignant, tempérant les espoirs d'un assouplissement monétaire rapide.",
-      "analogy": "C'est comme injecter un carburant ultra-puissant dans un moteur déjà chaud : pour éviter l'explosion, le conducteur est contraint d'appuyer plus fort sur le frein.",
-      "takeaway": "L'effet d'entraînement économique de l'IA repousse les baisses de taux, maintenant une pression directe sur le coût des crédits et la valorisation des actifs risqués.",
+      "explanation": "Alors que Wall Street s'interroge sur la rentabilité à moyen terme des investissements colossaux injectés dans l'IA, les valeurs de cybersécurité échappent à ce dilemme. Selon Bank of America, leur dynamique de croissance ne dépend pas du rythme d'adoption des entreprises clientes. Dès lors que des outils d'IA générative perfectionnés circulent, ils sont immédiatement détournés par des pirates pour automatiser et sophistiquer les cyberattaques.\n\nCe mécanisme crée une asymétrie favorable aux éditeurs de sécurité : réduire les dépenses de protection n'est plus une option envisageable pour les états-majors, même en période de disette budgétaire. Les valeurs de cybersécurité s'érigent ainsi en police d'assurance incontournable au sein des portefeuilles exposés à la tech.",
+      "analogy": "C'est l'équivalent de vendre des serrures renforcées : peu importe que l'économie du quartier ralentisse, dès l'instant où les cambrioleurs disposent de pinces perfectionnées, changer la serrure devient vital.",
+      "takeaway": "Une thèse d'investissement résiliente qui permet de s'exposer indirectement aux avancées de l'IA tout en se prémunissant d'un éventuel trou d'air sur les valeurs de croissance pures.",
       "tags": [
-        "Fed",
-        "Taux",
-        "Inflation IA"
+        "Cybersécurité",
+        "Bourse",
+        "Tech"
       ],
       "impact": "Fort",
-      "source": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "published_at": "2026-12-18T19:54:20Z",
+      "source": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "published_at": "2026-12-19T19:31:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
       "source_kind": "Presse",
       "unverified_numbers": [],
+      "related": []
+    },
+    {
+      "id": "finance-fn9",
+      "category": "finance",
+      "title": "Semi-conducteurs et paradoxes de l'IA : UBS met en garde contre l'hyper-concentration",
+      "summary": "Dans une note de fin d'année, UBS souligne les paradoxes d'une IA censée tout démocratiser mais concentrant les gains boursiers sur une poignée d'acteurs. Face aux hausses spectaculaires d'ASML et de STMicroelectronics, la banque helvétique incite à diversifier les portefeuilles pour 2027.",
+      "tldr": [
+        "L'IA a guidé les marchés en 2026 mais accentue l'imprévisibilité globale.",
+        "ASML (+30 %) et STMicroelectronics (+66,5 %) ont surperformé grâce aux semi-conducteurs.",
+        "UBS appelle à une stricte diversification face aux risques de concentration extrême."
+      ],
+      "explanation": "L'année 2026 aura confirmé le rôle moteur de l'intelligence artificielle sur les indices mondiaux, matérialisé par des envolées historiques dans les semi-conducteurs. En Europe, le géant néerlandais ASML a conforté sa place de première capitalisation avec un bond de 30 %, tandis que le fabricant franco-italien STMicroelectronics domine le CAC 40 avec une progression spectaculaire de 66,5 %.\n\nPourtant, UBS met en garde contre cette apparente euphorie. L'illusion d'une technologie démocratisée cache en réalité une centralisation inédite du pouvoir économique et de la valeur actionnariale. À mesure que les indices deviennent ultra-dépendants de quelques champions matériels, le risque systémique s'accroît, rendant la diversification géographique et sectorielle indispensable pour l'an prochain.",
+      "analogy": "C'est comme voyager dans un train dont toute la puissance repose sur une unique motrice surdimensionnée : la vitesse impressionne, mais la moindre avarie de pièce bloque tout le convoi.",
+      "takeaway": "Prendre des bénéfices partiels sur les ténors des puces électroniques pour réallouer vers des secteurs défensifs ou délaissés apparaît comme la décision de bon sens pour 2027.",
+      "tags": [
+        "Semi-conducteurs",
+        "Marchés",
+        "Stratégie"
+      ],
+      "impact": "Modéré",
+      "source": "BFM Bourse",
+      "source_url": "https://www.tradingsat.com/actualites/marches-financiers/une-ia-qui-democratise-tout-en-concentrant-le-pouvoir-des-marches-financiers-qui-deviennent-plus-intelligents-et-pourtant-plus-imprevisibles-ubs-livre-ses-paradoxes-boursiers-critiques-pour-l-annee-a-venir-1175701.html",
+      "published_at": "2026-12-19T06:00:00Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2,
+      "source_kind": "Presse",
+      "unverified_numbers": [
+        "30",
+        "66,5"
+      ],
       "related": []
     },
     {
       "id": "finance-fn17",
       "category": "finance",
-      "title": "La Banque du Japon remonte ses taux à 1,5 %, le CAC 40 garde le cap",
-      "summary": "La Banque du Japon acte un resserrement monétaire historique en portant son taux directeur à 1,5 %, marquant sa troisième hausse en un an. Malgré ce changement de paradigme monétaire à Tokyo, la Bourse de Paris progresse de 0,6 % à la mi-séance.",
+      "title": "Politique monétaire : la Réserve fédérale songe à remiser son fameux « dot plot »",
+      "summary": "La Fed étudie une refonte de son mode de communication et pourrait abandonner son célèbre graphique de prévisions des taux. Jugé parfois trompeur par les marchés en période de forte incertitude, l'outil pourrait céder la place à une approche moins rigide.",
       "tldr": [
-        "Taux directeur japonais relevé de 1,25 % à 1,5 % par la BoJ",
-        "Première fois en près de quarante ans que Tokyo relève ses taux trois fois en un an",
-        "Le CAC 40 résiste et avance de 0,6 % à 8 123 points"
+        "Le 'dot plot' de la Fed fait face à un avenir très incertain.",
+        "Les banquiers centraux cherchent à moderniser leur guidage prospectif des taux.",
+        "Un changement d'outil modifiera la façon dont Wall Street anticipe les baisses de taux."
       ],
-      "explanation": "La Banque du Japon poursuit sa sortie progressive de décennies de politique ultra-accommodante en remontant son principal taux directeur à 1,5 %. Cette décision, rare par sa fréquence sur une seule année calendaire, vise à enrayer la dépréciation prolongée du yen et à normaliser les circuits financiers nippons.\n\nSur les marchés européens, l'annonce a été absorbée sans panique : le CAC 40 poursuit sa hausse, bien que l'appétit pour le risque reste surveillé de près en raison des perspectives mitigées du géant des semi-conducteurs Micron Technology.",
-      "analogy": "C'est un réveil en douceur mais ferme : Tokyo éteint définitivement le robinet d'argent gratuit qui abreuvait la planète finance depuis des décennies.",
-      "takeaway": "La normalisation monétaire au Japon stabilise le yen et réduit les arbitrages mondiaux de carry trade, sans pour l'instant déstabiliser les actions européennes.",
+      "explanation": "Publié chaque trimestre, le 'dot plot' synthétise les anticipations anonymes de chaque gouverneur de la Fed quant au niveau futur des taux directeurs. Bien que conçu initialement comme une simple boussole indicative, ce graphique a fini par être interprété par les investisseurs comme un engagement formel, provoquant souvent des embardées inutiles sur le marché obligataire dès qu'un chiffre d'inflation dévie du consensus.\n\nFace à cette rigidité perçue, l'institution monétaire envisage désormais d'autres méthodes pour exprimer ses intentions sans lier les mains de son comité. Cette remise en question témoigne de la difficulté de délivrer un guidage prospectif fiable dans un environnement économique mondial bousculé par des chocs d'offre réguliers.",
+      "analogy": "C'est comme renoncer à une météo rigide à six mois pour privilégier un radar pluviométrique en temps réel, afin d'éviter que les gens ne sortent en maillot sous un orage imprévu.",
+      "takeaway": "La transition vers un nouveau format de communication pourrait temporairement accroître la volatilité sur les taux souverains américains, le temps que les marchés calibrent leurs nouveaux repères.",
       "tags": [
-        "Banque du Japon",
-        "CAC 40",
-        "Politique monétaire"
+        "Fed",
+        "Taux Directeurs",
+        "Macroéconomie"
       ],
       "impact": "Modéré",
-      "source": "BFM Bourse",
-      "source_url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-la-banque-du-japon-releve-ses-taux-directeurs-le-cac-40-gagne-du-terrain-1175954.html",
-      "published_at": "2026-12-18T12:15:57Z",
+      "source": "CNBC Finance",
+      "source_url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "published_at": "2026-12-18T17:11:02Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
       "source_kind": "Presse",
-      "unverified_numbers": [
-        "1,5",
-        "1,5",
-        "0,6",
-        "1,25"
-      ],
+      "unverified_numbers": [],
       "related": []
     },
     {
-      "id": "finance-fn18",
-      "category": "finance",
-      "title": "Orange Collective boucle 56 M$ pour automatiser le capital-risque grâce à l'IA",
-      "summary": "Le fonds Orange Collective lève 56 millions de dollars pour bousculer les codes traditionnels de l'investissement d'amorçage. La firme mise sur des modèles d'IA pour analyser en continu les jeunes pousses plutôt que sur les habituels déjeuners de réseau.",
-      "tldr": [
-        "Levée de 56 millions de dollars menée avec l'appui de Blue Opal Capital",
-        "Soutien d'un réseau de 150 anciens de l'accélérateur Y Combinator",
-        "Ciblage systématique de quatre pépites par promotion avec des tickets de 1 à 2 M$"
-      ],
-      "explanation": "Alors que le capital-risque s'appuie historiquement sur les rencontres physiques et l'entregent, Orange Collective prend le contre-pied en automatisant la phase d'audit préalable. Grâce à des outils d'IA analysant d'immenses flux de données en continu, l'équipe entend repérer les meilleurs fondateurs avant la concurrence.\n\nLe véhicule d'investissement sélectionnera quatre entreprises par promotion de Y Combinator en signant des chèques de 1 à 2 millions de dollars. Cette discipline resserrée permet de substituer l'analyse algorithmique aux habituels pitchs de salon.",
-      "analogy": "C'est le passage du recruteur sportif qui parcourt les stades le week-end à la méthode 'Moneyball' analysant chaque statistique au millimètre depuis un écran.",
-      "takeaway": "L'automatisation algorithmique pénètre la haute finance d'amorçage, menaçant de ringardiser les fonds qui s'appuient uniquement sur leur carnet d'adresses.",
-      "tags": [
-        "Venture Capital",
-        "Startups",
-        "Intelligence artificielle"
-      ],
-      "impact": "Modéré",
-      "source": "TechCrunch Venture",
-      "source_url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital",
-      "published_at": "2026-12-16T15:15:05Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 1,
-      "source_kind": "Presse",
-      "unverified_numbers": [
-        "150"
-      ],
-      "related": []
-    },
-    {
-      "id": "culture-cu7",
+      "id": "culture-cu11",
       "category": "culture",
-      "title": "Kaamelott – Deuxième Volet partie 2 : premier teaser et cap sur la Sicile",
-      "summary": "Le second volet de la fresque d'Alexandre Astier affine sa trajectoire avec un premier teaser officiel pour sa deuxième partie. Le film enverra Arthur porter secours à Karadoc en Méditerranée pendant que la Bretagne replonge dans les complots.",
+      "title": "Kagurabachi : l'anime dark fantasy confirme son premier trailer et sa sortie en avril 2027",
+      "summary": "L'adaptation animée du phénomène manga Kagurabachi débutera officiellement sur les écrans le 3 avril 2027, produite par Cygames Pictures. Un premier trailer percutant dévoile l'odyssée vengeresse de Chihiro et de ses sabres enchantés.",
       "tldr": [
-        "Teaser officiel dévoilé pour la partie 2 du Deuxième Volet",
-        "Arthur met le cap vers la Sicile pendant que le danger gronde au royaume",
-        "Sortie en salles confirmée pour le 10 mars"
+        "Lancement officiel de l'anime Kagurabachi fixé au 3 avril 2027.",
+        "Production assurée par Cypic (Cygames Pictures) sous la réalisation de Tetsuya Takeuchi.",
+        "L'intrigue suit la vengeance sanglante de Chihiro armé du katana mystique Enten."
       ],
-      "explanation": "Alexandre Astier poursuit l'extension cinématographique de sa geste arthurienne avec ce nouveau chapitre scindé en deux temps. Alors que l'ensemble des chevaliers de la Table Ronde poursuit des quêtes éparpillées, le roi Arthur doit intervenir en Sicile pour épauler Karadoc et ses acolytes.\n\nPendant ce temps, sur les terres bretonnes, d'anciennes menaces sortent de l'ombre pour fomenter de sombres desseins politiques. Entre souffle chevaleresque, désillusions amères et humour de caractère, la saga confirme sa montée en puissance dramatique.",
-      "analogy": "Si vous aimez les épopées de chevalerie désenchantées où les faiblesses humaines côtoient le destin des couronnes, gardez l'œil bien ouvert.",
-      "takeaway": "Un rendez-vous majeur pour le cinéma de fantasy francophone, qui joue ici la carte de l'envergure géographique et du drame épique.",
+      "explanation": "Véritable succès critique et public dès sa prépublication, le manga Kagurabachi franchit l'étape décisive de la série télévisée. Réalisé par Tetsuya Takeuchi au sein du studio Cypic (Cygames Pictures), le projet a dévoilé une bande-annonce à l'animation particulièrement incisive, confirmant un traitement visuel sanglant fidèle à la noirceur du matériau original.\n\nLe récit plonge le spectateur dans le sillage de Chihiro Rokuhira, jeune forgeron brisé par l'assassinat de son père Kunishige, artisan de génie dont les six lames magiques avaient jadis mis fin à un conflit destructeur. Traquant l'énigmatique groupuscule de sorciers des Hishaku avec son épée enchantée Enten, Chihiro s'engage dans une vendetta impitoyable où se mêlent magie rituelle et duels de sabre chirurgicaux.",
+      "analogy": "Si vous aimez les quêtes de rédemption taillées au fil de l'acier et la dark fantasy urbaine rugueuse à la Demon Slayer ou Jujutsu Kaisen, surveillez de près l'éveil d'Enten.",
+      "takeaway": "C'est l'adaptation majeure du shōnen sombre de cette décennie, dotée d'une équipe technique capable de transcender la mise en scène chorégraphiée du manga.",
       "tags": [
-        "Kaamelott",
-        "Alexandre Astier",
-        "Fantasy française"
-      ],
-      "impact": "Fort",
-      "source": "Elbakin.net",
-      "source_url": "https://www.elbakin.net/news/1913/avant-les-fetes-kaamelott-deuxieme-volet-partie-2-degaine-son-teaser",
-      "published_at": "2026-12-18T13:31:00Z",
-      "media_type": "Film",
-      "release_fr": "10 mars",
-      "universe": "Fantasy",
-      "read_minutes": 1,
-      "source_kind": "Blog / communauté",
-      "unverified_numbers": [
-        "10"
-      ],
-      "related": []
-    },
-    {
-      "id": "culture-cu14",
-      "category": "culture",
-      "title": "L'Attaque des Titans : J.A. Bayona prend les commandes de l'adaptation Warner Bros.",
-      "summary": "Le studio Warner Bros. confie la réalisation de son film live-action tiré du manga d'Hajime Isayama au cinéaste espagnol J.A. Bayona. L'écriture du scénario est désormais reprise en main par Justin Kuritzkes.",
-      "tldr": [
-        "J.A. Bayona choisi pour réaliser l'adaptation hollywoodienne en prises de vues réelles",
-        "Scénario retravaillé par Justin Kuritzkes ('Challengers', 'Queer')",
-        "Projet d'envergure supervisé par les studios Warner Bros."
-      ],
-      "explanation": "L'œuvre sombre et vertigineuse d'Hajime Isayama franchit une étape décisive à Hollywood. Confiée au talentueux J.A. Bayona ('Le Cercle des neiges', 'L'Orphelinat'), cette transposition promet de retranscrire la terreur viscérale de cette humanité retranchée derrière des murailles face à des géants dévoreurs d'hommes.\n\nLe script, amorcé à l'origine par Jane Goldman, bénéficie désormais de la plume de Justin Kuritzkes. Le savoir-faire visuel de Bayona pour les catastrophes et la survie humaine laisse espérer une œuvre sans concessions.",
-      "analogy": "Si vous aimez la noirceur implacable des récits de siège et la tension viscérale des mondes au bord du gouffre, ce projet mérite toute votre attention.",
-      "takeaway": "La rencontre d'un grand réalisateur de genre et d'un pilier de la dark fantasy nippone pourrait conjurer la malédiction des adaptations live de mangas.",
-      "tags": [
-        "Attaque des Titans",
-        "J.A. Bayona",
+        "Kagurabachi",
+        "Anime",
         "Dark Fantasy"
       ],
       "impact": "Fort",
-      "source": "Elbakin.net",
-      "source_url": "https://www.elbakin.net/news/1912/j-a-bayona-realisera-l-attaque-des-titans-pour-warner-bros",
-      "published_at": "2026-12-18T06:32:00Z",
-      "media_type": "Film",
-      "release_fr": "À confirmer · FR",
-      "universe": "Imaginaire / SFFF",
-      "read_minutes": 1,
+      "source": "Adala News",
+      "source_url": "https://adala-news.fr/2026/12/kagurabachi-premier-trailer-officiel-casting-vocal-3-avril-2027-anime",
+      "published_at": "2026-12-19T12:14:57Z",
+      "media_type": "Animé",
+      "release_fr": "3 avril 2027",
+      "universe": "Animé",
+      "read_minutes": 2,
       "source_kind": "Blog / communauté",
       "unverified_numbers": [],
       "related": []
     },
     {
-      "id": "culture-cu6",
+      "id": "culture-cu17",
       "category": "culture",
-      "title": "Les Carnets de l'apothicaire : la diffusion de la saison 3 fixée au 2 avril 2027",
-      "summary": "L'adaptation des célèbres light novels d'intrigues impériales et de pharmacopée annonce officiellement son retour pour le printemps 2027. La deuxième partie de la saison 3 débutera sur les écrans à compter du 2 avril.",
+      "title": "Warcraft : Jonathan Nolan et Lisa Joy développent une série télévisée avec Xbox",
+      "summary": "Skydance s'associe à Xbox et Kilter Films pour adapter la légendaire licence de fantasy Warcraft en série télévisée. Le duo créatif Jonathan Nolan et Lisa Joy prend les commandes de la production exécutive pour transposer le monde d'Azeroth.",
       "tldr": [
-        "Deuxième partie de la saison 3 programmée pour le 2 avril 2027",
-        "Diffusion assurée sur la plateforme Crunchyroll",
-        "Suite des investigations médicales et politiques de Mao Mao à la cour"
+        "Officialisation d'une série télévisée Warcraft par Skydance et Xbox.",
+        "Jonathan Nolan, Lisa Joy et Athena Wickham (Kilter Films) à la production exécutive.",
+        "Le projet s'inscrit dans un partenariat élargi d'adaptations des franchises Blizzard."
       ],
-      "explanation": "Véritable phénomène alliant déductions scientifiques, intrigues de palais et reconstitution historique minutieuse, la série continue d'adapter fidèlement les ouvrages originaux. Les spectateurs y retrouveront la perspicace Mao Mao face aux poisons et aux faux-semblants de la Cité impériale.\n\nCette troisième salve d'épisodes promet d'épaissir les complots de harem et de lever le voile sur de nouveaux secrets d'État, portés par une animation soignée.",
-      "analogy": "Si vous appréciez les énigmes minutieuses et les héroïnes lucides qui dénouent les secrets de cour façon Sherlock Holmes impérial, cochez la date.",
-      "takeaway": "Une confirmation de calendrier attendue pour l'une des fresques historiques et policières les plus raffinées de l'animation asiatique actuelle.",
+      "explanation": "Après plusieurs tentatives mitigées sur grand écran, l'univers monumental de Blizzard Entertainment va enfin trouver son écrin télévisuel. Skydance et Xbox ont scellé un partenariat ambitieux pour porter Warcraft à la télévision, en confiant les rênes à Kilter Films, la structure dirigée par Jonathan Nolan, Lisa Joy et Athena Wickham.\n\nForts du triomphe critique et public de leurs précédentes transpositions de jeux vidéo, les producteurs entendent exploiter la richesse quasi-littéraire des chroniques d'Azeroth. En misant sur un format sériel, la production aura l'espace nécessaire pour déployer les tragédies claniques, la géopolitique complexe entre factions et la déchéance magique des héros emblématiques de la saga.",
+      "analogy": "Si vous vibrez pour la haute fantasy tragique, les malédictions démoniaques et les grandes fresques chorales à la George R.R. Martin ou Robin Hobb, l'ampleur d'Azeroth a enfin trouvé ses bâtisseurs.",
+      "takeaway": "L'un des plus riches patrimoines de la fantasy contemporaine bénéficie enfin de showrunners reconnus pour leur rigueur narrative et leur respect du lore original.",
       "tags": [
-        "Les Carnets de l'apothicaire",
-        "Crunchyroll",
-        "Animé"
+        "Warcraft",
+        "Fantasy",
+        "Série TV"
+      ],
+      "impact": "Fort",
+      "source": "Elbakin.net",
+      "source_url": "https://www.elbakin.net/news/1914/warcraft-une-serie-televisee-en-preparation",
+      "published_at": "2026-12-19T08:04:00Z",
+      "media_type": "Série",
+      "release_fr": "À confirmer · FR",
+      "universe": "Fantasy",
+      "read_minutes": 2,
+      "source_kind": "Blog / communauté",
+      "unverified_numbers": [],
+      "related": []
+    },
+    {
+      "id": "culture-cu3",
+      "category": "culture",
+      "title": "Naruto Shadow Rising : Masashi Kishimoto reprend les crayons pour 2027",
+      "summary": "À l'occasion du Jump Festa, Masashi Kishimoto a annoncé son retour au dessin avec Naruto Shadow Rising, une mini-série étalée sur environ six mois. L'intrigue s'insérera directement entre deux arcs historiques de la saga ninja.",
+      "tldr": [
+        "Masashi Kishimoto assurera personnellement le dessin de Naruto Shadow Rising.",
+        "La parution s'étendra sur une durée limitée d'environ six mois courant 2027.",
+        "Le projet cinématographique live de Destin Daniel Cretton a ravivé l'inspiration de l'auteur."
+      ],
+      "explanation": "C'est la surprise majeure du Jump Festa pour les amoureux de fresques shōnen : plus d'une décennie après avoir bouclé son manga culte, Masashi Kishimoto a confirmé qu'il reprendrait lui-même la table à dessin. Motivé par les échanges créatifs autour du long-métrage en prises de vues réelles confié au réalisateur Destin Daniel Cretton, l'auteur a ressenti le besoin viscéral de replonger dans l'univers de Konoha.\n\nCe projet, baptisé Naruto Shadow Rising, ne s'éparpillera pas dans la durée puisqu'il est conçu comme une série fermée d'environ six mois. L'intrigue viendra combler une ellipse narrative charnière entre deux arcs majeurs de l'œuvre d'origine, promettant un éclairage inédit sur l'évolution intérieure et martiale de ses personnages emblématiques.",
+      "analogy": "Si vous aimez les sagas au long cours où le destin d'un clan se scelle dans le sacrifice et la magie ancestrale, retrouver le trait originel de Kishimoto résonne comme un retour à la maison.",
+      "takeaway": "Une parenthèse haut de gamme et sans rallonge artificielle, idéale pour revivre la sève créative d'un titan du manga sans risquer la dilution de la franchise.",
+      "tags": [
+        "Naruto",
+        "Manga",
+        "Jump Festa"
       ],
       "impact": "Modéré",
-      "source": "Crunchyroll News FR",
-      "source_url": "https://crunchyroll.com/fr/news/latest/2026/12/18/les-carnets-de-l-apothicaire-saison-3-cour-2-date-diffusion-trailer",
-      "published_at": "2026-12-18T15:35:00Z",
-      "media_type": "Animé",
-      "release_fr": "Avril 2027",
-      "universe": "Animé",
-      "read_minutes": 1,
-      "source_kind": "Officiel",
+      "source": "Elbakin.net",
+      "source_url": "https://www.elbakin.net/news/1916/naruto-shadow-rising-se-precise-pour-2027",
+      "published_at": "2026-12-19T16:18:00Z",
+      "media_type": "Livre",
+      "release_fr": "À confirmer · FR",
+      "universe": "Imaginaire / SFFF",
+      "read_minutes": 2,
+      "source_kind": "Blog / communauté",
       "unverified_numbers": [],
       "related": []
     },
     {
       "id": "culture-cu20",
       "category": "culture",
-      "title": "Kindergarten Wars : l'animé explosif calé au 10 avril 2027",
-      "summary": "L'adaptation télévisée du manga d'action déjanté signé Yo Chiba arrivera sur les écrans japonais le 10 avril 2027. Le titre met en scène l'école maternelle la plus protégée et surarmée du monde.",
+      "title": "Jujutsu Kaisen Saison 4 : la suite de la Traque Meurtrière annoncée pour l'automne 2027",
+      "summary": "L'adaptation animée de Jujutsu Kaisen a levé le voile sur la seconde partie de l'arc Shimetsu Kaiyuu, programmée pour l'automne 2027. L'équipe de production principale et une première bande-annonce ont été confirmées.",
       "tldr": [
-        "Lancement officiel de la diffusion fixé au 10 avril 2027 sur TV Tokyo",
-        "Adaptation du manga d'action et d'espionnage de Yo Chiba",
-        "Un mélange détonnant d'assassins d'élite et de quotidien en garderie"
+        "Diffusion de Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen confirmée pour l'automne 2027.",
+        "Le staff principal et les têtes d'affiche du casting vocal sont reconduits.",
+        "Un premier teaser vidéo a été dévoilé pour poser l'ambiance de cette suite mortelle."
       ],
-      "explanation": "L'histoire prend place au sein d'une garderie réservée aux enfants de la haute société, cible constante de tueurs à gages et de kidnappeurs. Pour assurer leur protection, l'établissement recrute d'anciens criminels d'élite condamnés, prêts à faire parler la poudre en échange d'une remise de peine.\n\nL'œuvre s'est forgé une solide réputation grâce à son cocktail d'humour absurde, de fusillades frénétiques et de romances décalées au milieu des bacs à sable.",
-      "analogy": "Si vous aimez les contrastes comiques et violents d'espionnage à la 'Spy x Family' matinés d'action survitaminée façon 'John Wick', gardez le titre dans vos radars.",
-      "takeaway": "Une comédie d'action explosive à surveiller de près dès sa programmation printanière sur les plateformes de simulcast.",
+      "explanation": "L'univers des exorcistes confirme sa montée en puissance avec l'officialisation de la seconde partie de l'arc Shimetsu Kaiyuu (la Traque Meurtrière) pour l'automne 2027. Cette annonce lève les doutes sur le calendrier de production, rassurant sur le maintien de l'équipe créative principale en charge des séquences d'action titanesques de la franchise.\n\nCe nouveau chapitre plongera plus profondément les protagonistes dans l'arène funeste orchestrée par Kenjaku, où chaque zone de combat impose des règles métaphysiques meurtrières. La série s'oriente vers une tension stratégique accrue, où les affrontements reposent autant sur l'inventivité tactique des sorts que sur la brutalité des combats.",
+      "analogy": "Si vous aimez les batailles magiques aux règles impitoyables et les mécaniques d'élimination sous tension à la Hunter x Hunter, cette confrontation générale constitue l'apogée stratégique de la saga.",
+      "takeaway": "Une échéance calée à fin 2027 qui accorde aux animateurs le temps indispensable pour hisser à nouveau les standards visuels de la dark fantasy japonaise.",
       "tags": [
-        "Kindergarten Wars",
-        "Manga",
-        "Animé"
+        "Jujutsu Kaisen",
+        "Anime",
+        "Action"
       ],
-      "impact": "Veille",
-      "source": "Crunchyroll News FR",
-      "source_url": "https://crunchyroll.com/fr/news/latest/2026/12/18/kindergarten-wars-date-diffusion-trailer",
-      "published_at": "2026-12-18T15:20:00Z",
+      "impact": "Modéré",
+      "source": "MyAnimeList News",
+      "source_url": "https://myanimelist.net/news/75069587?_location=rss",
+      "published_at": "2026-12-19T07:51:50Z",
       "media_type": "Animé",
-      "release_fr": "Avril 2027",
+      "release_fr": "Automne 2027",
       "universe": "Animé",
-      "read_minutes": 1,
-      "source_kind": "Officiel",
+      "read_minutes": 2,
+      "source_kind": "Blog / communauté",
       "unverified_numbers": [],
-      "related": [
-        {
-          "date": "2026-12-11",
-          "id": "culture-cu12",
-          "title": "Black Night Parade adapté en série animée pour 2027"
-        }
-      ]
+      "related": []
     }
   ],
   "pipeline_stats": {
     "feeds_total": 33,
     "feeds_ok": 32,
-    "raw_items_scanned": 478,
+    "raw_items_scanned": 472,
     "candidates_triaged": 104,
     "articles_published": 17,
     "triage_model": "gemini-flash-lite-latest",
     "writer_model": "gemini-flash-latest",
-    "prompt_tokens": 17956,
-    "completion_tokens": 11233,
-    "total_tokens": 35959,
-    "estimated_cost_usd": 0.02957,
+    "prompt_tokens": 39483,
+    "completion_tokens": 22299,
+    "total_tokens": 107980,
+    "estimated_cost_usd": 0.05371,
     "stages": [
       {
         "stage": "1 · Curateur",
         "role": "Triage, dédoublonnage et sélection des sujets à fort signal",
         "model": "gemini-flash-lite-latest",
-        "prompt_tokens": 7972,
+        "prompt_tokens": 7975,
         "completion_tokens": 807,
-        "total_tokens": 8779,
-        "duration_ms": 2330,
+        "total_tokens": 8782,
+        "duration_ms": 2403,
         "estimated_cost_usd": 0.00112
       },
       {
         "stage": "3a · Rédacteur Tech",
         "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 3226,
-        "completion_tokens": 2260,
-        "total_tokens": 11414,
-        "duration_ms": 55560,
-        "estimated_cost_usd": 0.006618
+        "prompt_tokens": 3685,
+        "completion_tokens": 2029,
+        "total_tokens": 11873,
+        "duration_ms": 57965,
+        "estimated_cost_usd": 0.006178
       },
       {
         "stage": "3a · Rédacteur Tech",
         "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 3226,
-        "completion_tokens": 4632,
-        "total_tokens": 8700,
-        "duration_ms": 41178,
-        "estimated_cost_usd": 0.012548
+        "prompt_tokens": 3685,
+        "completion_tokens": 1357,
+        "total_tokens": 11873,
+        "duration_ms": 59043,
+        "estimated_cost_usd": 0.004498
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-flash-latest",
+        "prompt_tokens": 3685,
+        "completion_tokens": 1739,
+        "total_tokens": 11873,
+        "duration_ms": 56889,
+        "estimated_cost_usd": 0.005453
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-3.5-flash",
+        "prompt_tokens": 3685,
+        "completion_tokens": 2323,
+        "total_tokens": 11873,
+        "duration_ms": 44896,
+        "estimated_cost_usd": 0.006913
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-3.5-flash",
+        "prompt_tokens": 3685,
+        "completion_tokens": 1421,
+        "total_tokens": 11873,
+        "duration_ms": 34182,
+        "estimated_cost_usd": 0.004658
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-3.5-flash",
+        "prompt_tokens": 3685,
+        "completion_tokens": 2350,
+        "total_tokens": 11873,
+        "duration_ms": 40503,
+        "estimated_cost_usd": 0.00698
+      },
+      {
+        "stage": "3a · Rédacteur Tech",
+        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
+        "model": "gemini-flash-lite-latest",
+        "prompt_tokens": 3685,
+        "completion_tokens": 4416,
+        "total_tokens": 8101,
+        "duration_ms": 15625,
+        "estimated_cost_usd": 0.002135
       },
       {
         "stage": "3b · Rédacteur Finance & Culture",
         "role": "Décryptage marchés & radar sorties France (fantasy, imaginaire, livres, films & animés)",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 2005,
-        "completion_tokens": 3390,
-        "total_tokens": 5395,
-        "duration_ms": 25579,
-        "estimated_cost_usd": 0.009076
+        "prompt_tokens": 2124,
+        "completion_tokens": 1893,
+        "total_tokens": 9288,
+        "duration_ms": 52169,
+        "estimated_cost_usd": 0.00537
+      },
+      {
+        "stage": "3b · Rédacteur Finance & Culture",
+        "role": "Décryptage marchés & radar sorties France (fantasy, imaginaire, livres, films & animés)",
+        "model": "gemini-flash-latest",
+        "prompt_tokens": 2124,
+        "completion_tokens": 3825,
+        "total_tokens": 8967,
+        "duration_ms": 55670,
+        "estimated_cost_usd": 0.0102
       },
       {
         "stage": "4 · Rédacteur en Chef",
         "role": "Titre de Une, chapeau exécutif et 3 points clés avant le stand-up",
         "model": "gemini-flash-lite-latest",
-        "prompt_tokens": 1527,
-        "completion_tokens": 144,
-        "total_tokens": 1671,
-        "duration_ms": 966,
-        "estimated_cost_usd": 0.00021
+        "prompt_tokens": 1465,
+        "completion_tokens": 139,
+        "total_tokens": 1604,
+        "duration_ms": 877,
+        "estimated_cost_usd": 0.000202
       }
     ]
   }

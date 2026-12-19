@@ -1,30 +1,36 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "window_days": 30,
   "top": [
     {
       "tag": "Architecture",
-      "count": 13,
-      "days": 6,
+      "count": 16,
+      "days": 7,
       "category": "tech-lead"
     },
     {
       "tag": "Java",
-      "count": 12,
-      "days": 6,
+      "count": 15,
+      "days": 7,
       "category": "java"
     },
     {
       "tag": "Performance",
-      "count": 11,
-      "days": 6,
+      "count": 13,
+      "days": 7,
       "category": "java"
     },
     {
       "tag": "Sécurité",
+      "count": 10,
+      "days": 6,
+      "category": "ia"
+    },
+    {
+      "tag": "Fantasy",
       "count": 8,
       "days": 5,
-      "category": "ia"
+      "category": "culture"
     },
     {
       "tag": "Cloud",
@@ -33,13 +39,19 @@
       "category": "tech-lead"
     },
     {
-      "tag": "Animé",
-      "count": 7,
-      "days": 4,
+      "tag": "Manga",
+      "count": 5,
+      "days": 5,
       "category": "culture"
     },
     {
-      "tag": "Fantasy",
+      "tag": "IA",
+      "count": 17,
+      "days": 4,
+      "category": "finance"
+    },
+    {
+      "tag": "Animé",
       "count": 7,
       "days": 4,
       "category": "culture"
@@ -57,16 +69,16 @@
       "category": "ia"
     },
     {
-      "tag": "Manga",
+      "tag": "Semi-conducteurs",
       "count": 4,
       "days": 4,
-      "category": "culture"
+      "category": "finance"
     },
     {
-      "tag": "IA",
-      "count": 12,
+      "tag": "Anime",
+      "count": 5,
       "days": 3,
-      "category": "finance"
+      "category": "culture"
     },
     {
       "tag": "Agents IA",
@@ -79,18 +91,6 @@
       "count": 4,
       "days": 3,
       "category": "tech-lead"
-    },
-    {
-      "tag": "Animation",
-      "count": 4,
-      "days": 3,
-      "category": "culture"
-    },
-    {
-      "tag": "Productivité",
-      "count": 3,
-      "days": 3,
-      "category": "ia"
     }
   ]
 }

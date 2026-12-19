@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-18T20:02:44Z",
-  "latest": "2026-12-18",
+  "updated_at": "2026-12-19T20:03:20Z",
+  "latest": "2026-12-19",
   "editions": [
+    {
+      "date": "2026-12-19",
+      "date_label": "Samedi 19 décembre 2026",
+      "edition_number": 7,
+      "headline": "Agents autonomes et sécurité : l'automatisation à l'épreuve",
+      "article_count": 17,
+      "read_minutes": 14,
+      "file": "data/editions/2026-12-19.json"
+    },
     {
       "date": "2026-12-18",
       "date_label": "Vendredi 18 décembre 2026",
