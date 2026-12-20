@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "window_days": 30,
   "top": [
     {
-      "tag": "Architecture",
-      "count": 16,
-      "days": 7,
-      "category": "tech-lead"
+      "tag": "Java",
+      "count": 18,
+      "days": 8,
+      "category": "java"
     },
     {
-      "tag": "Java",
-      "count": 15,
-      "days": 7,
-      "category": "java"
+      "tag": "Architecture",
+      "count": 17,
+      "days": 8,
+      "category": "tech-lead"
     },
     {
       "tag": "Performance",
@@ -22,9 +22,27 @@
     },
     {
       "tag": "Sécurité",
-      "count": 10,
-      "days": 6,
+      "count": 12,
+      "days": 7,
       "category": "ia"
+    },
+    {
+      "tag": "Cloud",
+      "count": 7,
+      "days": 6,
+      "category": "tech-lead"
+    },
+    {
+      "tag": "IA",
+      "count": 19,
+      "days": 5,
+      "category": "finance"
+    },
+    {
+      "tag": "Animé",
+      "count": 8,
+      "days": 5,
+      "category": "culture"
     },
     {
       "tag": "Fantasy",
@@ -33,10 +51,10 @@
       "category": "culture"
     },
     {
-      "tag": "Cloud",
-      "count": 6,
+      "tag": "OpenAI",
+      "count": 8,
       "days": 5,
-      "category": "tech-lead"
+      "category": "ia"
     },
     {
       "tag": "Manga",
@@ -45,22 +63,10 @@
       "category": "culture"
     },
     {
-      "tag": "IA",
-      "count": 17,
-      "days": 4,
-      "category": "finance"
-    },
-    {
-      "tag": "Animé",
-      "count": 7,
+      "tag": "Cinéma",
+      "count": 5,
       "days": 4,
       "category": "culture"
-    },
-    {
-      "tag": "OpenAI",
-      "count": 7,
-      "days": 4,
-      "category": "ia"
     },
     {
       "tag": "Gemini",
@@ -81,16 +87,10 @@
       "category": "culture"
     },
     {
-      "tag": "Agents IA",
-      "count": 4,
+      "tag": "Agents",
+      "count": 5,
       "days": 3,
       "category": "ia"
-    },
-    {
-      "tag": "DevOps",
-      "count": 4,
-      "days": 3,
-      "category": "tech-lead"
     }
   ]
 }
