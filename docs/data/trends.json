@@ -1,30 +1,54 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "window_days": 30,
   "top": [
     {
       "tag": "Java",
-      "count": 18,
-      "days": 8,
+      "count": 21,
+      "days": 9,
       "category": "java"
     },
     {
       "tag": "Architecture",
-      "count": 17,
-      "days": 8,
+      "count": 19,
+      "days": 9,
       "category": "tech-lead"
     },
     {
       "tag": "Performance",
-      "count": 13,
-      "days": 7,
+      "count": 15,
+      "days": 8,
       "category": "java"
     },
     {
       "tag": "Sécurité",
-      "count": 12,
-      "days": 7,
+      "count": 13,
+      "days": 8,
       "category": "ia"
+    },
+    {
+      "tag": "IA",
+      "count": 20,
+      "days": 6,
+      "category": "finance"
+    },
+    {
+      "tag": "OpenAI",
+      "count": 10,
+      "days": 6,
+      "category": "ia"
+    },
+    {
+      "tag": "Animé",
+      "count": 9,
+      "days": 6,
+      "category": "culture"
+    },
+    {
+      "tag": "Fantasy",
+      "count": 9,
+      "days": 6,
+      "category": "culture"
     },
     {
       "tag": "Cloud",
@@ -33,40 +57,28 @@
       "category": "tech-lead"
     },
     {
-      "tag": "IA",
-      "count": 19,
-      "days": 5,
-      "category": "finance"
-    },
-    {
-      "tag": "Animé",
-      "count": 8,
-      "days": 5,
-      "category": "culture"
-    },
-    {
-      "tag": "Fantasy",
-      "count": 8,
-      "days": 5,
-      "category": "culture"
-    },
-    {
-      "tag": "OpenAI",
-      "count": 8,
-      "days": 5,
-      "category": "ia"
-    },
-    {
       "tag": "Manga",
-      "count": 5,
-      "days": 5,
+      "count": 6,
+      "days": 6,
       "category": "culture"
     },
     {
       "tag": "Cinéma",
+      "count": 7,
+      "days": 5,
+      "category": "culture"
+    },
+    {
+      "tag": "Semi-conducteurs",
+      "count": 5,
+      "days": 5,
+      "category": "finance"
+    },
+    {
+      "tag": "DevOps",
       "count": 5,
       "days": 4,
-      "category": "culture"
+      "category": "tech-lead"
     },
     {
       "tag": "Gemini",
@@ -75,22 +87,10 @@
       "category": "ia"
     },
     {
-      "tag": "Semi-conducteurs",
+      "tag": "Bourse",
       "count": 4,
       "days": 4,
       "category": "finance"
-    },
-    {
-      "tag": "Anime",
-      "count": 5,
-      "days": 3,
-      "category": "culture"
-    },
-    {
-      "tag": "Agents",
-      "count": 5,
-      "days": 3,
-      "category": "ia"
     }
   ]
 }
