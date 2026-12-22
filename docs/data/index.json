@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-21T23:28:50Z",
-  "latest": "2026-12-21",
+  "updated_at": "2026-12-22T21:49:54Z",
+  "latest": "2026-12-22",
   "editions": [
+    {
+      "date": "2026-12-22",
+      "date_label": "Mardi 22 décembre 2026",
+      "edition_number": 10,
+      "headline": "Avancées des modèles d'IA et tensions sur les semi-conducteurs",
+      "article_count": 16,
+      "read_minutes": 13,
+      "file": "data/editions/2026-12-22.json"
+    },
     {
       "date": "2026-12-21",
       "date_label": "Lundi 21 décembre 2026",

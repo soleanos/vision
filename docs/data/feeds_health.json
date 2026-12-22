@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "feeds": {
     "https://deepmind.google/blog/rss.xml": {
       "name": "DeepMind",
       "category": "ia",
-      "fails": 2,
+      "fails": 3,
       "last_items": 0,
       "paused_runs": 0,
       "last_ok": "2026-12-19"
@@ -13,9 +13,9 @@
       "name": "Simon Willison",
       "category": "ia",
       "fails": 0,
-      "last_items": 17,
+      "last_items": 15,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://spring.io/blog.atom": {
       "name": "Spring Blog",
@@ -23,31 +23,31 @@
       "fails": 0,
       "last_items": 4,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://blog.google/technology/ai/rss/": {
       "name": "Google AI",
       "category": "ia",
       "fails": 0,
-      "last_items": 5,
+      "last_items": 2,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://inside.java/feed.xml": {
       "name": "Inside.java",
       "category": "java",
       "fails": 0,
-      "last_items": 6,
+      "last_items": 5,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://openai.com/news/rss.xml": {
       "name": "OpenAI",
       "category": "ia",
       "fails": 0,
-      "last_items": 13,
+      "last_items": 15,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://www.technologyreview.com/topic/artificial-intelligence/feed": {
       "name": "MIT Tech Review AI",
@@ -55,7 +55,7 @@
       "fails": 0,
       "last_items": 2,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://foojay.io/feed/": {
       "name": "Foojay.io",
@@ -63,7 +63,7 @@
       "fails": 0,
       "last_items": 30,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://feed.infoq.com/java/news/": {
       "name": "InfoQ Java",
@@ -71,7 +71,7 @@
       "fails": 0,
       "last_items": 4,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://feed.infoq.com/architecture-design/": {
       "name": "InfoQ Architecture",
@@ -79,39 +79,39 @@
       "fails": 0,
       "last_items": 15,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://blog.cloudflare.com/rss/": {
       "name": "Cloudflare Blog",
       "category": "tech-lead",
       "fails": 0,
-      "last_items": 5,
+      "last_items": 8,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://huggingface.co/blog/feed.xml": {
       "name": "Hugging Face",
       "category": "ia",
       "fails": 0,
-      "last_items": 7,
+      "last_items": 3,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://stripe.com/blog/feed.rss": {
       "name": "Stripe Blog",
       "category": "tech-lead",
       "fails": 0,
-      "last_items": 3,
+      "last_items": 2,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://martinfowler.com/feed.atom": {
       "name": "Martin Fowler",
       "category": "tech-lead",
       "fails": 0,
-      "last_items": 3,
+      "last_items": 2,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://feeds.content.dowjones.io/public/rss/mw_topstories": {
       "name": "MarketWatch",
@@ -119,7 +119,7 @@
       "fails": 0,
       "last_items": 10,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://techcrunch.com/category/venture/feed/": {
       "name": "TechCrunch Venture",
@@ -127,7 +127,7 @@
       "fails": 0,
       "last_items": 4,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://github.blog/engineering/feed/": {
       "name": "GitHub Engineering",
@@ -135,7 +135,7 @@
       "fails": 0,
       "last_items": 6,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://leaddev.com/rss.xml": {
       "name": "LeadDev",
@@ -143,7 +143,7 @@
       "fails": 0,
       "last_items": 5,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://feeds.feedblitz.com/baeldung": {
       "name": "Baeldung",
@@ -151,7 +151,7 @@
       "fails": 0,
       "last_items": 5,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://www.lemonde.fr/economie/rss_full.xml": {
       "name": "Le Monde Économie",
@@ -159,15 +159,15 @@
       "fails": 0,
       "last_items": 20,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://hnrss.org/frontpage?points=150": {
       "name": "Hacker News",
       "category": "tech-lead",
       "fails": 0,
-      "last_items": 14,
+      "last_items": 11,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://reactormag.com/feed/": {
       "name": "Reactor Fantasy",
@@ -175,7 +175,7 @@
       "fails": 0,
       "last_items": 30,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://www.allocine.fr/rss/news.xml": {
       "name": "AlloCiné",
@@ -183,7 +183,7 @@
       "fails": 0,
       "last_items": 20,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://www.ft.com/technology?format=rss": {
       "name": "Financial Times Tech",
@@ -191,15 +191,15 @@
       "fails": 0,
       "last_items": 25,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://www.tradingsat.com/rssbourse.xml": {
       "name": "BFM Bourse",
       "category": "finance",
       "fails": 0,
-      "last_items": 24,
+      "last_items": 25,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://adala-news.fr/feed/": {
       "name": "Adala News",
@@ -207,7 +207,7 @@
       "fails": 0,
       "last_items": 20,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664": {
       "name": "CNBC Finance",
@@ -215,15 +215,15 @@
       "fails": 0,
       "last_items": 6,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://the-decoder.com/feed/": {
       "name": "The Decoder",
       "category": "ia",
-      "fails": 2,
-      "last_items": 0,
+      "fails": 0,
+      "last_items": 10,
       "paused_runs": 0,
-      "last_ok": "2026-12-19"
+      "last_ok": "2026-12-22"
     },
     "https://myanimelist.net/rss/news.xml": {
       "name": "MyAnimeList News",
@@ -231,12 +231,12 @@
       "fails": 0,
       "last_items": 20,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://www.unificationfrance.com/spip.php?page=backend": {
       "name": "Unification France",
       "category": "culture",
-      "fails": 4,
+      "fails": 5,
       "last_items": 0,
       "paused_runs": 0,
       "last_ok": "2026-12-17"
@@ -247,7 +247,7 @@
       "fails": 0,
       "last_items": 35,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://cr-news-api-service.prd.crunchyrollsvc.com/v1/fr-FR/rss": {
       "name": "Crunchyroll News FR",
@@ -255,18 +255,19 @@
       "fails": 0,
       "last_items": 35,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     },
     "https://www.elbakin.net/rss/": {
       "name": "Elbakin.net",
       "category": "culture",
       "fails": 0,
-      "last_items": 26,
+      "last_items": 28,
       "paused_runs": 0,
-      "last_ok": "2026-12-21"
+      "last_ok": "2026-12-22"
     }
   },
   "broken": [
+    "DeepMind",
     "Unification France"
   ]
 }

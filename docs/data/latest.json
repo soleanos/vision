@@ -1,58 +1,128 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-21",
-  "date_label": "Lundi 21 décembre 2026",
-  "generated_at": "2026-12-21T23:28:50Z",
-  "edition_number": 9,
-  "headline": "IA autonome, durcissement géopolitique et refontes d'infrastructure",
-  "lead": "L'actualité est marquée par l'offensive d'OpenAI dans la cybersécurité, le tournant géopolitique des puces avancées et les évolutions d'architecture chez Pinterest et Cloudflare.",
+  "date": "2026-12-22",
+  "date_label": "Mardi 22 décembre 2026",
+  "generated_at": "2026-12-22T21:49:54Z",
+  "edition_number": 10,
+  "headline": "Avancées des modèles d'IA et tensions sur les semi-conducteurs",
+  "lead": "L'actualité est dominée par les performances records des nouvelles architectures d'intelligence artificielle et le durcissement des restrictions géopolitiques dans l'industrie des puces.",
   "standup_brief": [
-    "OpenAI lance GPT-6.2 Cyber pour automatiser la recherche de vulnérabilités zéro-day.",
-    "Washington durcit ses restrictions sur l'exportation des puces IA vers la Chine.",
-    "Pinterest réduit son indexation de 95 % en refondant sa plateforme d'abus."
+    "Anthropic place Claude Opus 5.6 en tête des benchmarks à coût réduit.",
+    "Les États-Unis durcissent leurs restrictions à l'exportation de semi-conducteurs.",
+    "OpenAI déploie un modèle spécialisé dans l'analyse et la correction de firmwares."
   ],
-  "total_read_minutes": 9,
-  "full_read_minutes": 19,
+  "total_read_minutes": 13,
+  "full_read_minutes": 28,
   "counts": {
     "ia": 4,
     "java": 3,
     "tech-lead": 3,
-    "finance": 3,
+    "finance": 2,
     "culture": 4
   },
   "articles": [
     {
-      "id": "ia-ia18",
+      "id": "ia-ia4",
       "category": "ia",
-      "title": "OpenAI dévoile GPT-6.2 Cyber : l'IA autonome au service de la cybersécurité",
-      "summary": "OpenAI lance GPT-6.2 Cyber, un modèle spécialisé dans la recherche de vulnérabilités zéro-day et l'écriture de correctifs. L'éditeur assouplit également les restrictions sur ses modèles globaux pour les cas d'usage cyber.",
+      "title": "Claude Opus 5.6 prend la tête de l'Intelligence Index à coût réduit",
+      "summary": "Anthropic propulse Claude Opus 5.6 au sommet de l'Artificial Analysis Intelligence Index avec un score record de 65. Le modèle divise par deux le coût par tâche face à Fable 5.2.",
       "tldr": [
-        "GPT-6.2 Cyber identifie les failles, génère des exploits et vérifie ses propres patchs.",
-        "Accès élargi à GPT-6.3 Astra et GPT-6.1 Sol avec moins de refus sur les tâches de sécurité.",
-        "Performances en forte hausse sur le benchmark de sécurité offensive ExploitBench Plus."
+        "Score record de 65 sur l'Intelligence Index, battant Fable 5.2 de 3 points et Opus 5.5 de 10 points.",
+        "Le coût par tâche est réduit de plus de moitié par rapport au leader précédent Fable 5.2.",
+        "En configuration d'effort minimal, Opus 5.6 (59) dépasse déjà Opus 5.5 en configuration maximale (55)."
       ],
-      "explanation": "OpenAI franchit un cap dans l'analyse de sécurité avec GPT-6.2 Cyber, un modèle dédié aux attaques et défenses automatisées. La plateforme s'attaque aux vulnérabilités complexes, y compris sans accès au code source, en testant elle-même la robustesse des correctifs qu'elle propose.\n\nEn parallèle, les offres Daybreak Red et Blue permettent aux spécialistes du secteur de contourner les refus habituels des LLM sur des contextes d'analyse offensive. GPT-6.3 Astra devient ainsi l'un des piliers pour auditer et corriger les failles zero-day à grande échelle.",
-      "analogy": "C'est comme confier votre serrure à un serrurier d'élite : il tente de la crocheter avec des outils inédits pour immédiatement en forger une version inviolable.",
-      "takeaway": "L'automatisation des audits de sécurité s'accélère ; il devient possible d'anticiper la recherche de zero-day directement dans les tuyaux de remediation.",
+      "explanation": "Anthropic continue de bousculer la hiérarchie des modèles d'évaluation avec l'arrivée conjointe de Claude Opus 5.6 et Sonnet 5.6. Sur le banc d'essai d'Artificial Analysis, Opus 5.6 décroche la première place mondiale en affichant une progression nette de 10 points par rapport à la génération 5.5.\n\nCe bond de performance s'accompagne d'une rupture économique majeure : la facture par tâche accomplie chute de plus de 50 % face à son rival immédiat Fable 5.2. Plus impressionnant encore, le modèle surclasse l'ancienne version haut de gamme même lorsqu'on bride son niveau de réflexion au minimum, rendant la puissance brute beaucoup plus accessible pour les calculs intensifs.",
+      "analogy": "C'est comme une voiture de course qui battrait le record du tour sur circuit tout en consommant deux fois moins d'essence que le champion sortant, même sans enclencher le mode sport.",
+      "takeaway": "Les architectures avancées de raisonnement deviennent nettement plus abordables financièrement, ce qui permet d'envisager des pipelines complexes sans faire exploser le budget d'inférence.",
       "tags": [
-        "Cybersécurité",
-        "OpenAI",
-        "LLM"
+        "LLM",
+        "Benchmark",
+        "Anthropic"
       ],
       "impact": "Fort",
-      "source": "OpenAI",
-      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published_at": "2026-12-21T00:00:00Z",
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "published_at": "2026-12-21T23:59:32Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2,
+      "source_kind": "Blog / communauté",
+      "unverified_numbers": [
+        "5.5",
+        "10",
+        "59",
+        "5.5"
+      ],
+      "related": []
+    },
+    {
+      "id": "ia-ia6",
+      "category": "ia",
+      "title": "Chez Anthropic, les agents IA prennent en charge la moitié de la R&D",
+      "summary": "Des données internes révèlent que les agents autonomes gèrent désormais près de 50 % du travail de recherche chez Anthropic. Le laboratoire temporise son prochain grand entraînement par mesure de précaution.",
+      "tldr": [
+        "Les agents IA réalisent environ la moitié du développement pratique (code, analyse, opérations).",
+        "Anthropic anticipe des capacités d'auto-amélioration logicielle dès l'été prochain.",
+        "L'entreprise retarde volontairement son prochain cycle d'entraînement majeur par prudence."
+      ],
+      "explanation": "Le concept théorique de l'IA capable d'accélérer son propre développement prend une tournure très concrète chez Anthropic. En l'espace de quelques mois, les agents maison ont absorbé une part massive des tâches quotidiennes des chercheurs, allant de l'écriture de code à l'analyse de données et la maintenance opérationnelle.\n\nFace à cette bascule où les systèmes commencent à concevoir leurs propres successeurs, le laboratoire a choisi de temporiser. La prochaine grande phase d'entraînement est gelée le temps d'évaluer les risques d'une accélération logicielle incontrôlée prévue dès l'été prochain.",
+      "analogy": "C'est un peu comme si les ouvriers d'une usine automobile avaient fabriqué des robots capables de concevoir et d'assembler la moitié des futurs modèles sans assistance humaine.",
+      "takeaway": "L'automatisation du cycle de vie du code par agents franchit un cap opérationnel majeur, incitant à renforcer d'urgence les garde-fous sur les déploiements autonomes.",
+      "tags": [
+        "Agents IA",
+        "Recherche",
+        "Sécurité"
+      ],
+      "impact": "Fort",
+      "source": "The Decoder",
+      "source_url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work",
+      "published_at": "2026-12-22T19:28:55Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 1,
-      "source_kind": "Officiel",
+      "source_kind": "Presse",
+      "unverified_numbers": [],
+      "related": []
+    },
+    {
+      "id": "ia-ia10",
+      "category": "ia",
+      "title": "GPT-6.2 Cyber : OpenAI déploie une IA capable de hacker des firmwares",
+      "summary": "OpenAI dévoile GPT-6.2 Cyber, un modèle autonome pensé pour repérer et colmater des failles dans les firmwares. L'outil nécessite un guidage humain minimal pour mener des attaques complexes.",
+      "tldr": [
+        "82,7 % de réussite sur ExploitBench Plus, contre 63,5 % pour Gemini Titanium.",
+        "Le modèle maintient 75,4 % de succès sur ExploitGym même avec les défenses système activées.",
+        "Il fonctionne avec une simple intention générale, sans nécessiter de guidage pas à pas."
+      ],
+      "explanation": "Intégré au programme de sécurité Daybreak d'OpenAI, GPT-6.2 Cyber se spécialise dans l'analyse de logiciels compilés et de firmwares matériels. Le modèle excelle aussi bien dans l'exploitation de vulnérabilités mémoires que dans la création de correctifs et la vérification de leur robustesse face à de nouvelles attaques.\n\nCe qui distingue ce modèle de ses prédécesseurs réside dans son autonomie presque déconcertante : il suffit de lui donner un objectif macroscopique et une piste d'attaque potentielle pour qu'il trouve seul le chemin d'exploitation. Même confronté aux mécanismes modernes de durcissement des systèmes, son taux de pénétration ne baisse que de quelques pourcents.",
+      "analogy": "C'est l'équivalent d'un serrurier à qui l'on se contenterait de désigner la porte d'entrée d'un immeuble et qui parviendrait à en crocheter les serrures de sécurité sans aucun plan préalable.",
+      "takeaway": "L'analyse de sécurité des dépendances bas niveau et des firmwares va s'accélérer drastiquement, mais impose de durcir nos architectures contre des attaquants désormais automatisés.",
+      "tags": [
+        "Cybersécurité",
+        "Firmware",
+        "OpenAI"
+      ],
+      "impact": "Fort",
+      "source": "The Decoder",
+      "source_url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help",
+      "published_at": "2026-12-22T19:11:10Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2,
+      "source_kind": "Presse",
       "unverified_numbers": [
-        "6.3",
-        "6.1"
+        "63,5",
+        "75,4"
       ],
       "related": [
+        {
+          "date": "2026-12-21",
+          "id": "ia-ia18",
+          "title": "OpenAI dévoile GPT-6.2 Cyber : l'IA autonome au service de la cybersécurité"
+        },
         {
           "date": "2026-12-17",
           "id": "ia-ia18",
@@ -61,166 +131,109 @@
       ]
     },
     {
-      "id": "ia-ia3",
+      "id": "ia-ia19",
       "category": "ia",
-      "title": "DFlash2 accélère jusqu'à 4,5x l'exécution des modèles LFM3 sur mobile",
-      "summary": "Hugging Face publie la famille de modèles DFlash2 dédiés au décodage spéculatif pour LFM3. Cette approche divise le temps de génération par 4,5 sur PC portable et smartphone.",
+      "title": "Kimi K3.2 Flash égale son grand frère Pro sur les benchmarks",
+      "summary": "Moonshot présente Kimi K3.2 Flash, un modèle multimodal rapide doté d'un million de tokens de contexte. Malgré des scores identiques à la version Pro, son usage doit rester ciblé.",
       "tldr": [
-        "Accélération jusqu'à 4,5x des modèles LFM3 1.7B et VL 2B quantifiés en 4-bit.",
-        "Génération sous forme d'arbre de candidats pour valider plusieurs tokens par passe.",
-        "Même qualité de sortie que le modèle principal, sans perte de précision."
+        "Score de 43 sur l'Intelligence Index v5.1, à égalité parfaite avec le modèle K3.1 Pro.",
+        "Fenêtre de contexte d'un million de tokens acceptant texte, image et vidéo en entrée.",
+        "Moonshot recommande néanmoins de conserver la version Pro pour les tâches très complexes."
       ],
-      "explanation": "L'exécution de modèles de langage sur appareils mobiles se heurte souvent aux contraintes de mémoire et de latence. La technique du décodage spéculatif permet à un petit modèle rapide de deviner les prochains mots, que le grand modèle valide ensuite en une seule passe.\n\nLa nouveauté de DFlash2 réside dans l'utilisation d'un arbre de candidats au lieu d'une simple ligne. Le petit modèle prédit des blocs entiers et adapte la forme de son arbre selon sa confiance, optimisant le travail du modèle cible sur le processeur local.",
-      "analogy": "C'est un copilote qui prépare plusieurs options de phrases sur un bloc-notes : le conducteur principal n'a plus qu'à hocher la tête pour tout valider d'un coup.",
-      "takeaway": "L'inférence locale sur petits appareils devient de plus en plus fluide grâce aux architectures de décodage par arbre.",
+      "explanation": "Conçu pour répondre aux besoins d'inférence massive à bas coût, Kimi K3.2 Flash traite textes, images et vidéos pour restituer du texte avec une latence réduite. Sur le banc d'essai synthétique Intelligence Index, il crée la surprise en égalant son aîné K3.1 Pro avec 43 points, tout en devançant nettement Deepseek V4.1 Flash.\n\nPour autant, Moonshot garde la tête froide et met en garde contre l'illusion des scores bruts : la marque conseille de réserver Flash aux flux documentaires volumineux, aux classifications et à l'extraction d'informations, rappelant que les benchmarks peinent à mesurer la finesse de raisonnement requise sur les cas d'usage pointus.",
+      "analogy": "C'est comme un étudiant malin qui obtient 15/20 au même examen standardisé qu'un ingénieur chevronné, sans pour autant posséder son bagage pour résoudre une panne imprévue sur le terrain.",
+      "takeaway": "Idéal pour réduire drastiquement la facture sur l'ingestion de documents massifs, mais gardez les modèles plus denses pour les logiques métier complexes.",
       "tags": [
-        "Edge AI",
-        "Hugging Face",
-        "Performance"
+        "LLM",
+        "Multimodal",
+        "Optimisation"
       ],
       "impact": "Modéré",
-      "source": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "published_at": "2026-12-21T18:12:39Z",
+      "source": "The Decoder",
+      "source_url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens",
+      "published_at": "2026-12-22T14:12:59Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 1,
-      "source_kind": "Officiel",
+      "read_minutes": 2,
+      "source_kind": "Presse",
       "unverified_numbers": [
-        "31.7"
+        "5.1",
+        "3.1"
       ],
       "related": []
     },
     {
-      "id": "ia-ia10",
-      "category": "ia",
-      "title": "GPT-Ada débloque des équations physiques et cosmologiques centenaires",
-      "summary": "Des chercheurs ont utilisé le nouveau modèle GPT-Ada d'OpenAI pour faire progresser la simulation physique. L'IA a permis de simplifier la modélisation de l'expansion cosmique et des particules élémentaires.",
-      "tldr": [
-        "Premier modèle du programme Voyager d'OpenAI appliqué aux mathématiques et à la physique théorique.",
-        "Modélisation simplifiée de l'expansion de l'univers au sein de la théorie M.",
-        "Avancée majeure vers la simulation en temps réel des interactions du Modèle Standard."
-      ],
-      "explanation": "La recherche fondamentale tire parti de l'IA pour calculer des équations mathématiques d'une complexité extrême. Utilisé dans le cadre du programme OpenAI Voyager, le modèle GPT-Ada s'est illustré dans deux prépublications scientifiques majeures.\n\nLe modèle a permis de calculer avec une précision inédite les équilibres de forces liés aux fluctuations quantiques dans la théorie M. Il aide également à simuler la trajectoire des particules fondamentales sans distorsion, rapprochant la physique de simulations temps réel du Modèle Standard.",
-      "analogy": "Comme un assistant de laboratoire suralimenté qui résout en quelques secondes la partie calculatoire d'un puzzle quantique sur lequel les chercheurs butaient depuis des décennies.",
-      "takeaway": "Les IA génératives dépassent le cadre du texte pour devenir de véritables moteurs de résolution symbolique et scientifique.",
-      "tags": [
-        "Physique",
-        "OpenAI",
-        "Recherche"
-      ],
-      "impact": "Veille",
-      "source": "OpenAI",
-      "source_url": "https://openai.com/index/gpt-ada-physics",
-      "published_at": "2026-12-21T06:00:00Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 1,
-      "source_kind": "Officiel",
-      "unverified_numbers": [],
-      "related": []
-    },
-    {
-      "id": "ia-ia8",
-      "category": "ia",
-      "title": "NVIDIA Isaac Sim et Jetson Orin Nano s'allient pour le contrôle robotique",
-      "summary": "NVIDIA intègre les API du robot Microduck dans Isaac Sim. Un agent IA exécuté sur Jetson Orin Nano peut désormais piloter le robot virtuel ou réel à partir de consignes en langage naturel.",
-      "tldr": [
-        "Interface d'application identique entre le robot simulé sous Isaac Sim et le robot physique.",
-        "Architecture Hardware-in-the-Loop avec modèles Cosmos et Nemotron 3.5 Bolt sur Jetson.",
-        "Compréhension de scène et navigation pilotées directement par prompts texte."
-      ],
-      "explanation": "Le développement robotique s'accélère en rapprochant la simulation du matériel réel. Grâce à l'intégration des API Microduck dans NVIDIA Isaac Sim, les développeurs peuvent tester des workflows de contrôle agentique dans un environnement physique simulé par Newton Physics Engine.\n\nL'application tourne sur une carte NVIDIA Jetson Orin Nano, qui utilise les modèles Cosmos et Nemotron pour interpréter les images de la caméra et les instructions textuelles. Les compétences entraînées dans le jumeau numérique s'exécutent sans modification sur le matériel final.",
-      "analogy": "C'est comme entraîner votre avatar dans une simulation de jeu vidéo ultra-réaliste avant de téléverser son cerveau intact dans le vrai robot sur le terrain.",
-      "takeaway": "La boucle Hardware-in-the-loop permet d'éprouver des agents IA autonomes sur cible embarquée avant tout déploiement matériel.",
-      "tags": [
-        "Robotique",
-        "NVIDIA",
-        "Edge AI"
-      ],
-      "impact": "Veille",
-      "source": "Hugging Face",
-      "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "published_at": "2026-12-21T17:08:49Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 1,
-      "source_kind": "Officiel",
-      "unverified_numbers": [
-        "3.5"
-      ],
-      "related": []
-    },
-    {
-      "id": "java-jv3",
+      "id": "java-jv10",
       "category": "java",
-      "title": "JPersist 1.10.0 automatise les métadonnées GraalVM et le linting JPQL",
-      "summary": "Le plugin Gradle JPersist élimine la configuration manuelle des fichiers de réflexion GraalVM pour JPA. Il introduit également la vérification statique des requêtes JPQL à la compilation.",
+      "title": "JVM sur Kubernetes : pourquoi vos pods subissent encore des OOMKilled",
+      "summary": "Des tests sous cgroups v2 sur JDK 17, 21 et 25 montrent les limites de la détection automatique des conteneurs. Une mauvaise configuration expose à des crashs mémoire soudains.",
       "tldr": [
-        "Génération automatique des fichiers JSON de réflexion GraalVM pour les entités JPA.",
-        "Validation statique de l'AST des requêtes @NamedQuery durant le build Gradle.",
-        "Intégration transparente dans le cycle de vie des ressources de compilation."
+        "Un pod peut être tué par l'OS (code 137) alors même que la heap Java est quasiment vide.",
+        "La mémoire hors-tas (direct buffers, threads) est souvent la cause oubliée des OOM.",
+        "Une limite de 2 CPU peut parfois forcer la JVM à utiliser le ramasse-miettes Serial par erreur."
       ],
-      "explanation": "La compilation d'applications JPA avec GraalVM Native Image exige de déclarer toutes les classes accédées par réflexion sous peine de plantages au runtime. De plus, les erreurs de syntaxe dans les requêtes JPQL ne surgissent souvent qu'à l'exécution.\n\nJPersist 1.10.0 résout ces deux problèmes directement dans le cycle de build Gradle. La tâche inspecte automatiquement les annotations JPA (@Entity, @Converter) pour produire la configuration JSON attendue par GraalVM, tout en vérifiant l'AST des requêtes JPQL dès la compilation.",
-      "analogy": "Comme un inspecteur qui valide le plan de plomberie et dresse la liste des raccords avant de couler la dalle en béton, au lieu d'attendre la première fuite.",
-      "takeaway": "On sécurise les builds Native Image et on élimine les erreurs JPQL au runtime sans écrire une seule ligne de configuration GraalVM.",
+      "explanation": "Bien que les versions récentes de Java soient conçues pour lire les limites imposées par les conteneurs Linux, se reposer aveuglément sur un paramètre comme -XX:MaxRAMPercentage=75 réserve de mauvaises surprises en production. L'interfaçage avec les cgroups v2 de Kubernetes réserve des pièges subtils lors de l'application stricte des quotas mémoire et CPU.\n\nLes tests démontrent qu'un conteneur peut se faire abattre par le noyau Linux alors que la heap semble parfaitement saine : les allocations hors-tas, comme les threads ou les buffers réseaux directs, s'additionnent et franchissent le plafond du pod. De même, les arrondis sur le calcul des cœurs alloués peuvent dégrader les performances en rétrogradant le garbage collector sur un mode mono-thread.",
+      "analogy": "Remplir votre valise principale à 70 % n'empêche pas la compagnie aérienne de bloquer votre embarquement si vos sacs d'appoint dépassent la limite de poids totale autorisée.",
+      "takeaway": "Gardez une marge suffisante pour la mémoire hors-tas dans vos configurations de pods et vérifiez toujours les flags réellement appliqués par la JVM au démarrage.",
       "tags": [
         "Java",
-        "GraalVM",
-        "Gradle"
+        "Kubernetes",
+        "Mémoire"
       ],
-      "impact": "Modéré",
+      "impact": "Fort",
       "source": "Foojay.io",
-      "source_url": "https://foojay.io/today/graalvm-metadata-jpql-linting-jpa-gradle",
-      "published_at": "2026-12-21T00:00:00Z",
+      "source_url": "https://foojay.io/today/java-kubernetes-jvm-memory-cpu-containers",
+      "published_at": "2026-12-22T00:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 1,
+      "read_minutes": 2,
       "source_kind": "Blog / communauté",
-      "unverified_numbers": [
-        "1.10.0"
-      ],
-      "related": []
+      "unverified_numbers": [],
+      "related": [
+        {
+          "date": "2026-12-17",
+          "id": "java-jv6",
+          "title": "Pourquoi un pod Java subit un OOMKilled avec un Heap à moitié vide"
+        }
+      ]
     },
     {
-      "id": "java-jv11",
+      "id": "java-jv1",
       "category": "java",
-      "title": "Optimisation Java : l'allocation d'objets temporaires plombe les boucles",
-      "summary": "Une analyse du profiler TickSnick rappelle que la libération mémoire par le GC est gratuite, contrairement à l'allocation d'objets. Réduire la création de chaînes évitera des goulots d'étranglement.",
+      "title": "Latence Java : ce que le trading haute fréquence enseigne au web",
+      "summary": "Les applications web partagent les mêmes ennemis de latence que le trading haute fréquence. Mesurer la distribution réelle plutôt que des moyennes évite de surdimensionner ses serveurs.",
       "tldr": [
-        "L'allocation d'un objet Java comporte des étapes coûteuses, alors que le GC est quasi gratuit.",
-        "37,3% du temps processeur d'un graphe de dépendances consommé par des comparaisons de versions.",
-        "L'élimination des objets temporaires dans les boucles reste le levier de performance n°1."
+        "Les moyennes lissent la réalité : un gel d'une demi-seconde peut se cacher derrière un bon P99.",
+        "L'absence de visibilité pousse souvent les équipes à surprovisionner inutilement les clusters.",
+        "Les arrêts du Garbage Collector et la mémoire non maîtrisée créent les mêmes dégâts partout."
       ],
-      "explanation": "À travers l'optimisation de la résolution du graphe de dépendances de Maven Central (plus de 92 000 classpaths), cet article décortique le coût réel de la mémoire en Java. Contrairement à une idée reçue, le passage du Ramasse-Miettes (GC) ne coûte presque rien en comparaison de l'étape de réservation et d'initialisation des objets.\n\nEn mesurant le comportement de la méthode de comparaison de versions de bibliothèques avec le profiler TickSnick, l'auteur démontre que des allocations répétées de chaînes de caractères temporaires absorbent plus d'un tiers du temps d'exécution global sur 4 threads.",
-      "analogy": "Faire ses courses : ce n'est pas jeter le carton d'emballage qui demande de l'effort, mais déballer et étiqueter chaque produit à la caisse.",
-      "takeaway": "Dans les boucles critiques ou le traitement de graphes, réutilisez vos structures et évitez de réinstancier des objets temporaires.",
+      "explanation": "Les systèmes financiers à la microseconde luttent contre les mêmes maux que n'importe quelle API d'entreprise : temps d'arrêt du ramasse-miettes, compilateur JIT pas encore chaud et instabilité de la mémoire. La seule différence tient aux conséquences financières directes d'un ralentissement soudain.\n\nDans le développement traditionnel, l'incapacité à mesurer précisément la traîne de latence (le P99 ou P99.9) pousse souvent les équipes à acheter une tranquillité artificielle en surdimensionnant les conteneurs ou en maintenant des CPU sous-utilisés à 30 %. En étudiant les données brutes plutôt que des métriques agrégées rassurantes mais trompeuses, on peut récupérer ces marges de manœuvre sans changer d'infrastructure.",
+      "analogy": "Juger la performance d'une API sur sa moyenne au lieu des pics, c'est comme prétendre qu'un fleuve est sans danger parce qu'il a une profondeur moyenne d'un mètre, en oubliant la fosse de cinq mètres au milieu.",
+      "takeaway": "Traquez vos centiles extrêmes plutôt que vos temps moyens pour identifier les vrais blocages du GC avant d'ajouter des nœuds à vos clusters Kubernetes.",
       "tags": [
         "Java",
         "Performance",
-        "JVM"
+        "Latence"
       ],
       "impact": "Modéré",
       "source": "Foojay.io",
-      "source_url": "https://foojay.io/today/garbage-costs-when-you-create-it",
-      "published_at": "2026-12-21T00:00:00Z",
+      "source_url": "https://foojay.io/today/what-high-frequency-trading-can-teach-your-java-app-about-latency",
+      "published_at": "2026-12-22T00:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 1,
+      "read_minutes": 2,
       "source_kind": "Blog / communauté",
       "unverified_numbers": [
-        "37,3"
+        "99"
       ],
       "related": [
         {
-          "date": "2026-12-14",
-          "id": "java-jv3",
-          "title": "Project Leyden : la compilation JIT devancée pour doper le démarrage Java"
+          "date": "2026-12-21",
+          "id": "java-jv11",
+          "title": "Optimisation Java : l'allocation d'objets temporaires plombe les boucles"
         },
         {
           "date": "2026-12-19",
@@ -230,324 +243,254 @@
       ]
     },
     {
-      "id": "java-jv16",
+      "id": "java-jv6",
       "category": "java",
-      "title": "Log4j2 : la bibliothèque more-log4j2 2.2.0 renforce son AsyncHttpAppender",
-      "summary": "La bibliothèque more-log4j2 sort en version 2.2.0 avec une refonte du throttling et un durcissement du code. La mise à jour s'appuie sur des revues de code poussées par IA.",
+      "title": "Distribuer du Java sans JDK hôte : packaging .deb multi-architecture",
+      "summary": "L'outillage moderne du JDK permet de packager un service Java en paquet .deb autonome intégrant sa propre JVM. Le tout se compile pour AMD64 et ARM64 en une commande Maven.",
       "tldr": [
-        "Durcissement de l'AsyncHttpAppender et refonte complète de la gestion du throttling.",
-        "Amélioration de la stabilité des tests d'intégration et correction de tests instables.",
-        "Support d'APIs de capture de logs sans imposer l'écosystème Logback."
+        "jlink génère un runtime Java ultra-léger contenant uniquement les modules nécessaires.",
+        "jpackage assemble l'exécutable en paquet .deb natif configuré en service systemd.",
+        "Le pipeline produit les binaires AMD64 et ARM64 depuis un simple PC portable de dev."
       ],
-      "explanation": "La librairie more-log4j2 apporte des appenders et filtres supplémentaires pour les projets utilisant Log4j2, notamment pour faciliter les tests d'intégration sans basculer sur Logback. La version 2.2.0 concrétise un travail de fond sur la fiabilité concurrente.\n\nLe code a bénéficié d'une revue approfondie assistée par IA (Claude Fable et Opus) afin d'isoler des bugs d'exécution asynchrone. L'AsyncHttpAppender et la logique de régulation de débit (throttling) ont été restructurés pour garantir la livraison des logs sous forte charge.",
-      "analogy": "C'est comme ajouter un régulateur de pression et renforcer les tuyaux d'une chaudière pour éviter les fuites en cas de pic de consommation.",
-      "takeaway": "Une mise à jour utile si vous cherchez des appenders HTTP robustes ou un moyen simple d'asserter vos logs Log4j2 dans vos tests.",
+      "explanation": "Demander à un utilisateur ou à une équipe d'exploitation d'installer le bon JDK, de configurer les variables d'environnement et de scripter le lancement d'un fichier .jar reste un frein majeur. Pourtant, l'écosystème Java intègre nativement la solution depuis plusieurs versions avec jlink et jpackage, des outils souvent cantonnés à tort aux logiciels graphiques.\n\nIl est tout à fait possible d'exploiter cette chaîne pour des services headless de production. Le mécanisme extrait un runtime minimaliste taillé sur mesure pour le projet, l'emballe dans un paquet Debian prêt à l'emploi et enregistre directement le service dans systemd, le tout compilé simultanément pour serveurs x86 et cartes ARM sans matériel physique dédié.",
+      "analogy": "C'est comme livrer un appareil électroménager avec sa prise moulée et ses fixations sur mesure directement prêtes à être branchées, au lieu de fournir un moteur brut avec un manuel de bricolage.",
+      "takeaway": "Vous pouvez simplifier drastiquement la distribution de vos utilitaires internes ou proxies Java en fournissant des paquets natifs légers sans dépendance de runtime.",
       "tags": [
         "Java",
-        "Log4j2",
-        "OpenSource"
+        "DevOps",
+        "Packaging"
       ],
-      "impact": "Veille",
+      "impact": "Modéré",
       "source": "Foojay.io",
-      "source_url": "https://foojay.io/today/more-log4j2-2-2-0-released",
-      "published_at": "2026-12-18T00:00:00Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 1,
-      "source_kind": "Blog / communauté",
-      "unverified_numbers": [
-        "22.2.0"
-      ],
-      "related": []
-    },
-    {
-      "id": "tech-lead-tl4",
-      "category": "tech-lead",
-      "title": "Pinterest réarchitecture Guardian et réduit son indexation de 95%",
-      "summary": "Pinterest a reconstruit sa plateforme de détection des abus en séparant l'analytique et le temps réel via Flink et StarRocks. L'échelle des colonnes indexées passe de 20 000 à 1 000.",
-      "tldr": [
-        "Séparation des chemins d'exécution : temps réel, analytique et rejeu historique.",
-        "Stack moderne basée sur StarRocks, Apache Flink et Apache Iceberg.",
-        "Division par 20 du nombre de colonnes indexées et latence sous la seconde."
-      ],
-      "explanation": "La plateforme Guardian de Pinterest gère la lutte contre le spam, la fraude et le vol de comptes. Auparavant monolithique, le système mélangeait les requêtes d'investigation, le traitement d'événements en continu et les rejeux d'historique, provoquant des pannes d'indexation cascade lors des pics de charge.\n\nEn basculant sur une architecture découplée s'appuyant sur Apache Flink pour le streaming, Apache Iceberg pour le stockage et StarRocks pour le SQL rapide, Pinterest a drastiquement simplifié son modèle de données. Les jeux de données indexés sont passés de 20 000 à 1 000 colonnes, garantissant des requêtes sub-secondes.",
-      "analogy": "C'est comme réorganiser un centre de tri postal en séparant les colis urgents, les archives et le courrier standard, réduisant le catalogue de recherche de 20 000 étagères à 1 000.",
-      "takeaway": "Séparer le stockage froid du streaming temps réel évite d'indexer inutilement des milliers de colonnes tout en fiabilisant les requêtes ad hoc.",
-      "tags": [
-        "Architecture",
-        "Data",
-        "Flink"
-      ],
-      "impact": "Fort",
-      "source": "InfoQ Architecture",
-      "source_url": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse",
-      "published_at": "2026-12-21T14:36:00Z",
+      "source_url": "https://foojay.io/today/jlink-jpackage-amd64-arm64-deb",
+      "published_at": "2026-12-22T00:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
-      "source_kind": "Presse",
-      "unverified_numbers": [
-        "95",
-        "20000",
-        "1000"
-      ],
+      "source_kind": "Blog / communauté",
+      "unverified_numbers": [],
       "related": []
     },
     {
-      "id": "tech-lead-tl5",
+      "id": "tech-lead-tl1",
       "category": "tech-lead",
-      "title": "Cloudflare lance le Rate Limiting Global à travers ses 340 Data Centers",
-      "summary": "Cloudflare unifie ses compteurs de limitation de débit sur l'ensemble de son réseau Anycast. Le rate limiting s'applique désormais au trafic global d'un client et non plus localement par centre de calcul.",
+      "title": "Cloudflare lance un WAF autonome fondé sur l'analyse comportementale",
+      "summary": "Cloudflare présente Autonomous WAF, un bouclier capable d'analyser le trafic dans la durée pour bloquer les scans sophistiqués. Il détecte les schémas d'attaque là où les règles statiques échouent.",
       "tldr": [
-        "Agrégation globale des compteurs de requêtes sur plus de 340 data centers.",
-        "Protection efficace contre les attaques distribuées qui contournaient les seuils locaux.",
-        "Maintien des performances et de la faible latence habituelle du réseau Anycast."
+        "Détection avec état (stateful) pour contrer les scans menés par des agents IA.",
+        "Analyse le comportement agrégé des clients au fil du temps plutôt que requête par requête.",
+        "Actuellement en bêta fermée, le système alerte et recommande des règles de blocage."
       ],
-      "explanation": "Jusqu'à présent, les règles de Rate Limiting définies dans le WAF de Cloudflare fonctionnaient de manière isolée au niveau de chaque data center. Si cette approche fonctionnait pour du trafic géolocalisé, des attaques distribuées basculant d'un nœud à un autre pouvaient passer sous les radars des seuils locaux.\n\nLa nouvelle fonctionnalité de Rate Limiting Global synchronise les compteurs de toutes les localisations en un total unique. Cela permet d'appliquer des plafonds stricts par utilisateur ou API, peu importe la dispersion géographique des requêtes sur le réseau Anycast.",
-      "analogy": "C'est passer de vigiles indépendants à chaque porte d'un stade à un système centralisé qui compte le nombre d'entrées d'une personne peu importe la porte utilisée.",
-      "takeaway": "Vos règles d'arête protègent désormais vos API contre le scraping et les abus de manière uniforme à l'échelle mondiale.",
+      "explanation": "Les pare-feux applicatifs traditionnels fonctionnent de manière isolée : ils inspectent une requête à la recherche d'une charge malveillante connue (comme une injection SQL) et la bloquent instantanément. Cette approche montre ses limites face aux outils d'exploration modernes pilotés par IA, qui diluent leurs requêtes pour rester sous les radars.\n\nPour combler cette brèche, Cloudflare lance Autonomous WAF en bêta fermée. Au lieu de regarder chaque appel par le trou de la serrure, le système suit l'activité globale d'un groupe d'adresses sur la durée pour repérer les anomalies et générer automatiquement les contre-mesures adaptées avant que l'exploitation n'aboutisse.",
+      "analogy": "Au lieu d'un agent de sécurité qui se contente de fouiller les sacs à l'entrée, c'est une équipe de surveillance qui repère un individu suspect essayant discrètement toutes les poignées de portes d'une rue.",
+      "takeaway": "La protection des API évolue vers l'analyse de séquences temporelles pour neutraliser les bots de crawling qui contournent les signatures unitaires classiques.",
       "tags": [
-        "Cloudflare",
         "Sécurité",
-        "Réseau"
+        "Architecture",
+        "Cloudflare"
       ],
-      "impact": "Fort",
+      "impact": "Modéré",
       "source": "Cloudflare Blog",
-      "source_url": "https://blog.cloudflare.com/global-rate-limiting",
-      "published_at": "2026-12-21T14:00:00Z",
+      "source_url": "https://blog.cloudflare.com/autonomous-waf",
+      "published_at": "2026-12-22T20:50:57Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 1,
+      "read_minutes": 2,
       "source_kind": "Officiel",
-      "unverified_numbers": [
-        "340",
-        "340"
-      ],
+      "unverified_numbers": [],
       "related": [
         {
-          "date": "2026-12-14",
-          "id": "tech-lead-tl9",
-          "title": "Cloudflare PFP : du code C personnalisé pour filtrer les DDoS à l'Edge"
+          "date": "2026-12-21",
+          "id": "tech-lead-tl5",
+          "title": "Cloudflare lance le Rate Limiting Global à travers ses 340 Data Centers"
         },
         {
-          "date": "2026-12-20",
+          "date": "2026-12-18",
           "id": "tech-lead-tl3",
-          "title": "Analyse post-incident de la panne RPKI et son impact sur BGP"
+          "title": "Sécurité des agents IA en production : repenser l'identité et l'autorisation"
         }
       ]
     },
     {
       "id": "tech-lead-tl3",
       "category": "tech-lead",
-      "title": "Git 2.98 accélère les pushs complexes et prépare l'arrivée de Git 3.0",
-      "summary": "La version 2.98 de Git optimise les performances sur les gros dépôts et les objets partagés. Le saut de version annonce les changements majeurs et ruptures de compatibilité de Git 3.0.",
+      "title": "Agents d'analytics : comment GitHub fait apprendre ses IA en tâche de fond",
+      "summary": "GitHub dote son agent de données Qubot de deux boucles d'apprentissage asynchrones exécutées entre les requêtes. Cette stratégie affine le contexte métier sans pénaliser le temps de réponse.",
       "tldr": [
-        "Gain de vitesse significatif sur les pushs vers les grands dépôts distants.",
-        "Passage imminent à Git 3.0 avec SHA-256 et reftable activés par défaut.",
-        "Signal d'alerte pour les mainteneurs d'outils basés sur la lecture directe du disque."
+        "L'agent analyse l'historique des requêtes et ses propres erreurs en tâche de fond.",
+        "Le contexte enrichi a permis de multiplier la vitesse de réponse par trois en expérimentation.",
+        "La séparation de l'apprentissage évite de ralentir les requêtes directes des utilisateurs."
       ],
-      "explanation": "Le projet Open Source Git publie sa version 2.98. En sautant volontairement plusieurs numéros de version depuis la 2.56, la communauté signale l'arrivée imminente de Git 3.0. Cette mise à jour apporte immédiatement des gains de performance notables sur les opérations de push et l'accès aux objets partagés via les 'alternates'.\n\nPour préserver vos pipelines, l'enjeu majeur réside dans la préparation à Git 3.0. La future version majeure adoptera SHA-256 par défaut pour les hashs et 'reftable' pour le stockage des références, ce qui peut casser les outils tiers qui lisent directement le dossier .git.",
-      "analogy": "Comme moderniser le système de classement d'une immense bibliothèque : les recherches sont plus rapides, mais vos anciens scanners de code-barres doivent être mis à jour.",
-      "takeaway": "Testez dès aujourd'hui vos scripts et outils internes avec les options SHA-256 et reftable pour éviter les cassures lors du passage à Git 3.0.",
+      "explanation": "Interroger un data warehouse complexe via un agent conversationnel se heurte vite au coût et à la latence : fouiller des mois d'historique de requêtes et d'erreurs à chaque question utilisateur est bien trop lourd. Pour contourner ce mur de performance, les ingénieurs de GitHub ont dissocié la réflexion immédiate de la phase d'apprentissage.\n\nLeur agent, nommé Qubot, s'appuie sur deux boucles automatisées qui tournent hors ligne entre deux sollicitations. Ces processus moulinent les sessions passées, analysent les erreurs répétées et distillent des artefacts de contexte synthétiques, permettant à l'IA d'être beaucoup plus précise dès la question suivante sans faire attendre l'utilisateur.",
+      "analogy": "C'est comme un étudiant qui analyserait posément ses copies et ses erreurs le soir à la maison, au lieu d'essayer de relire tout son classeur pendant les deux heures d'un examen.",
+      "takeaway": "Pour vos architectures d'agents, déléguez l'ingestion de contexte lourd et l'analyse d'erreurs à des workers asynchrones afin de préserver l'interactivité utilisateur.",
       "tags": [
-        "Git",
-        "DevOps",
-        "Architecture"
+        "Architecture",
+        "Agents IA",
+        "Data"
       ],
       "impact": "Modéré",
       "source": "GitHub Engineering",
-      "source_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-      "published_at": "2026-12-21T17:30:16Z",
+      "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "published_at": "2026-12-22T16:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
       "source_kind": "Officiel",
-      "unverified_numbers": [
-        "256"
-      ],
+      "unverified_numbers": [],
       "related": [
         {
-          "date": "2026-12-13",
-          "id": "tech-lead-tl14",
-          "title": "Kubernetes bare-metal chez LinkedIn : 500 000 serveurs gérés en interne"
+          "date": "2026-12-21",
+          "id": "tech-lead-tl4",
+          "title": "Pinterest réarchitecture Guardian et réduit son indexation de 95%"
         },
         {
-          "date": "2026-12-11",
-          "id": "tech-lead-tl10",
-          "title": "FINOS CALM standardise l'Architecture as Code pour en finir avec les diagrammes obsolètes"
+          "date": "2026-12-18",
+          "id": "tech-lead-tl3",
+          "title": "Sécurité des agents IA en production : repenser l'identité et l'autorisation"
         }
       ]
     },
     {
-      "id": "finance-fn3",
-      "category": "finance",
-      "title": "Puces IA : Washington durcit ses exportations, Pékin menace de riposter",
-      "summary": "Le Congrès américain a validé de nouveaux verrous stricts sur l'exportation des semi-conducteurs de pointe. Le texte, qui attend la signature de Donald Trump, suscite déjà l'ire de la Chine et l'inquiétude des alliés européens.",
+      "id": "tech-lead-tl8",
+      "category": "tech-lead",
+      "title": "Protection anti-DDoS UDP : concilier temps réel et filtrage massif",
+      "summary": "Cloudflare détaille l'architecture de filtrage protégeant ses services WebRTC (STUN et TURN). L'enjeu : couper net les inondations UDP sans ajouter une microseconde de latence aux flux légitimes.",
       "tldr": [
-        "Adoption par le Congrès d'un durcissement des exportations de puces",
-        "Promesse d'une riposte vigoureuse de la part de Pékin",
-        "Promulgation présidentielle encore attendue aux États-Unis"
+        "Filtrage ciblé des sources à débit anormal sans impacter les utilisateurs légitimes.",
+        "Protection conçue spécifiquement pour l'infrastructure réseau STUN et TURN.",
+        "Zéro latence ajoutée, un impératif critique pour la voix et la vidéo en direct."
       ],
-      "explanation": "Les législateurs américains veulent couper l'accès des puissances rivales aux puces nécessaires au déploiement de l'intelligence artificielle avancée. En resserrant les vannes technologiques, Washington cherche à préserver son avantage stratégique et militaire, quitte à froisser ses partenaires commerciaux.\n\nCe durcissement réglementaire complique les chaînes d'approvisionnement des géants des semi-conducteurs et risque d'accélérer les mesures de rétorsion chinoises sur les terres rares ou les marchés occidentaux. L'industrie mondiale de la tech se prépare à de nouvelles secousses protectionnistes.",
-      "analogy": "C'est comme bloquer l'accès aux turbos les plus sophistiqués pour empêcher un concurrent de concevoir une voiture de course plus rapide.",
-      "takeaway": "Une volatilité accrue à prévoir pour les géants des semi-conducteurs et un risque géopolitique renouvelé sur les marchés mondiaux.",
+      "explanation": "Les protocoles interactifs comme WebRTC s'appuient sur des serveurs STUN et TURN pour établir des connexions de pair à pair et relayer les flux audio ou vidéo. Problème : étant basés sur UDP, ces relais publics constituent des cibles idéales pour les attaques par déni de service par saturation de paquets.\n\nCloudflare a conçu un filtre réseau sur mesure capable de détecter et d'éliminer le trafic provenant de sources émettant à des cadences abusives. La difficulté majeure résidait dans l'interception : le mécanisme de tri parvient à isoler et jeter les paquets hostiles sans introduire la moindre dérive de latence, condition non négociable pour maintenir la fluidité des communications en direct.",
+      "analogy": "C'est l'équivalent d'un péage d'autoroute intelligent capable d'éjecter instantanément les véhicules bélier sur une voie de garage sans faire freiner les voitures familiales d'un seul kilomètre-heure.",
+      "takeaway": "Sur les architectures UDP temps réel, la protection anti-flood doit être intégrée au plus bas niveau réseau sous peine de dégrader l'expérience utilisateur par un goulot d'étranglement.",
       "tags": [
-        "Semi-conducteurs",
-        "Géopolitique",
-        "IA"
+        "Réseau",
+        "Temps Réel",
+        "Cloudflare"
       ],
-      "impact": "Fort",
-      "source": "Le Monde Économie",
-      "source_url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
-      "published_at": "2026-12-21T23:09:40Z",
+      "impact": "Veille",
+      "source": "Cloudflare Blog",
+      "source_url": "https://blog.cloudflare.com/dos-protection-stun-turn",
+      "published_at": "2026-12-22T18:28:16Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 1,
-      "source_kind": "Presse",
+      "read_minutes": 2,
+      "source_kind": "Officiel",
       "unverified_numbers": [],
       "related": [
         {
-          "date": "2026-12-20",
-          "id": "finance-fn1",
-          "title": "L'IA chinoise décroche face au rouleau compresseur américain"
+          "date": "2026-12-21",
+          "id": "tech-lead-tl5",
+          "title": "Cloudflare lance le Rate Limiting Global à travers ses 340 Data Centers"
         },
-        {
-          "date": "2026-12-11",
-          "id": "finance-fn5",
-          "title": "IA : les modèles américains creusent l'écart sur la Chine"
-        }
-      ]
-    },
-    {
-      "id": "finance-fn18",
-      "category": "finance",
-      "title": "Quantique : Riber décroche un contrat majeur et s'envole en Bourse",
-      "summary": "Le spécialiste français de l'épitaxie par jets moléculaires a signé une commande clé dans l'informatique quantique photonique. Son action bondit de près de 13 %, portant ses gains annuels à 140 %.",
-      "tldr": [
-        "Commande d'un système MBE 412 Cluster pour le calcul quantique photonique",
-        "Bond de 12,7 % de l'action à Paris, soit +140 % sur l'année 2026",
-        "Production de sources de photons uniques via des boîtes quantiques"
-      ],
-      "explanation": "Riber fournit des machines capables de déposer des couches d'atomes avec une précision chirurgicale sous ultravide. Un acteur européen majeur utilisera cet équipement pour concevoir des boîtes quantiques, briques élémentaires indispensables à la génération de photons uniques pour les futurs ordinateurs quantiques.\n\nCe succès commercial illustre le passage progressif du quantique du laboratoire vers la phase d'équipement industriel, validant le savoir-faire technologique de la pépite tricolore dans un secteur d'avenir.",
-      "analogy": "Riber vend les truelles de précision nanoscopique indispensables aux bâtisseurs des futurs processeurs de lumière.",
-      "takeaway": "Une confirmation éclatante de la rentabilité des équipementiers de pointe européens au cœur de la révolution quantique.",
-      "tags": [
-        "Quantique",
-        "Bourse",
-        "Tech française"
-      ],
-      "impact": "Fort",
-      "source": "BFM Bourse",
-      "source_url": "https://www.tradingsat.com/riber-FR0000075954/actualites/riber-une-commande-dans-le-quantique-photonique-catapulte-l-action-riber-qui-prend-140-en-2026-1176060.html",
-      "published_at": "2026-12-21T14:34:04Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 1,
-      "source_kind": "Presse",
-      "unverified_numbers": [
-        "13",
-        "412",
-        "12,7"
-      ],
-      "related": []
-    },
-    {
-      "id": "finance-fn10",
-      "category": "finance",
-      "title": "Capital One s'offre Cars.com pour près d'un milliard de dollars",
-      "summary": "Le géant financier Capital One met la main sur la plateforme Cars.com pour environ 993 millions de dollars. L'opération vise à consolider ses services de financement automobile de bout en bout.",
-      "tldr": [
-        "Rachat stratégique de Cars.com pour environ 993 millions de dollars",
-        "Renforcement de la branche Capital One Auto au-delà d'Auto Navigator",
-        "Intégration directe du crédit à la recherche de véhicules en ligne"
-      ],
-      "explanation": "Capital One disposait déjà d'outils bien implantés auprès des acheteurs et des concessionnaires, mais manquait d'une vitrine transactionnelle de grande envergure. En absorbant Cars.com, la banque capte les automobilistes dès l'étape cruciale de la recherche de modèle.\n\nCette acquisition permet à l'institution de verrouiller l'octroi de crédits auto directement au point d'intention d'achat, réduisant ainsi ses coûts d'acquisition client face à des rivaux bancaires plus traditionnels.",
-      "analogy": "C'est comme si un banquier ouvrait un guichet de prêt directement à l'entrée de la plus grande concession de la région.",
-      "takeaway": "Capital One gagne un canal direct de distribution de crédits qui accentue la pression concurrentielle sur le financement auto.",
-      "tags": [
-        "M&A",
-        "Banque",
-        "Automobile"
-      ],
-      "impact": "Modéré",
-      "source": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "published_at": "2026-12-21T21:05:55Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 1,
-      "source_kind": "Presse",
-      "unverified_numbers": [],
-      "related": []
-    },
-    {
-      "id": "culture-cu4",
-      "category": "culture",
-      "title": "Dungeon Crawler Carl : Taika Waititi réalisera le film de la saga",
-      "summary": "NBCUniversal double la mise sur le phénomène littéraire LitRPG avec un long-métrage confié à Taika Waititi. Le projet viendra compléter la série télévisée déjà sur les rails chez Peacock.",
-      "tldr": [
-        "Taika Waititi confirmé à la réalisation du long-métrage",
-        "Deux intrigues complémentaires entre la série télévisée et le film",
-        "Focus du film sur Carl et sa chatte Primadonna, Princesse Donut"
-      ],
-      "explanation": "Invasion extraterrestre délirante oblige, les survivants de la Terre sont plongés de force dans un donjon souterrain télévisé aux règles impitoyables. Le long-métrage se focalisera sur la survie immédiate de Carl et de sa comparse féline, tandis que la série explorera les coulisses de cet univers absurde et brutal.\n\nLe ton satirique, violent et burlesque du roman trouve en Taika Waititi un interprète naturel pour transposer ce mélange unique d'action frénétique et d'humour noir sur grand écran.",
-      "analogy": "Si vous aimez l'absurdité grinçante des sagas de survie et la folie cosmique à la Hitchhiker's Guide, surveillez cette adaptation.",
-      "takeaway": "Une saga culte du roman fantastique contemporain qui passe la vitesse supérieure avec un double format ambitieux.",
-      "tags": [
-        "Fantasy",
-        "Cinéma",
-        "Adaptation"
-      ],
-      "impact": "Modéré",
-      "source": "Elbakin.net",
-      "source_url": "https://www.elbakin.net/news/1922/dungeon-crawler-carl-taika-waititi-aux-commandes-d-un-film-en-plus-de-la-serie",
-      "published_at": "2026-12-21T19:26:00Z",
-      "media_type": "Film",
-      "release_fr": "À confirmer · FR",
-      "universe": "Fantasy",
-      "read_minutes": 1,
-      "source_kind": "Blog / communauté",
-      "unverified_numbers": [],
-      "related": [
         {
           "date": "2026-12-14",
-          "id": "culture-cu8",
-          "title": "La Traque de Gollum dévoile son premier teaser et son casting"
+          "id": "tech-lead-tl9",
+          "title": "Cloudflare PFP : du code C personnalisé pour filtrer les DDoS à l'Edge"
         }
       ]
     },
     {
-      "id": "culture-cu6",
-      "category": "culture",
-      "title": "Magic Knight Rayearth : la seconde partie de l'animé arrive en janvier",
-      "summary": "La nouvelle adaptation du classique de CLAMP dévoile sa bande-annonce et officialise sa date de reprise. Les chevaliers magiques reviennent sur les écrans dès le 6 janvier.",
+      "id": "finance-fn2",
+      "category": "finance",
+      "title": "Semi-conducteurs : le durcissement des restrictions américaines fait reculer le secteur",
+      "summary": "Les valeurs de l'industrie des puces plient après l'adoption d'un nouveau texte de loi américain limitant les exportations vers Pékin. Ce durcissement géopolitique ravive les craintes de fragmentation du marché mondial.",
       "tldr": [
-        "Lancement de la seconde partie fixé au 6 janvier",
-        "Nouveau visuel, trailer et génériques inédits dévoilés",
-        "Retour d'un monument de l'isekai magique signé CLAMP"
+        "Baisse généralisée des actions de semi-conducteurs suite à de nouvelles restrictions US.",
+        "Législation votée ravivant les tensions commerciales directes entre Washington et Pékin.",
+        "Pression accrue sur les chaînes de valeur technologiques et les revenus internationaux."
       ],
-      "explanation": "Trois collégiennes tokyoïtes téléportées dans le monde mourant de Céphiro doivent réveiller des dieux-runes pour accomplir leur destin de Chevaliers Magiques. La saga poursuit ici sa montée en puissance dramatique au sein d'un univers où la volonté façonne la réalité.\n\nCe second cour doit aborder des arcs narratifs nettement plus sombres et introspectifs, offrant un renouveau visuel moderne à l'une des fresques les plus influentes des années 1990.",
-      "analogy": "Si vous aimez les épopées féeriques mêlant mechas et tragédie chevaleresque, cette renaissance est incontournable.",
-      "takeaway": "Le retour d'une œuvre séminale de la dark fantasy japonaise dans un écrin animé modernisé.",
+      "explanation": "Les marchés technologiques ont réagi négativement à l'adoption d'une nouvelle législation américaine restreignant davantage les exportations de composants et d'équipements de pointe vers la Chine. Les investisseurs craignent une nouvelle contraction des revenus des équipementiers et concepteurs de semi-conducteurs, très exposés au marché asiatique.\n\nCe durcissement réglementaire confirme que la technologie de pointe demeure le cœur de la guerre économique sino-américaine. En limitant les débouchés commerciaux des leaders du secteur, ces mesures alimentent l'incertitude sur la rentabilité à moyen terme et incitent à la prudence sur les valorisations boursières de la tech.",
+      "analogy": "C'est comme fermer un robinet d'irrigation majeur pour une filière agricole : les producteurs les plus rentables perdent subitement une partie de leurs récoltes de vente.",
+      "takeaway": "Les investisseurs doivent intégrer une prime de risque géopolitique structurelle sur l'ensemble de la chaîne des composants électroniques.",
       "tags": [
-        "Animé",
-        "CLAMP",
-        "Magie"
+        "Semi-conducteurs",
+        "Tech",
+        "Bourse"
+      ],
+      "impact": "Fort",
+      "source": "Financial Times Tech",
+      "source_url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+      "published_at": "2026-12-22T21:39:11Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 1,
+      "source_kind": "Presse",
+      "unverified_numbers": [],
+      "related": [
+        {
+          "date": "2026-12-19",
+          "id": "finance-fn7",
+          "title": "Cybersécurité : le rempart boursier gagnant quel que soit le destin de l'IA"
+        },
+        {
+          "date": "2026-12-12",
+          "id": "finance-fn16",
+          "title": "Nvidia efface ses gains boursiers : le retour de Jensen Huang plombé par les soupçons"
+        }
+      ]
+    },
+    {
+      "id": "finance-fn1",
+      "category": "finance",
+      "title": "Vente intrafamiliale à prix cassé : le dilemme patrimonial des parents vieillissants",
+      "summary": "Vendre un bien familial sous le marché à un enfant en difficulté soulève des risques financiers majeurs pour des parents sans couverture dépendance. L'opération fragilise l'équité successorale et la sécurité financière des aînés.",
+      "tldr": [
+        "Céder une maison à prix réduit à un enfant précarise des parents sans assurance dépendance.",
+        "Risque de requalification fiscale et de tensions majeures sur la succession future.",
+        "La solidarité familiale ne doit pas compromettre le financement du grand âge."
+      ],
+      "explanation": "Face à un enfant en précarité, certains parents choisissent de lui céder leur résidence principale avec une forte décote. Mais lorsque ces parents souffrent de pathologies chroniques (comme le diabète ou l'arthrite) et ne disposent d'aucune assurance dépendance, brader leur principal actif immobilier constitue une erreur stratégique qui compromet directement le financement de leurs futurs soins de santé.\n\nSur le plan technique, une telle vente au rabais peut être requalifiée en donation déguisée par le fisc et crée un déséquilibre immédiat avec les autres héritiers. Si les liquidités manquent plus tard pour financer une maison de retraite ou des auxiliaires de vie, ce sont l'ensemble des enfants qui devront combler le déficit au titre de l'obligation alimentaire.",
+      "analogy": "C'est comme vider son propre canot de sauvetage au milieu de la tempête pour alléger un passager : le geste part d'une bonne intention, mais tout le monde risque de couler.",
+      "takeaway": "Avant d'avantager un proche, la préservation du capital santé des aînés doit rester la priorité pour éviter des blocages juridiques et financiers ultérieurs.",
+      "tags": [
+        "Patrimoine",
+        "Succession",
+        "Immobilier"
       ],
       "impact": "Modéré",
+      "source": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "published_at": "2026-12-22T21:45:00Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2,
+      "source_kind": "Presse",
+      "unverified_numbers": [],
+      "related": []
+    },
+    {
+      "id": "culture-cu5",
+      "category": "culture",
+      "title": "The Legend of Zelda : le film live-action dévoile son premier trailer pour avril 2027",
+      "summary": "L'adaptation en prises de vues réelles de la célèbre franchise d'aventure fantastique se montre enfin dans une première bande-annonce officielle. Sa sortie mondiale sur grand écran est désormais fixée au 30 avril 2027.",
+      "tldr": [
+        "Premier trailer officiel dévoilé pour le film live-action The Legend of Zelda.",
+        "Sortie mondiale et française programmée pour le 30 avril 2027.",
+        "L'un des projets d'adaptation de fantasy les plus scrutés du jeu vidéo."
+      ],
+      "explanation": "Nintendo et ses partenaires ont levé le voile sur la toute première bande-annonce du film en prises de vues réelles The Legend of Zelda. Les images confirment la transposition dans un univers cinématographique à grand spectacle de l'épopée d'Hyrule, mêlant magie, quête initiatique et affrontement contre le mal.\n\nLe long-métrage arrivera simultanément dans les salles obscures du monde entier le 30 avril 2027. Cette officialisation fixe le calendrier pour l'une des transpositions d'univers imaginaires les plus attendues de la décennie.",
+      "analogy": "Si vous aimez les grandes épopées de haute fantasy visuelle façon Le Seigneur des Anneaux, surveillez de près cette première incursion d'Hyrule au cinéma.",
+      "takeaway": "Une étape majeure pour l'heroic fantasy grand public : le film sera le véritable test de viabilité des grands mondes vidéoludiques transposés en prises de vues réelles.",
+      "tags": [
+        "Zelda",
+        "Heroic Fantasy",
+        "Cinéma"
+      ],
+      "impact": "Fort",
       "source": "Crunchyroll News FR",
-      "source_url": "https://crunchyroll.com/fr/news/latest/2026/12/21/magic-knight-rayearth-cour-2-trailer-visuel-casting-generiques",
-      "published_at": "2026-12-21T16:10:00Z",
-      "media_type": "Animé",
-      "release_fr": "6 janvier",
-      "universe": "Animé",
+      "source_url": "https://crunchyroll.com/fr/news/latest/2026/12/22/the-legend-of-zelda-film-live-action-trailer-1",
+      "published_at": "2026-12-22T16:25:00Z",
+      "media_type": "Film",
+      "release_fr": "30 avril 2027",
+      "universe": "Fantasy",
       "read_minutes": 1,
       "source_kind": "Officiel",
       "unverified_numbers": [],
@@ -556,148 +499,169 @@
     {
       "id": "culture-cu13",
       "category": "culture",
-      "title": "Tenkaichi : le tournoi d'arts martiaux historique arrive chez Pika",
-      "summary": "Pika Édition publiera le manga historique et survolté Tenkaichi dès le 3 mars 2027 en France. Une fresque sanglante au cœur de l'ère féodale japonaise.",
+      "title": "Sarah J. Maas dépasse le cap historique des 100 millions d'exemplaires vendus",
+      "summary": "Portée par la parution d'Un palais d'Harmonie Brisée, l'autrice américaine franchit le cap des 100 millions de livres écoulés dans le monde. Le sixième tome de sa saga phare a démarré à 1,7 million d'exemplaires dès son premier jour.",
       "tldr": [
-        "Sortie du manga confirmée en librairie pour le 3 mars 2027",
-        "Publication assurée par le catalogue de Pika Édition",
-        "Grand tournoi mortel pour désigner le successeur d'Oda Nobunaga"
+        "Cap des 100 millions de livres vendus franchi en cumulant ses trois séries majeures.",
+        "Démarrage record de 1,7 million d'exemplaires dès le premier jour pour son tome 6.",
+        "Confirmation du statut de phénomène planétaire pour la romantasy moderne."
       ],
-      "explanation": "À l'agonie, Oda Nobunaga décide de léguer le contrôle du Japon au maître du guerrier qui remportera un tournoi sans merci réunissant les plus grandes légendes martiales de l'archipel. Épéistes, lanciers et stratèges s'y affrontent dans des duels à mort d'une intensité rare.\n\nReconnu pour la virtuosité graphique de ses combats et sa tension narrative brute, ce titre s'annonce comme une sortie majeure pour les amateurs de récits épiques et sans concession.",
-      "analogy": "Si vous aimez les affrontements dantesques façon Valkyrie Apocalypse ou Vagabond, réservez votre début d'année.",
-      "takeaway": "Une arrivée très attendue qui promet de secouer le rayon manga d'action historique dès le printemps.",
+      "explanation": "La publication d'Un palais d'Harmonie Brisée, sixième volet de la saga Un palais d'épines et de roses, marque un jalon commercial rare dans l'édition de fantasy. En additionnant les ventes de cette série avec celles de Throne of Glass et Crescent City, Sarah J. Maas franchit officiellement la barre des 100 millions d'ouvrages vendus à l'échelle planétaire.\n\nCe nouvel opus confirme la ferveur des lecteurs avec 1,7 million d'exemplaires écoulés le jour même de sa sortie, précommandes comprises. Cette dynamique illustre l'ampleur prise par l'imaginaire axé sur les intrigues de cour féeriques et la romance épique en librairie.",
+      "analogy": "Si vous suivez l'évolution des sagas littéraires de fantasy capables de mobiliser des millions de lecteurs à l'échelle d'un phénomène Harry Potter, surveillez l'empire bâti par Sarah J. Maas.",
+      "takeaway": "Un signal fort pour l'édition mondiale de l'imaginaire : la fantasy littéraire moderne s'impose désormais comme le moteur économique numéro un des rayons fiction.",
       "tags": [
-        "Manga",
-        "Action",
-        "Arts Martiaux"
+        "Sarah J. Maas",
+        "Littérature",
+        "Fantasy"
+      ],
+      "impact": "Fort",
+      "source": "Elbakin.net",
+      "source_url": "https://www.elbakin.net/news/1924/sarah-j-maas-franchit-le-cap-des-100-millions-de-livres-vendus",
+      "published_at": "2026-12-22T13:51:00Z",
+      "media_type": "Livre",
+      "release_fr": "À confirmer · FR",
+      "universe": "Littérature",
+      "read_minutes": 2,
+      "source_kind": "Blog / communauté",
+      "unverified_numbers": [
+        "1,7",
+        "1,7"
+      ],
+      "related": []
+    },
+    {
+      "id": "culture-cu14",
+      "category": "culture",
+      "title": "Magic Knight Rayearth : la partie 2 du nouvel animé débutera le 6 janvier 2027",
+      "summary": "Le retour à Cephiro se précise avec un trailer officiel dévoilant les nouveaux génériques et les enjeux de la seconde partie. La diffusion reprendra le 6 janvier 2027 dès l'épisode 11.",
+      "tldr": [
+        "Trailer officiel dévoilé pour la partie 2 (Cour 2) de Magic Knight Rayearth.",
+        "Reprise programmée le 6 janvier 2027 à partir de l'épisode 11 sur un total de 21.",
+        "Nouveaux thèmes musicaux signés Polkadot Stingray et FictionJunction YUUKA."
+      ],
+      "explanation": "Après avoir exaucé le vœu tragique de la princesse Emeraude, Hikaru, Umi et Fuu sont de retour à Tokyo, rongées par le doute et le regret. Animées par la volonté de sauver Cephiro, les trois Magic Knights sont renvoyées dans cet autre monde pour découvrir une contrée privée de son Pilier et au bord du gouffre, désormais menacée par trois nations rivales : Autozam, Chizeta et Fahren.\n\nLa seconde partie de cette série de 21 épisodes reprendra le 6 janvier 2027 avec l'épisode 11. Ce trailer annonce un virage plus sombre et politique, soutenu par de nouveaux génériques interprétés par Polkadot Stingray et FictionJunction YUUKA.",
+      "analogy": "Si vous aimez les sagas de portail fantasy et d'épopées magiques classiques remises au goût du jour, surveillez le dénouement de Cephiro.",
+      "takeaway": "À surveiller pour les amateurs d'isekai rétro et d'animation soignée, le récit passant d'une quête initiatique à un conflit géopolitique ouvert.",
+      "tags": [
+        "Magic Knight Rayearth",
+        "Animé",
+        "Isekai"
       ],
       "impact": "Modéré",
-      "source": "Crunchyroll News FR",
-      "source_url": "https://crunchyroll.com/fr/news/latest/2026/12/21/tenkaichi-the-greatest-warrior-under-the-rising-sun-sortie-manga-france-pika",
-      "published_at": "2026-12-21T15:50:00Z",
-      "media_type": "Livre",
-      "release_fr": "3 mars 2027",
-      "universe": "Littérature",
-      "read_minutes": 1,
-      "source_kind": "Officiel",
-      "unverified_numbers": [],
-      "related": []
+      "source": "Adala News",
+      "source_url": "https://adala-news.fr/2026/12/magic-knight-rayearth-partie-2-trailer-officiel-generiques-6-janvier-2027-anime",
+      "published_at": "2026-12-21T17:19:51Z",
+      "media_type": "Animé",
+      "release_fr": "6 janvier 2027",
+      "universe": "Animé",
+      "read_minutes": 2,
+      "source_kind": "Blog / communauté",
+      "unverified_numbers": [
+        "11",
+        "11",
+        "21"
+      ],
+      "related": [
+        {
+          "date": "2026-12-14",
+          "id": "culture-cu11",
+          "title": "The World's Finest Assassin revient pour une saison 2 en janvier"
+        }
+      ]
     },
     {
       "id": "culture-cu22",
       "category": "culture",
-      "title": "The Exorcist: Martyrs : une suite directe au film culte de 1990",
-      "summary": "Le projet The Exorcist: Martyrs mené par Mike Flanagan s'annonce comme un prolongement direct du troisième volet de la franchise. Un virage narratif prometteur pour l'univers horrifique.",
+      "title": "Dungeon Crawler Carl : Taika Waititi réalisera l'adaptation cinématographique",
+      "summary": "Le réalisateur néo-zélandais prend les commandes d'un long-métrage adaptant les romans de fantasy LitRPG de Matt Dinniman. Le projet avance indépendamment de la série en préparation chez Peacock.",
       "tldr": [
-        "Mike Flanagan aux commandes du nouvel opus de la saga",
-        "Lien narratif direct revendiqué avec L'Exorciste 3",
-        "Changement de cap créatif après les déboires des récents opus"
+        "Taika Waititi confirmé à la réalisation du film Dungeon Crawler Carl.",
+        "Une adaptation cinématographique pensée comme distincte de la série Peacock.",
+        "L'un des plus gros succès du genre LitRPG / donjon adapté sur grand écran."
       ],
-      "explanation": "Après des tentatives mitigées de relance, la célèbre saga d'épouvante fait confiance au maître contemporain de la terreur psychologique, Mike Flanagan. Plutôt que de recycler l'intrigue originelle, ce nouveau long-métrage choisit de renouer avec l'atmosphère policière et viscérale de L'Exorciste 3.\n\nCe choix d'ancrage laisse espérer une œuvre exigeante, axée sur la culpabilité, le surnaturel feutré et la noirceur humaine plutôt que sur une simple surenchère de jump scares.",
-      "analogy": "Si vous aimez les terreurs métaphysiques lentes et soignées à la The Haunting of Hill House, gardez un œil attentif sur ce projet.",
-      "takeaway": "Une réhabilitation potentielle d'une franchise légendaire confiée à l'un des cinéastes les plus doués du genre.",
+      "explanation": "Le roman culte de fantasy décalée Dungeon Crawler Carl aura droit à sa propre version sur grand écran, confiée à Taika Waititi. Les premiers éléments indiquent que ce film se positionnera comme une adaptation directe et fidèle de la trame des livres, marquée par son ton absurde, brutal et survivaliste.\n\nFait notable dans la gestion des droits d'adaptation : ce long-métrage est développé indépendamment de la série télévisée commandée par la plateforme Peacock. Le public aura donc droit à deux propositions distinctes basées sur le même univers.",
+      "analogy": "Si vous appréciez l'absurdité sombre et les explorations mortelles de donjons mêlées à l'humour incisif de Waititi, ce projet d'adaptation est à cocher.",
+      "takeaway": "Une confirmation que le sous-genre du LitRPG et des mondes de jeu mortel gagne ses galons auprès des grands studios hollywoodiens.",
       "tags": [
-        "Horreur",
-        "Cinéma",
-        "Mike Flanagan"
+        "Dungeon Crawler Carl",
+        "Taika Waititi",
+        "Fantasy"
       ],
-      "impact": "Veille",
+      "impact": "Modéré",
       "source": "Reactor Fantasy",
-      "source_url": "https://reactormag.com/mike-flanagans-the-exorcist-martyrs-sequel",
-      "published_at": "2026-12-21T18:24:12Z",
+      "source_url": "https://reactormag.com/taika-waititi-direct-dungeon-crawler-carl-movie",
+      "published_at": "2026-12-21T19:51:07Z",
       "media_type": "Film",
       "release_fr": "À confirmer · FR",
-      "universe": "Cinéma",
+      "universe": "Imaginaire / SFFF",
       "read_minutes": 1,
       "source_kind": "Blog / communauté",
-      "unverified_numbers": [
-        "1990"
-      ],
+      "unverified_numbers": [],
       "related": []
     }
   ],
   "pipeline_stats": {
     "feeds_total": 33,
-    "feeds_ok": 30,
-    "raw_items_scanned": 419,
+    "feeds_ok": 31,
+    "raw_items_scanned": 422,
     "candidates_triaged": 104,
-    "articles_published": 17,
+    "articles_published": 16,
     "triage_model": "gemini-flash-lite-latest",
     "writer_model": "gemini-flash-latest",
-    "prompt_tokens": 26751,
-    "completion_tokens": 15231,
-    "total_tokens": 62373,
-    "estimated_cost_usd": 0.04217,
+    "prompt_tokens": 18778,
+    "completion_tokens": 10495,
+    "total_tokens": 39102,
+    "estimated_cost_usd": 0.02794,
     "stages": [
       {
         "stage": "1 · Curateur",
         "role": "Triage, dédoublonnage et sélection des sujets à fort signal",
         "model": "gemini-flash-lite-latest",
-        "prompt_tokens": 7997,
-        "completion_tokens": 815,
-        "total_tokens": 8812,
-        "duration_ms": 2266,
-        "estimated_cost_usd": 0.001126
+        "prompt_tokens": 8285,
+        "completion_tokens": 806,
+        "total_tokens": 9091,
+        "duration_ms": 2286,
+        "estimated_cost_usd": 0.001151
       },
       {
         "stage": "3a · Rédacteur Tech",
         "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 3896,
-        "completion_tokens": 2801,
-        "total_tokens": 12084,
-        "duration_ms": 60538,
-        "estimated_cost_usd": 0.008171
+        "prompt_tokens": 3773,
+        "completion_tokens": 1811,
+        "total_tokens": 11961,
+        "duration_ms": 57724,
+        "estimated_cost_usd": 0.005659
       },
       {
         "stage": "3a · Rédacteur Tech",
         "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 3896,
-        "completion_tokens": 2036,
-        "total_tokens": 12084,
-        "duration_ms": 60048,
-        "estimated_cost_usd": 0.006259
-      },
-      {
-        "stage": "3a · Rédacteur Tech",
-        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
-        "model": "gemini-flash-latest",
-        "prompt_tokens": 3896,
-        "completion_tokens": 2004,
-        "total_tokens": 12084,
-        "duration_ms": 57532,
-        "estimated_cost_usd": 0.006179
-      },
-      {
-        "stage": "3a · Rédacteur Tech",
-        "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
-        "model": "gemini-3.5-flash",
-        "prompt_tokens": 3896,
-        "completion_tokens": 4410,
-        "total_tokens": 10137,
-        "duration_ms": 37448,
-        "estimated_cost_usd": 0.012194
+        "prompt_tokens": 3773,
+        "completion_tokens": 4806,
+        "total_tokens": 11603,
+        "duration_ms": 58286,
+        "estimated_cost_usd": 0.013147
       },
       {
         "stage": "3b · Rédacteur Finance & Culture",
         "role": "Décryptage marchés & radar sorties France (fantasy, imaginaire, livres, films & animés)",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 1729,
-        "completion_tokens": 3006,
-        "total_tokens": 5572,
-        "duration_ms": 28240,
-        "estimated_cost_usd": 0.008034
+        "prompt_tokens": 1596,
+        "completion_tokens": 2925,
+        "total_tokens": 4949,
+        "duration_ms": 26342,
+        "estimated_cost_usd": 0.007791
       },
       {
         "stage": "4 · Rédacteur en Chef",
         "role": "Titre de Une, chapeau exécutif et 3 points clés avant le stand-up",
         "model": "gemini-flash-lite-latest",
-        "prompt_tokens": 1441,
-        "completion_tokens": 159,
-        "total_tokens": 1600,
-        "duration_ms": 1105,
-        "estimated_cost_usd": 0.000208
+        "prompt_tokens": 1351,
+        "completion_tokens": 147,
+        "total_tokens": 1498,
+        "duration_ms": 866,
+        "estimated_cost_usd": 0.000194
       }
     ]
   }
