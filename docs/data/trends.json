@@ -1,36 +1,42 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "window_days": 30,
   "top": [
     {
       "tag": "Java",
-      "count": 24,
-      "days": 10,
+      "count": 26,
+      "days": 11,
       "category": "java"
     },
     {
       "tag": "Architecture",
-      "count": 21,
-      "days": 10,
+      "count": 25,
+      "days": 11,
       "category": "tech-lead"
     },
     {
       "tag": "Performance",
-      "count": 16,
-      "days": 9,
+      "count": 17,
+      "days": 10,
       "category": "java"
     },
     {
       "tag": "Sécurité",
-      "count": 15,
-      "days": 9,
+      "count": 16,
+      "days": 10,
       "category": "ia"
     },
     {
       "tag": "Fantasy",
-      "count": 11,
-      "days": 7,
+      "count": 13,
+      "days": 8,
       "category": "culture"
+    },
+    {
+      "tag": "IA",
+      "count": 21,
+      "days": 7,
+      "category": "finance"
     },
     {
       "tag": "OpenAI",
@@ -45,16 +51,16 @@
       "category": "culture"
     },
     {
-      "tag": "IA",
-      "count": 20,
-      "days": 6,
-      "category": "finance"
+      "tag": "Cinéma",
+      "count": 9,
+      "days": 7,
+      "category": "culture"
     },
     {
-      "tag": "Cinéma",
-      "count": 8,
+      "tag": "DevOps",
+      "count": 7,
       "days": 6,
-      "category": "culture"
+      "category": "tech-lead"
     },
     {
       "tag": "Cloud",
@@ -69,27 +75,21 @@
       "category": "finance"
     },
     {
+      "tag": "Bourse",
+      "count": 6,
+      "days": 6,
+      "category": "finance"
+    },
+    {
       "tag": "Manga",
       "count": 6,
       "days": 6,
       "category": "culture"
     },
     {
-      "tag": "DevOps",
-      "count": 6,
-      "days": 5,
-      "category": "tech-lead"
-    },
-    {
-      "tag": "Bourse",
-      "count": 5,
-      "days": 5,
-      "category": "finance"
-    },
-    {
       "tag": "Agents IA",
-      "count": 6,
-      "days": 4,
+      "count": 8,
+      "days": 5,
       "category": "ia"
     }
   ]
