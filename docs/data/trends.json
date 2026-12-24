@@ -1,60 +1,66 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "window_days": 30,
   "top": [
     {
       "tag": "Java",
-      "count": 26,
-      "days": 11,
+      "count": 27,
+      "days": 12,
       "category": "java"
     },
     {
       "tag": "Architecture",
-      "count": 25,
-      "days": 11,
+      "count": 27,
+      "days": 12,
       "category": "tech-lead"
     },
     {
       "tag": "Performance",
-      "count": 17,
-      "days": 10,
+      "count": 18,
+      "days": 11,
       "category": "java"
     },
     {
       "tag": "Sécurité",
-      "count": 16,
-      "days": 10,
+      "count": 17,
+      "days": 11,
       "category": "ia"
     },
     {
       "tag": "Fantasy",
-      "count": 13,
-      "days": 8,
+      "count": 16,
+      "days": 9,
       "category": "culture"
     },
     {
       "tag": "IA",
-      "count": 21,
-      "days": 7,
+      "count": 22,
+      "days": 8,
       "category": "finance"
     },
     {
+      "tag": "Animé",
+      "count": 12,
+      "days": 8,
+      "category": "culture"
+    },
+    {
       "tag": "OpenAI",
-      "count": 11,
-      "days": 7,
+      "count": 12,
+      "days": 8,
       "category": "ia"
     },
     {
-      "tag": "Animé",
-      "count": 10,
-      "days": 7,
+      "tag": "Cinéma",
+      "count": 11,
+      "days": 8,
       "category": "culture"
     },
     {
-      "tag": "Cinéma",
-      "count": 9,
+      "tag": "Semi-conducteurs",
+      "count": 7,
       "days": 7,
-      "category": "culture"
+      "category": "finance"
     },
     {
       "tag": "DevOps",
@@ -69,28 +75,22 @@
       "category": "tech-lead"
     },
     {
-      "tag": "Semi-conducteurs",
+      "tag": "Cloudflare",
+      "count": 7,
+      "days": 6,
+      "category": "tech-lead"
+    },
+    {
+      "tag": "Gemini",
       "count": 6,
       "days": 6,
-      "category": "finance"
+      "category": "ia"
     },
     {
       "tag": "Bourse",
       "count": 6,
       "days": 6,
       "category": "finance"
-    },
-    {
-      "tag": "Manga",
-      "count": 6,
-      "days": 6,
-      "category": "culture"
-    },
-    {
-      "tag": "Agents IA",
-      "count": 8,
-      "days": 5,
-      "category": "ia"
     }
   ]
 }
