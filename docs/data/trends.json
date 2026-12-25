@@ -1,47 +1,53 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "window_days": 30,
   "top": [
     {
       "tag": "Java",
-      "count": 27,
-      "days": 12,
+      "count": 30,
+      "days": 13,
       "category": "java"
     },
     {
       "tag": "Architecture",
-      "count": 27,
-      "days": 12,
+      "count": 30,
+      "days": 13,
       "category": "tech-lead"
     },
     {
       "tag": "Performance",
-      "count": 18,
-      "days": 11,
+      "count": 20,
+      "days": 12,
       "category": "java"
     },
     {
       "tag": "Sécurité",
-      "count": 17,
-      "days": 11,
+      "count": 18,
+      "days": 12,
       "category": "ia"
     },
     {
       "tag": "Fantasy",
-      "count": 16,
-      "days": 9,
+      "count": 18,
+      "days": 10,
       "category": "culture"
     },
     {
       "tag": "IA",
-      "count": 22,
-      "days": 8,
+      "count": 25,
+      "days": 9,
       "category": "finance"
     },
     {
       "tag": "Animé",
+      "count": 15,
+      "days": 9,
+      "category": "culture"
+    },
+    {
+      "tag": "Cinéma",
       "count": 12,
-      "days": 8,
+      "days": 9,
       "category": "culture"
     },
     {
@@ -51,25 +57,31 @@
       "category": "ia"
     },
     {
-      "tag": "Cinéma",
-      "count": 11,
-      "days": 8,
-      "category": "culture"
-    },
-    {
       "tag": "Semi-conducteurs",
-      "count": 7,
-      "days": 7,
+      "count": 8,
+      "days": 8,
       "category": "finance"
     },
     {
-      "tag": "DevOps",
-      "count": 7,
-      "days": 6,
+      "tag": "Cloud",
+      "count": 8,
+      "days": 7,
       "category": "tech-lead"
     },
     {
-      "tag": "Cloud",
+      "tag": "Manga",
+      "count": 7,
+      "days": 7,
+      "category": "culture"
+    },
+    {
+      "tag": "Cybersécurité",
+      "count": 8,
+      "days": 6,
+      "category": "ia"
+    },
+    {
+      "tag": "DevOps",
       "count": 7,
       "days": 6,
       "category": "tech-lead"
@@ -79,18 +91,6 @@
       "count": 7,
       "days": 6,
       "category": "tech-lead"
-    },
-    {
-      "tag": "Gemini",
-      "count": 6,
-      "days": 6,
-      "category": "ia"
-    },
-    {
-      "tag": "Bourse",
-      "count": 6,
-      "days": 6,
-      "category": "finance"
     }
   ]
 }
