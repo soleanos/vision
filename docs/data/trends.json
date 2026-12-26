@@ -1,47 +1,47 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "window_days": 30,
   "top": [
     {
-      "tag": "Java",
-      "count": 30,
-      "days": 13,
-      "category": "java"
-    },
-    {
       "tag": "Architecture",
-      "count": 30,
-      "days": 13,
+      "count": 34,
+      "days": 14,
       "category": "tech-lead"
     },
     {
+      "tag": "Java",
+      "count": 33,
+      "days": 14,
+      "category": "java"
+    },
+    {
       "tag": "Performance",
-      "count": 20,
-      "days": 12,
+      "count": 23,
+      "days": 13,
       "category": "java"
     },
     {
       "tag": "Sécurité",
-      "count": 18,
-      "days": 12,
+      "count": 20,
+      "days": 13,
       "category": "ia"
     },
     {
       "tag": "Fantasy",
-      "count": 18,
-      "days": 10,
+      "count": 20,
+      "days": 11,
       "category": "culture"
     },
     {
       "tag": "IA",
-      "count": 25,
-      "days": 9,
+      "count": 28,
+      "days": 10,
       "category": "finance"
     },
     {
       "tag": "Animé",
-      "count": 15,
-      "days": 9,
+      "count": 18,
+      "days": 10,
       "category": "culture"
     },
     {
@@ -51,21 +51,21 @@
       "category": "culture"
     },
     {
+      "tag": "Semi-conducteurs",
+      "count": 9,
+      "days": 9,
+      "category": "finance"
+    },
+    {
       "tag": "OpenAI",
       "count": 12,
       "days": 8,
       "category": "ia"
     },
     {
-      "tag": "Semi-conducteurs",
-      "count": 8,
-      "days": 8,
-      "category": "finance"
-    },
-    {
       "tag": "Cloud",
-      "count": 8,
-      "days": 7,
+      "count": 9,
+      "days": 8,
       "category": "tech-lead"
     },
     {
@@ -75,6 +75,12 @@
       "category": "culture"
     },
     {
+      "tag": "JVM",
+      "count": 7,
+      "days": 7,
+      "category": "java"
+    },
+    {
       "tag": "Cybersécurité",
       "count": 8,
       "days": 6,
@@ -82,12 +88,6 @@
     },
     {
       "tag": "DevOps",
-      "count": 7,
-      "days": 6,
-      "category": "tech-lead"
-    },
-    {
-      "tag": "Cloudflare",
       "count": 7,
       "days": 6,
       "category": "tech-lead"
