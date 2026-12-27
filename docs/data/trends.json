@@ -1,35 +1,35 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "window_days": 30,
   "top": [
     {
       "tag": "Architecture",
-      "count": 34,
-      "days": 14,
+      "count": 36,
+      "days": 15,
       "category": "tech-lead"
     },
     {
       "tag": "Java",
-      "count": 33,
-      "days": 14,
+      "count": 35,
+      "days": 15,
       "category": "java"
     },
     {
       "tag": "Performance",
-      "count": 23,
-      "days": 13,
+      "count": 24,
+      "days": 14,
       "category": "java"
     },
     {
       "tag": "Sécurité",
-      "count": 20,
-      "days": 13,
+      "count": 23,
+      "days": 14,
       "category": "ia"
     },
     {
       "tag": "Fantasy",
-      "count": 20,
-      "days": 11,
+      "count": 21,
+      "days": 12,
       "category": "culture"
     },
     {
@@ -45,6 +45,12 @@
       "category": "culture"
     },
     {
+      "tag": "OpenAI",
+      "count": 13,
+      "days": 9,
+      "category": "ia"
+    },
+    {
       "tag": "Cinéma",
       "count": 12,
       "days": 9,
@@ -55,12 +61,6 @@
       "count": 9,
       "days": 9,
       "category": "finance"
-    },
-    {
-      "tag": "OpenAI",
-      "count": 12,
-      "days": 8,
-      "category": "ia"
     },
     {
       "tag": "Cloud",
@@ -81,16 +81,16 @@
       "category": "java"
     },
     {
-      "tag": "Cybersécurité",
-      "count": 8,
+      "tag": "Agents IA",
+      "count": 10,
       "days": 6,
       "category": "ia"
     },
     {
-      "tag": "DevOps",
-      "count": 7,
+      "tag": "Cybersécurité",
+      "count": 8,
       "days": 6,
-      "category": "tech-lead"
+      "category": "ia"
     }
   ]
 }
