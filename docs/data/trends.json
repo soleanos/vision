@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-29",
   "window_days": 30,
   "top": [
     {
       "tag": "Architecture",
-      "count": 36,
-      "days": 15,
+      "count": 38,
+      "days": 16,
       "category": "tech-lead"
     },
     {
@@ -15,27 +15,27 @@
       "category": "java"
     },
     {
-      "tag": "Performance",
-      "count": 24,
-      "days": 14,
-      "category": "java"
-    },
-    {
       "tag": "Sécurité",
-      "count": 23,
-      "days": 14,
+      "count": 26,
+      "days": 15,
       "category": "ia"
     },
     {
+      "tag": "Performance",
+      "count": 25,
+      "days": 15,
+      "category": "java"
+    },
+    {
       "tag": "Fantasy",
-      "count": 21,
-      "days": 12,
+      "count": 22,
+      "days": 13,
       "category": "culture"
     },
     {
       "tag": "IA",
-      "count": 28,
-      "days": 10,
+      "count": 29,
+      "days": 11,
       "category": "finance"
     },
     {
@@ -45,22 +45,22 @@
       "category": "culture"
     },
     {
-      "tag": "OpenAI",
-      "count": 13,
-      "days": 9,
-      "category": "ia"
-    },
-    {
       "tag": "Cinéma",
-      "count": 12,
-      "days": 9,
+      "count": 14,
+      "days": 10,
       "category": "culture"
     },
     {
       "tag": "Semi-conducteurs",
-      "count": 9,
-      "days": 9,
+      "count": 10,
+      "days": 10,
       "category": "finance"
+    },
+    {
+      "tag": "OpenAI",
+      "count": 13,
+      "days": 9,
+      "category": "ia"
     },
     {
       "tag": "Cloud",
@@ -69,22 +69,22 @@
       "category": "tech-lead"
     },
     {
-      "tag": "Manga",
-      "count": 7,
-      "days": 7,
-      "category": "culture"
-    },
-    {
       "tag": "JVM",
-      "count": 7,
-      "days": 7,
+      "count": 8,
+      "days": 8,
       "category": "java"
     },
     {
       "tag": "Agents IA",
-      "count": 10,
-      "days": 6,
+      "count": 11,
+      "days": 7,
       "category": "ia"
+    },
+    {
+      "tag": "Manga",
+      "count": 7,
+      "days": 7,
+      "category": "culture"
     },
     {
       "tag": "Cybersécurité",

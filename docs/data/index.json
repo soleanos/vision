@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-27T21:16:33Z",
-  "latest": "2026-12-27",
+  "updated_at": "2026-12-29T00:52:15Z",
+  "latest": "2026-12-29",
   "editions": [
+    {
+      "date": "2026-12-29",
+      "date_label": "Mardi 29 décembre 2026",
+      "edition_number": 16,
+      "headline": "Sécurité des agents IA, résilience des infrastructures et tensions",
+      "article_count": 17,
+      "read_minutes": 12,
+      "file": "data/editions/2026-12-29.json"
+    },
     {
       "date": "2026-12-27",
       "date_label": "Dimanche 27 décembre 2026",
