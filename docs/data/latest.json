@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-29",
-  "date_label": "Mardi 29 décembre 2026",
-  "generated_at": "2026-12-29T00:52:15Z",
-  "edition_number": 16,
-  "headline": "Sécurité des agents IA, résilience des infrastructures et tensions",
-  "lead": "Entre limites avérées des agents autonomes et failles de registres, la production exige rigueur architecturale et contrôle strict des flux.",
+  "date": "2026-12-30",
+  "date_label": "Mercredi 30 décembre 2026",
+  "generated_at": "2026-12-30T22:41:35Z",
+  "edition_number": 17,
+  "headline": "Infrastructures cloud, modèles d'IA générative et diversification",
+  "lead": "Entre migration massive de données, nouvelles architectures logicielles et investissements massifs dans les actifs tangibles, les organisations consolident leurs fondations techniques.",
   "standup_brief": [
-    "Les agents de code échouent sans architecture précise.",
-    "Ansible Galaxy hors-ligne après une compromission.",
-    "Grab restructure son cache pour éviter les pannes en cascade."
+    "ByteDance et Alibaba dévoilent des avancées majeures en modélisation 3D et édition d'images.",
+    "Uber achève la migration sans coupure de son data lake de 750 pétaoctets vers Google Cloud.",
+    "Les milliardaires de la tech investissent massivement dans les franchises sportives."
   ],
-  "total_read_minutes": 12,
-  "full_read_minutes": 27,
+  "total_read_minutes": 15,
+  "full_read_minutes": 33,
   "counts": {
     "ia": 4,
     "java": 3,
@@ -22,60 +22,55 @@
   },
   "articles": [
     {
-      "id": "ia-ia1",
+      "id": "ia-ia10",
       "category": "ia",
-      "title": "Senior SWE-bench : pourquoi le vibe coding échoue face aux vraies tâches",
-      "summary": "Le nouveau benchmark Senior SWE-bench démontre que les agents de code peinent dès que les consignes deviennent concises. Ajouter des indications d'architecture permet de faire bondir le taux de réussite de près de 25 %.",
+      "title": "SeedWorld : le modèle de monde 4D programmable signé ByteDance",
+      "summary": "ByteDance dévoile SeedWorld, un modèle de monde capable de générer des scènes 3D interactives avec physique et son. L'environnement permet aux utilisateurs de piloter les caméras, la trajectoire des objets et la causalité des événements.",
       "tldr": [
-        "Les benchmarks habituels fournissent trop d'indices pré-mâchés (noms de fichiers et de fonctions).",
-        "Senior SWE-bench divise par quatre la taille des consignes pour coller aux vrais tickets de seniors.",
-        "Guider l'agent sur la conception augmente les solutions valides de 24,6 % en moyenne."
+        "Génère des scènes 3D interactives intégrant la physique, le son et le temps.",
+        "Contrôle programmable précis des objets, des caméras et des déclencheurs d'événements.",
+        "Améliore l'apprentissage et le taux de succès des robots réels testés en simulation."
       ],
-      "explanation": "Les bancs d'essai populaires comme SWE-bench placent souvent les modèles de langage dans des conditions de laboratoire idéales : ils précisent d'emblée les fichiers à modifier, les méthodes cibles et des indices explicites sur l'origine du bug. Dans la réalité d'un projet d'entreprise, un ticket d'incident rédigé par un développeur expérimenté est bien plus succinct.\n\nLe benchmark Senior SWE-bench recrée ces conditions réelles avec des descriptions 74 % plus courtes que la moyenne. Les résultats montrent que les modèles s'effondrent face à des consignes vagues. En revanche, dès que l'on injecte des indications claires sur la conception logicielle et la méthode de diagnostic, le taux de solutions fonctionnelles grimpe en flèche.\n\nL'augmentation de la puissance de calcul allouée au raisonnement apporte également un gain mesurable de 11,6 points de réussite. Cependant, cette force brute n'améliore pas la qualité structurelle du code produit, confirmant qu'un cadrage architectural précis reste indispensable.",
-      "analogy": "Donner un prompt vague à une IA, c'est commander 'un meuble de rangement' à un artisan sans fournir de plan : vous risquez d'obtenir un tabouret bancal au lieu d'une armoire fonctionnelle.",
-      "takeaway": "Soignez le contexte métier et l'architecture dans vos prompts plutôt que de tout miser sur l'improvisation ou la puissance brute du modèle.",
+      "explanation": "Contrairement aux générateurs vidéo classiques qui hallucinent les images à partir de texte sans saisir la logique de l'espace, SeedWorld se comporte comme un moteur physique génératif. L'utilisateur peut démarrer d'un croquis, d'une image ou d'un volume 3D, puis définir explicitement les lois du mouvement et les conditions d'interaction.\n\nCe simulateur programmable résout le principal défaut des modèles purement textuels : l'incohérence mécanique dans la durée. En garantissant que les objets réagissent selon des règles déterministes, ByteDance offre un banc d'essai virtuel crédible. Les premiers retours montrent d'ailleurs un transfert direct de compétences vers la robotique physique.",
+      "analogy": "C'est comme passer d'un simple dessin animé où les décors bougent en trompe-l'œil à un moteur de jeu vidéo où vous programmez la gravité avant de lâcher vos robots sur le terrain.",
+      "takeaway": "L'entraînement d'agents autonomes et de robots bascule progressivement vers des jumeaux numériques génératifs programmables, réduisant drastiquement les coûts de prototypage physique.",
       "tags": [
-        "IA",
-        "Génie Logiciel",
-        "Benchmarking"
+        "Robotique",
+        "Modèle de monde"
       ],
       "impact": "Fort",
       "source": "The Decoder",
-      "source_url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
-      "published_at": "2026-12-28T18:41:12Z",
+      "source_url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds",
+      "published_at": "2026-12-30T14:46:24Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
       "source_kind": "Presse",
-      "unverified_numbers": [
-        "25",
-        "24,6"
-      ],
+      "unverified_numbers": [],
       "related": []
     },
     {
-      "id": "ia-ia7",
+      "id": "ia-ia16",
       "category": "ia",
-      "title": "Agents autonomes : les utilisateurs risquent d'assumer les erreurs légales",
-      "summary": "Le principe juridique de mandat pourrait rendre les entreprises responsables des actes illégaux de leurs agents IA. Déléguer entièrement l'exécution technique n'exonère pas le donneur d'ordre en cas de litige contractuel.",
+      "title": "Alphabet qualifie de matériel le vol de code source de Gemini",
+      "summary": "Un pirate a infiltré un environnement de test d'Alphabet pour dérober le code de Gemini 4 Hydrogen et Carbon. L'entreprise a signalé l'incident à la SEC, tandis que le FBI mène l'enquête.",
       "tldr": [
-        "Un utilisateur peut être considéré comme le mandant principal des actions de son agent.",
-        "Les contrats signés ou les infractions commises par l'agent engagent directement le donneur d'ordre.",
-        "Le manque de visibilité sur le moteur de l'éditeur ne protège pas face aux tribunaux."
+        "Intrusion réussie fin décembre via les identifiants compromis d'un employé.",
+        "Code source des modèles Gemini 4 Hydrogen et Carbon copié depuis un environnement de test.",
+        "Incertitude sur le vol des poids du modèle, qui permettraient d'outrepasser les sécurités."
       ],
-      "explanation": "La promesse des agents autonomes consiste à définir un objectif final en laissant le logiciel déterminer seul la séquence d'actions pour l'atteindre. Cependant, ce désengagement opérationnel pose un défi juridique majeur dès lors que l'agent prend des initiatives imprévues dans le monde réel.\n\nEn droit américain, la doctrine du mandat stipule que si vous êtes qualifié de donneur d'ordre principal, les engagements pris par votre intermédiaire vous lient directement. Des tiers lésés peuvent légitimement vous poursuivre pour les manquements, fautes contractuelles ou violations commises par l'agent.\n\nMême si l'éditeur du modèle garde la main sur les rouages techniques de la solution, vous demeurez responsable des effets de bord opérationnels. L'autonomie totale sans garde-fous stricts expose donc les organisations à des risques financiers et légaux directs.",
-      "analogy": "Si vous donnez votre carte bancaire à un coursier avec pour consigne 'achète ce qu'il faut pour repeindre le salon' et qu'il dévalise le magasin, c'est vous qui devez régler la facture.",
-      "takeaway": "Implémentez toujours des validations humaines obligatoires pour les opérations d'agents touchant à des budgets ou des signatures contractuelles.",
+      "explanation": "L'attaquant a profité d'identifiants légitimes pour pénétrer un cluster de test cloud isolé avant que l'accès ne soit révoqué par les équipes de sécurité. Si Google assure qu'aucune altération de modèle ni complicité interne n'ont été détectées, Alphabet a tout de même classé l'incident comme matériel auprès des autorités financières.\n\nLa question critique reste celle des poids des modèles : le code source à lui seul ne suffit pas à recréer Gemini sans les téraoctets de paramètres issus de l'entraînement. En revanche, si ces poids ont fuité, des acteurs malveillants pourraient faire tourner le modèle sans les garde-fous imposés par Google pour orchestrer des attaques automatisées.",
+      "analogy": "C'est un peu comme si un cambrioleur avait dérobé les plans techniques d'un coffre-fort haute sécurité : il n'a pas encore la clé, mais il connaît désormais chaque engrenage interne.",
+      "takeaway": "Les environnements de test et de pré-production d'IA doivent bénéficier du même niveau de cloisonnement et d'authentification stricte que les serveurs de production.",
       "tags": [
-        "Agents IA",
-        "Droit",
+        "Sécurité",
         "Gouvernance"
       ],
       "impact": "Fort",
       "source": "The Decoder",
-      "source_url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them",
-      "published_at": "2026-12-28T15:14:57Z",
+      "source_url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+      "published_at": "2026-12-30T10:08:23Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
@@ -85,220 +80,229 @@
       "related": []
     },
     {
-      "id": "ia-ia5",
+      "id": "ia-ia12",
       "category": "ia",
-      "title": "Anthropic retire un module de télémétrie jugé trop intrusif dans Claude Desktop",
-      "summary": "Anthropic a désactivé le composant interne Umber Finch après la découverte de collectes poussées de données matérielles. Destiné à contrer la fraude, l'outil scrutait plus de 130 paramètres système sans transparence suffisante.",
+      "title": "Qwen-Image-3.5 : l'édition d'images sans dégradation sur 100 étapes",
+      "summary": "Alibaba présente Qwen-Image-3.5, un modèle d'édition d'images capable d'enchaîner plus de 100 modifications successives. Les zones non ciblées restent intactes au pixel près tout au long de la chaîne d'instructions.",
       "tldr": [
-        "Le module Umber Finch effectuait 153 requêtes système et relevait 136 champs d'informations.",
-        "Des identifiants matériels, des états réseau et l'activité des périphériques étaient tracés.",
-        "Anthropic a coupé la fonctionnalité en promettant plus de clarté sur ses outils anti-abus."
+        "Maintient une précision au pixel près sur plus de 100 modifications consécutives.",
+        "Préserve rigoureusement les parties non ciblées, comme le visage lors de changements de tenue.",
+        "Accepte jusqu'à 10 images de référence par requête pour mixer plusieurs sources."
       ],
-      "explanation": "L'analyse hors-ligne de la version Windows de Claude Desktop par un membre de la communauté a mis en lumière un module nommé Umber Finch. Ce composant réalisait plus de 150 vérifications système pour compiler des dizaines d'informations : identifiants de la machine, configuration réseau et dynamiques d'usage du clavier et de la souris.\n\nFace aux inquiétudes sur la vie privée et la sécurité des postes de travail, Anthropic a clarifié la finalité de cette sonde. Selon Addy Osmani, le dispositif visait uniquement à repérer les fermes de comptes illégitimes et la revente automatisée d'accès, sans jamais lire le contenu des échanges de texte.\n\nL'entreprise a rapidement désactivé le module sur les comptes ciblés. Cet incident rappelle que les frontières entre protection légitime contre les abus de service et collecte disproportionnée de données locales restent particulièrement sensibles.",
-      "analogy": "C'est comme un vigile qui relèverait la marque de vos chaussures et votre démarche à l'entrée d'un café pour vérifier que vous n'êtes pas un fraudeur récidiviste.",
-      "takeaway": "Vérifiez les autorisations et auditez régulièrement la télémétrie des applications desktop d'IA installées sur vos machines d'entreprise.",
+      "explanation": "L'édition d'images par IA souffre traditionnellement d'un effet de dérive : dès que l'on applique plusieurs retouches d'affilée, l'arrière-plan ou les traits du sujet se déforment. Qwen-Image-3.5 résout ce problème en introduisant un verrouillage spatial strict des zones à préserver.\n\nDans ses démonstrations, le modèle parvient à changer 500 fois la tenue de la Joconde sans altérer son sourire ni la pose de ses mains, ou encore à déplacer des caisses pas à pas dans un jeu de Sokoban en gardant en mémoire l'état exact du plateau. Il devient possible de construire des pipelines graphiques séquentiels sans perte de fidélité.",
+      "analogy": "C'est comme travailler avec des calques Photoshop parfaits où chaque coup de pinceau n'affecte que le détail visé sans jamais baver sur le reste du dessin.",
+      "takeaway": "Cette stabilité ouvre enfin la voie à des interfaces utilisateur graphiques où l'on affine un visuel par étapes conversationnelles successives sans devoir tout régénérer depuis zéro.",
       "tags": [
-        "Sécurité",
-        "Vie Privée",
-        "Claude"
+        "Vision",
+        "Génération d'images"
       ],
       "impact": "Modéré",
       "source": "The Decoder",
-      "source_url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
-      "published_at": "2026-12-28T15:38:17Z",
+      "source_url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+      "published_at": "2026-12-30T13:26:54Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
       "source_kind": "Presse",
       "unverified_numbers": [
-        "130",
-        "136"
+        "100",
+        "100",
+        "100"
       ],
       "related": []
     },
     {
-      "id": "ia-ia9",
+      "id": "ia-ia20",
       "category": "ia",
-      "title": "Google interdit l'accès non autorisé des agents IA à ses régies publicitaires",
-      "summary": "À partir de janvier 2027, Google Ad Manager interdira formellement les agents IA et navigateurs autonomes non validés. L'écosystème publicitaire resserre ses règles pour endiguer les modifications non supervisées.",
+      "title": "Programme de Langlands : une preuve titanesque assistée par l'IA",
+      "summary": "Un dépôt anonyme de 18 millions de lignes de code propose une preuve formelle élargissant le programme de Langlands. Des mathématiciens vérifient actuellement ces travaux qui relient géométrie et arithmétique.",
       "tldr": [
-        "Google Ad Manager et Display & Video 360 exigeront une permission explicite dès janvier 2027.",
-        "Les scripts autonomes modifiant des campagnes sans autorisation préalable seront proscrits.",
-        "Google Ads maintient quant à lui des accès encadrés via ses API officielles."
+        "Dépôt GitHub colossal de 18 millions de lignes de code et 100 Go de données.",
+        "Preuve formelle élargissant la passerelle entre géométrie et nombres de Langlands.",
+        "Vérification indépendante en cours au MIT à l'aide d'IA, sans erreur trouvée à ce stade."
       ],
-      "explanation": "Google a officialisé une mise à jour de ses règles relatives aux activités interdites sur ses plateformes de gestion publicitaire, dont Google Ad Manager et Display & Video 360. Dès le début de l'année 2027, tout accès automatisé via des agents logiciels autonomes nécessitera un accord contractuel explicite.\n\nCette mesure vise à empêcher les outils de navigation autonome de lire ou de modifier sans surveillance des campagnes, des budgets ou des données analytiques sensibles. Les plateformes publicitaires cherchent à assainir le trafic et à prévenir les fraudes ou les dérèglements massifs d'enchères.\n\nÀ l'inverse, l'écosystème Google Ads classique n'adopte pas d'interdiction aveugle mais continue de privilégier ses interfaces de programmation dédiées. L'objectif consiste à canaliser les agents intelligents dans des tunnels API sécurisés et strictement monitorés plutôt que sur les consoles web.",
-      "analogy": "C'est comme un gestionnaire d'immeuble qui condamne les accès dérobés et oblige désormais chaque robot de livraison à badger à l'accueil officiel.",
-      "takeaway": "Bannissez les bots d'automatisation d'interface non documentés sur les consoles cloud critiques et basculez impérativement sur les API officielles.",
+      "explanation": "Le programme de Langlands, souvent qualifié de grande théorie unifiée des mathématiques, cherche à traduire des problèmes arithmétiques très ardus en questions de géométrie symétrique plus faciles à résoudre. Cette preuve anonyme affirme démontrer cette équivalence sur un spectre de cas bien plus large qu'auparavant.\n\nL'ampleur de la démonstration, rédigée sous forme de code formel vérifiable par machine, dépasse les capacités de relecture d'un être humain seul. Des chercheurs du MIT utilisent eux-mêmes des outils d'IA pour auditer pas à pas les 18 millions de lignes, inaugurant une nouvelle ère de validation mathématique automatisée.",
+      "analogy": "Imaginez un pont gigantesque reliant deux continents jusqu'ici séparés : sa structure compte des millions de poutres d'acier qu'un inspecteur robotique vérifie rivet par rivet.",
+      "takeaway": "L'IA passe du statut d'outil d'assistance rédactionnelle à celui de compilateur de preuves formelles complexes, transformant la recherche théorique en ingénierie logicielle.",
       "tags": [
-        "Automatisation",
-        "Sécurité",
-        "API"
+        "Mathématiques",
+        "Recherche"
       ],
       "impact": "Veille",
       "source": "The Decoder",
-      "source_url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
-      "published_at": "2026-12-28T11:45:23Z",
+      "source_url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
+      "published_at": "2026-12-29T19:06:07Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
       "source_kind": "Presse",
-      "unverified_numbers": [
-        "360"
-      ],
-      "related": []
+      "unverified_numbers": [],
+      "related": [
+        {
+          "date": "2026-12-27",
+          "id": "ia-ia13",
+          "title": "OpenAI affirme avoir résolu la version forte d'un problème du millénaire"
+        }
+      ]
     },
     {
       "id": "java-jv1",
       "category": "java",
-      "title": "Transactional Outbox en production : le vrai défi reste l'exploitation",
-      "summary": "Sauvegarder l'événement en base résout la perte de données mais déplace le problème vers la gestion des flux. Sans baux, gestion des doublons et surveillance des files, la table d'outbox devient un point de rupture.",
+      "title": "Agoda : sérialiser l'état des filtres complexes dans l'URL avec RSQL",
+      "summary": "Agoda utilise désormais le formalisme RSQL pour stocker l'état complet des filtres de son CRM directement dans l'URL. Les utilisateurs peuvent ainsi partager et restaurer des vues sans persistance en base de données.",
       "tldr": [
-        "L'outbox transforme un risque d'écriture répartie invisible en une file de travail observable.",
-        "Les incidents de production typiques sont le blocage par une ligne corrompue et la publication en double.",
-        "La viabilité repose sur un contrat clair : verrous temporels, dépilage ordonné et exercices de panne."
+        "L'URL devient l'unique source de vérité pour l'état des filtres du CRM.",
+        "Support complet des regroupements logiques complexes avec clauses ET et OU imbriquées.",
+        "Supprime le besoin d'enregistrer des configurations de filtres éphémères en base."
       ],
-      "explanation": "Le patron d'architecture Transactional Outbox est la réponse standard au problème de double écriture : on enregistre l'état métier et le message dans une même transaction de base de données, avant qu'un processus asynchrone ne pousse l'événement vers un courtier comme Kafka.\n\nNéanmoins, garantir l'intégrité du stockage ne résout en rien l'exploitation au quotidien. En production, les difficultés surgissent rapidement sous la forme de messages corrompus réessayés indéfiniment, de pertes d'acquittements provoquant des doublons, ou de requêtes de balayage qui s'effondrent à mesure que la table grossit.\n\nPour fiabiliser une architecture Spring et PostgreSQL, il ne suffit pas de brancher un scheduler. Il faut concevoir un contrat opérationnel complet incluant la gestion d'expiration des baux (leases), un partitionnement réfléchi pour éviter les blocages de lignes chaudes, et des alertes sur le temps de rétention.",
-      "analogy": "Poser un carton dans un sas sécurisé garantit qu'il ne sera pas volé, mais si personne ne s'occupe de trier les colis abîmés, le sas finit par déborder et bloquer l'entrée.",
-      "takeaway": "Prévoyez dès l'implémentation de votre outbox une gestion d'éviction des messages empoisonnés (dead-letter) et des index adaptés au polling régulier.",
+      "explanation": "Dans les applications d'entreprise, les utilisateurs créent souvent des requêtes de filtrage poussées avec des dizaines de champs et des parenthèses logiques imbriquées. Sauvegarder chaque variation en base de données alourdit l'architecture, tandis que le stockage local dans le navigateur empêche tout partage d'écran entre collègues.\n\nAgoda a résolu le dilemme en adoptant RSQL, une syntaxe compacte dérivée de FIQL. L'interface sérialise l'arbre de conditions directement sous forme de chaîne dans l'URL. Côté serveur ou client, il suffit de parser cette chaîne pour reconstituer la vue exacte et dériver les requêtes SQL nécessaires.",
+      "analogy": "Au lieu de noter votre commande complexe dans un registre que seul le serveur du restaurant peut lire, on l'inscrit directement sur votre ticket pour que n'importe qui puisse commander exactement le même plat.",
+      "takeaway": "Pensez à encoder vos états d'interface complexes dans l'URL via des formats standardisés comme RSQL avant d'envisager une couche de persistance dédiée.",
       "tags": [
         "Architecture",
-        "PostgreSQL",
-        "Kafka"
-      ],
-      "impact": "Fort",
-      "source": "Foojay.io",
-      "source_url": "https://foojay.io/today/the-transactional-outbox-solves-data-loss-not-operations",
-      "published_at": "2026-12-29T00:00:00Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 2,
-      "source_kind": "Blog / communauté",
-      "unverified_numbers": [],
-      "related": []
-    },
-    {
-      "id": "java-jv5",
-      "category": "java",
-      "title": "TornadoVM lance son serveur MCP pour piloter le calcul GPU en Java",
-      "summary": "TornadoVM met à disposition un connecteur basé sur le standard Model Context Protocol. Il permet aux assistants IA d'accéder à la documentation officielle et aux API réelles pour accélérer Java sur GPU.",
-      "tldr": [
-        "Un serveur MCP public et gratuit permet d'éviter les hallucinations sur les API Java/GPU.",
-        "L'outil indexe l'intégralité de la version 8.2.0 et la suite de benchmarks de référence.",
-        "Chaque proposition générée contient un lien vérifiable vers le code source ou la documentation."
-      ],
-      "explanation": "Interroger un modèle d'IA généraliste sur la délégation de calculs Java vers un accélérateur matériel (GPU ou FPGA) produit fréquemment des réponses obsolètes ou des signatures de méthodes totalement inventées, faute de données d'entraînement récentes sur ces technologies spécialisées.\n\nLe projet TornadoVM contourne cette limitation en publiant son propre serveur MCP (Model Context Protocol). Grâce à ce standard ouvert, les outils comme Claude ou ChatGPT peuvent récupérer dynamiquement des contextes d'exécution et des exemples réels au moment où l'utilisateur formule sa demande.\n\nCe connecteur embarque un index complet de TornadoVM 8.2.0 comprenant près de 3 000 documents techniques et fragments de benchmarks. L'assistant dispose ainsi de références exactes et fournit des liens directs vers GitHub, fiabilisant la migration de méthodes Java vers le matériel parallèle.",
-      "analogy": "Au lieu de laisser un assistant réciter de mémoire une notice technique vieille de trois ans, le MCP lui met directement le manuel officiel à jour entre les mains.",
-      "takeaway": "Branchez les serveurs MCP de vos frameworks spécialisés dans votre environnement de dev pour éliminer les hallucinations d'API dans votre code.",
-      "tags": [
-        "TornadoVM",
-        "Performance",
-        "Accélération Matérielle"
+        "RSQL"
       ],
       "impact": "Modéré",
-      "source": "Foojay.io",
-      "source_url": "https://foojay.io/today/tornadovm-ai-connector-docs-and-examples-inside-claude-chatgpt-grok",
-      "published_at": "2026-12-29T00:00:00Z",
+      "source": "InfoQ Java",
+      "source_url": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state",
+      "published_at": "2026-12-30T14:49:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
-      "source_kind": "Blog / communauté",
-      "unverified_numbers": [
-        "8.2.0"
-      ],
+      "source_kind": "Presse",
+      "unverified_numbers": [],
       "related": []
     },
     {
       "id": "java-jv13",
       "category": "java",
-      "title": "Datadog State of Java 2026 : la vérité de la télémétrie de production",
-      "summary": "Datadog a analysé les métriques réelles de centaines de milliers de services Java pour son rapport 2026. L'analyse des profils applicatifs en direct élimine les biais déclaratifs habituels des sondages de développeurs.",
+      "title": "Harmonia : des composants HTML typés et validés au build en Java",
+      "summary": "Harmonia apporte un véritable modèle de composants au templating serveur en Java. Grâce à deux annotations, le moteur vérifie la cohérence des paramètres dès la phase de compilation.",
       "tldr": [
-        "Les conclusions s'appuient sur des données d'exécution d'applications réelles en production.",
-        "L'observation directe supprime les erreurs courantes rencontrées dans les enquêtes d'opinion.",
-        "Les profils de charge ont été recoupés avec les métriques des requêtes entrantes mi-2026."
+        "Associe un record Java typé à un fragment de template HTML dédié.",
+        "Validation statique des paramètres obligatoires et de leurs types au build.",
+        "Compatible avec Spring Boot, Quarkus et Micronaut, avec une syntaxe proche de Thymeleaf."
       ],
-      "explanation": "Les bilans annuels sur les technologies logicielles reposent traditionnellement sur des formulaires remplis par la communauté. Cette approche comporte des biais majeurs : les répondants confondent fréquemment les configurations par défaut ou citent des composants retirés de longue date du runtime officiel.\n\nPour son édition 2026, l'éditeur Datadog prend le contre-pied en analysant directement la télémétrie brute issue de centaines de milliers de processus Java en cours d'exécution. Les configurations effectives ont été corrélées avec la volumétrie réelle des requêtes observées sur le terrain.\n\nCette méthodologie fournit un éclairage pragmatique sur l'état du parc d'entreprises : utilisation effective des versions du JDK, mécanismes réels de ramasse-miettes (GC) et empreinte mémoire en conditions de production réelles.",
-      "analogy": "Plutôt que de demander aux conducteurs à quelle vitesse ils pensent rouler, on mesure leur vitesse réelle à l'aide d'un radar sur l'autoroute.",
-      "takeaway": "Fondez vos choix de runtime et de ramasse-miettes sur des métriques de métrologie réelles plutôt que sur des tendances de sondages d'opinion.",
+      "explanation": "Les moteurs traditionnels comme Thymeleaf fonctionnent principalement par convention : un fragment accepte des paramètres arbitraires sans contrôle de type statique. Si vous oubliez un argument obligatoire ou passez un mauvais objet, l'erreur n'apparaît qu'au moment du rendu à l'exécution.\n\nHarmonia comble ce manque en s'inspirant des frameworks modernes comme React ou Vue, mais côté serveur. On déclare un composant sous forme de record Java annoté avec @Component et @Parameter, accompagné de son fichier HTML. Le compilateur valide l'ensemble des usages dans l'application avant même le démarrage du serveur.",
+      "analogy": "C'est la différence entre une prise électrique standard où vous pouvez forcer un mauvais câble et un détrompeur mécanique qui refuse physiquement tout branchement incorrect.",
+      "takeaway": "Harmonia redonne de la rigueur au rendu côté serveur en éliminant les erreurs d'exécution silencieuses dans les templates HTML Java.",
       "tags": [
-        "Observabilité",
-        "Production",
-        "JVM"
+        "Java",
+        "Frontend",
+        "Spring Boot"
       ],
-      "impact": "Veille",
+      "impact": "Modéré",
       "source": "Foojay.io",
-      "source_url": "https://foojay.io/today/datadog-state-of-java-2026",
+      "source_url": "https://foojay.io/today/harmonia",
+      "published_at": "2026-12-29T00:00:00Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 1,
+      "source_kind": "Blog / communauté",
+      "unverified_numbers": [],
+      "related": [
+        {
+          "date": "2026-12-17",
+          "id": "java-jv14",
+          "title": "Quand le HTTP 200 ment : créer un circuit breaker sémantique avec Resilience4j"
+        }
+      ]
+    },
+    {
+      "id": "java-jv14",
+      "category": "java",
+      "title": "Étendre le moteur DuckDB en Java grâce au pilote JDBC 2.0",
+      "summary": "DuckDB permet désormais d'écrire des extensions personnalisées directement en Java sans devoir coder en C++. Le moteur OLAP embarqué peut appeler des fonctions Java enregistrées à chaud à l'exécution.",
+      "tldr": [
+        "Écriture de plugins DuckDB en pur Java via le driver officiel 2.0.0.0.",
+        "Le moteur analytique rappelle le code hébergé dans la JVM pendant l'exécution SQL.",
+        "Panorama articulé autour de 4 modes : plugins Java, C++ natif, data bridges et macros."
+      ],
+      "explanation": "DuckDB s'exécute nativement au cœur du processus de la JVM sous la forme d'un simple JAR, ce qui le cantonnait souvent au rôle de boîte noire SQL ultra-rapide. Jusqu'ici, pour injecter une logique sur mesure au sein de l'optimiseur de requêtes, il fallait impérativement compiler des extensions en C++.\n\nLa version 2.0 du driver JDBC change la donne en exposant une API de callbacks vers la machine virtuelle. Un développeur peut définir une fonction métier en Java, l'enregistrer auprès de l'instance locale DuckDB et la consommer directement dans ses requêtes SQL analytiques sans friction réseau ni recompilation native.",
+      "analogy": "C'est comme pouvoir insérer votre propre puce électronique personnalisée directement sur la carte mère d'une console, sans avoir besoin de reprogrammer le système d'exploitation d'origine.",
+      "takeaway": "Vous pouvez désormais exécuter des traitements analytiques avancés au plus près de la mémoire en injectant votre logique Java directement dans les requêtes DuckDB.",
+      "tags": [
+        "Java",
+        "DuckDB",
+        "SQL"
+      ],
+      "impact": "Modéré",
+      "source": "Foojay.io",
+      "source_url": "https://foojay.io/today/complete-guide-to-extending-duckdb-in-java",
       "published_at": "2026-12-28T00:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
       "source_kind": "Blog / communauté",
-      "unverified_numbers": [],
-      "related": [
-        {
-          "date": "2026-12-18",
-          "id": "java-jv18",
-          "title": "BTrace 3.0 : le traceur de bytecode JVM se réinvente avec des agents IA"
-        }
-      ]
+      "unverified_numbers": [
+        "2.0",
+        "2.0.0.0"
+      ],
+      "related": []
     },
     {
       "id": "tech-lead-tl2",
       "category": "tech-lead",
-      "title": "GitHub modernise son infrastructure DNS globale avec PowerDNS",
-      "summary": "GitHub a refondu son architecture DNS interne pour éliminer les points de défaillance obscurs. Le déploiement s'appuie désormais sur PowerDNS pour servir les enregistrements localement sur chaque hôte.",
+      "title": "Uber : migration sans coupure de 750 Po depuis Hadoop vers GCP",
+      "summary": "Uber a achevé la migration de son data lake de 750 pétaoctets de clusters Hadoop physiques vers Google Cloud Platform. L'opération s'est déroulée sur trois ans sans interrompre la production ni dépasser les budgets.",
       "tldr": [
-        "L'ancien empilement de briques hétérogènes compliquait le diagnostic des pannes.",
-        "La nouvelle pile PowerDNS consolide la résolution et rapproche les données de chaque nœud.",
-        "Le comportement a été validé en rejouant des requêtes réelles avant toute bascule."
+        "750 pétaoctets transférés depuis 7 zones Hadoop sur site vers l'infrastructure GCP.",
+        "Architecture hybride active exploitée pendant 3 ans sans coupure de service.",
+        "Gestion stricte des plafonds de bande passante réseau et des coûts d'infrastructure."
       ],
-      "explanation": "Avec l'expansion de son infrastructure historique vers le cloud Azure et la multiplication des centres de données, la résolution de noms de domaine interne chez GitHub était devenue un point de friction majeur. L'architecture reposait sur un ensemble de serveurs résolveurs et d'autorités administrés séparément.\n\nCette dispersion rendait la localisation des pannes extrêmement ardue : une erreur de résolution pouvait provenir aussi bien du serveur faisant autorité, du cache intermédiaire que du bus de synchronisation des zones. L'équipe d'infrastructure a choisi de tout simplifier en reconstruisant la pile autour de PowerDNS.\n\nLe principe retenu permet à chaque machine de répondre aux requêtes DNS à partir d'enregistrements directement disponibles localement. Pour sécuriser la migration, les ingénieurs ont comparé les réponses du nouveau système face à de véritables flux de requêtes de production avant d'effectuer la bascule définitive.",
-      "analogy": "Au lieu de faire téléphoner chaque employé à un standard central pour obtenir un numéro interne, chacun dispose désormais d'un annuaire d'entreprise synchronisé sur son bureau.",
-      "takeaway": "Rapprochez les données de configuration au plus près des machines pour simplifier le dépannage réseau et résister aux coupures d'interconnexion.",
+      "explanation": "Transférer un volume de données aussi massif tout en alimentant des milliers de pipelines analytiques et opérationnels en temps réel relevait du défi d'équilibriste. Les équipes devaient vider et décommissionner successivement sept zones physiques, tout en composant avec un lien réseau limité entre leurs datacenters et Google Cloud.\n\nPour réussir, Uber a conçu un fonctionnement hybride transparent : les charges de travail pouvaient lire et écrire indifféremment sur site ou dans le cloud pendant que les données migraient en arrière-plan. Cette approche par étapes a permis de respecter les budgets d'infrastructure sans créer de rupture de fraîcheur dans les rapports d'activité.",
+      "analogy": "C'est comme transférer tout le stock d'un entrepôt logistique géant vers un nouveau site par camions réguliers, tout en continuant à honorer les commandes des clients à la minute près.",
+      "takeaway": "Une migration cloud à grande échelle réussit par la mise en place d'une abstraction hybride robuste et le respect scrupuleux des limites physiques de bande passante.",
       "tags": [
-        "Architecture",
-        "DNS",
-        "Infrastructure"
+        "Cloud",
+        "Big Data",
+        "Architecture"
       ],
       "impact": "Fort",
-      "source": "GitHub Engineering",
-      "source_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-      "published_at": "2026-12-28T16:00:00Z",
+      "source": "InfoQ Architecture",
+      "source_url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration",
+      "published_at": "2026-12-30T17:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
-      "source_kind": "Officiel",
+      "source_kind": "Presse",
       "unverified_numbers": [],
-      "related": []
+      "related": [
+        {
+          "date": "2026-12-25",
+          "id": "tech-lead-tl5",
+          "title": "AWS lance les Database Cluster Groups en preview pour Aurora"
+        }
+      ]
     },
     {
-      "id": "tech-lead-tl3",
+      "id": "tech-lead-tl5",
       "category": "tech-lead",
-      "title": "Grab repense son cache de données pour stopper les pannes en cascade",
-      "summary": "Pour protéger ses bases de données lors des ralentissements de Redis, Grab a revu son service marchand. L'introduction de coupe-circuits et du délestage préserve les requêtes de lecture critiques.",
+      "title": "Streamhouse : Apache Fluss unifie streaming Flink et lakehouse",
+      "summary": "Apache Fluss propose un moteur de stockage streaming pour concilier calculs temps réel et analytique lakehouse. Il modélise les flux comme des tables requêtables adossées à RocksDB, Arrow et un stockage froid sans copie.",
       "tldr": [
-        "Les timeouts de Redis provoquaient un afflux massif de requêtes de repli vers la base primaire.",
-        "Mise en place d'un contrôle d'admission et de pools de connexions strictement isolés.",
-        "Le cache côté client et les disjoncteurs absorbent les chocs lors des incidents réseau."
+        "Représente les flux de données sous la forme de tables SQL immédiatement requêtables.",
+        "Réduit la saturation réseau grâce au filtrage de partitions côté serveur avec Arrow.",
+        "Facilite l'état distribué de Flink et le déversement zero-copy vers les formats lacustres."
       ],
-      "explanation": "Le service centralisé de Grab (MDS) distribue les paramètres cruciaux des commerçants à l'ensemble des modules applicatifs. Sa conception reposait sur un schéma de cache-aside classique : Redis sert les lectures et la base de données relationnelle agit en tant que source de vérité ultime.\n\nLors d'un ralentissement de Redis, les requêtes ont basculé massivement sur la base de données. Cet afflux de trafic de secours a saturé les connexions du serveur SQL, tandis que les tentatives répétées des clients aggravaient la congestion, plongeant l'écosystème dans une panne en cascade complète.\n\nPour briser ce cercle vicieux, Grab a complètement remanié le service : ajout de disjoncteurs (circuit breakers), mise en place de caches locaux directement chez les clients, et isolation stricte des pools de connexions par niveau de criticité afin de rejeter le trafic superflu en situation de crise.",
-      "analogy": "C'est comme une issue de secours de stade : si tout le monde s'y précipite en panique en même temps, elle se bloque ; il faut des barrières de filtrage pour faire passer les urgences en priorité.",
-      "takeaway": "N'autorisez jamais un repli aveugle vers la base de données en cas de panne de cache sans un mécanisme de disjoncteur et de délestage associé.",
+      "explanation": "L'architecture traditionnelle impose souvent une séparation douloureuse : Kafka pour absorber les flux temps réel d'un côté, et des formats comme Iceberg ou Parquet pour l'analytique historique de l'autre. Ce découplage complique la gestion des états Flink et démultiplie les copies de données sur le réseau.\n\nLe concept de Streamhouse, porté par Apache Fluss, comble cet écart en fournissant un stockage unifié. En s'appuyant sur Apache Arrow en mémoire et RocksDB pour les index locaux, Fluss permet à Flink de lire et d'élaguer les flux comme s'il s'agissait de tables relationnelles, avant de transférer les blocs froids sans surcoût vers le lakehouse.",
+      "analogy": "Au lieu d'avoir un tapis roulant rapide pour le tri immédiat et des cartons fermés au sous-sol pour l'inventaire, vous disposez d'étagères transparentes où l'on peut piocher à la volée.",
+      "takeaway": "L'architecture Streamhouse permet de rationaliser les pipelines streaming en évitant la duplication permanente entre la couche de messages et la couche analytique.",
       "tags": [
-        "Résilience",
-        "Cache",
-        "Base de Données"
+        "Streaming",
+        "Architecture",
+        "Apache Flink"
       ],
       "impact": "Fort",
       "source": "InfoQ Architecture",
-      "source_url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience",
-      "published_at": "2026-12-28T14:08:00Z",
+      "source_url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse",
+      "published_at": "2026-12-30T11:00:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
@@ -308,282 +312,275 @@
       "related": []
     },
     {
-      "id": "tech-lead-tl11",
+      "id": "tech-lead-tl10",
       "category": "tech-lead",
-      "title": "Ansible Galaxy hors-ligne suite à une intrusion sur sa production",
-      "summary": "Une vulnérabilité zéro-day a permis à des attaquants de compromettre le registre Ansible Galaxy. Le service a été coupé par Red Hat pour limiter la diffusion potentielle de paquets et de collections altérés.",
+      "title": "Ladybird publie sa première version alpha native pour Windows",
+      "summary": "Le moteur de navigation indépendant Ladybird arrive sur Windows x64 en version alpha. Il intègre le rendu graphique Direct3D, le décodage GPU et l'isolation des processus dans un bac à sable.",
       "tldr": [
-        "L'attaque s'est déroulée à partir du 7 décembre 2026 via une faille non corrigée.",
-        "Red Hat a mis l'infrastructure hors ligne le 26 décembre pour mener l'enquête technique.",
-        "Il est fortement recommandé de vérifier l'intégrité de toutes les collections téléchargées récemment."
+        "Build natif Windows x64 partageant le même moteur que sur Linux et macOS.",
+        "Rendu accéléré via Direct3D et isolation des onglets dans une sandbox.",
+        "Gestion intégrée des rapports de crash pour stabiliser le moteur face au parc PC."
       ],
-      "explanation": "Une intrusion critique a frappé la plateforme officielle de partage de rôles et de collections Ansible Galaxy. L'attaquant a exploité une faille de type zéro-day sur l'infrastructure de production, ouvrant la porte à des modifications non sollicitées de modules tiers réputés de confiance.\n\nAlertée le 26 décembre par une société spécialisée, l'équipe communautaire d'Ansible et Red Hat ont pris la décision radicale de suspendre l'ensemble de la plateforme. La vitesse d'exécution de l'opération laisse suspecter l'usage d'outils d'automatisation poussés lors de la compromission.\n\nLe registre demeurant inaccessible durant l'enquête, toutes les organisations ayant téléchargé des collections depuis début décembre doivent impérativement contrôler l'intégrité de leurs artefacts. Des outils d'analyse statique permettent de scanner les dépendances directement depuis leurs dépôts GitHub d'origine.",
-      "analogy": "C'est comme si un cambrioleur s'était introduit dans un centre de tri postal : ne sachant pas quels paquets ont été ouverts, la direction a gelé toutes les livraisons en attendant la fouille complète.",
-      "takeaway": "Figez immédiatement vos versions de collections Ansible dans vos pipelines et vérifiez l'intégrité des modules récupérés ce mois-ci.",
+      "explanation": "Ladybird poursuit son pari de bâtir un tout nouveau moteur de rendu web indépendant de Chromium, WebKit et Gecko. Initialement prévue plus tard dans la feuille de route, cette déclinaison Windows répond à une forte demande de la communauté et prouve la portabilité de l'architecture logicielle.\n\nTechniquement, cette alpha mobilise Direct3D pour le dessin matériel et délègue le décodage vidéo au processeur graphique, tout en s'interfaçant avec les services natifs de Windows. Bien que l'équipe rappelle que la sécurité et la stabilité demandent encore du travail, la publication de binaires réguliers accélère la découverte de régressions.",
+      "analogy": "C'est comme mettre sur la route le prototype roulant d'une voiture dont le moteur a été entièrement réinventé, pour voir comment il réagit sur tous les types d'asphalte.",
+      "takeaway": "L'émergence d'un moteur web véritablement alternatif franchit un cap pratique en s'ouvrant aux développeurs et testeurs de l'écosystème Windows.",
       "tags": [
-        "Sécurité",
-        "Ansible",
-        "Supply Chain"
+        "Navigateur",
+        "Open Source"
       ],
-      "impact": "Fort",
+      "impact": "Veille",
       "source": "Hacker News",
-      "source_url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "published_at": "2026-12-28T17:00:54Z",
+      "source_url": "https://ladybird.org/posts/windows-alpha",
+      "published_at": "2026-12-30T16:50:14Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
       "read_minutes": 2,
       "source_kind": "Blog / communauté",
       "unverified_numbers": [
-        "26"
+        "64",
+        "64"
       ],
       "related": []
     },
     {
-      "id": "finance-fn3",
+      "id": "finance-fn13",
       "category": "finance",
-      "title": "Bilan 2026 : l'année de tous les vertiges entre envolée de l'IA et chocs pétroliers",
-      "summary": "L'exercice 2026 s'impose comme un grand huit pour les investisseurs internationaux. Entre ruée technologique, tensions énergétiques et virages monétaires, les portefeuilles ont été mis à rude épreuve.",
+      "title": "Pentagone : les revenus IA de Palantir en passe de doubler d'ici 2027",
+      "summary": "Le système de gestion du champ de bataille Mavin de Palantir dépasse désormais le milliard de dollars de chiffre d'affaires annualisé. Portée par la demande du Pentagone, l'activité de défense de l'entreprise américaine pourrait atteindre deux milliards de dollars dès 2027.",
       "tldr": [
-        "Rallye historique des indices boursiers dopé par la vague de l'intelligence artificielle",
-        "Tensions majeures sur l'or noir et turbulences d'approvisionnement",
-        "Bascule des politiques monétaires testant l'appétit pour le risque"
+        "Le système d'IA militaire Mavin franchit le milliard de dollars de revenus annualisés.",
+        "Le chiffre d'affaires lié à la défense américaine devrait doubler en 2027.",
+        "Palantir consolide son statut de partenaire technologique clé du Pentagone."
       ],
-      "explanation": "L'année 2026 restera gravée comme une période de paradoxes extrêmes sur les places financières mondiales. D'un côté, l'engouement spéculatif et industriel autour de l'intelligence artificielle a propulsé les indices vers des sommets historiques, attirant des flux massifs de capitaux.\n\nDe l'autre, de sévères perturbations sur le marché pétrolier ont réveillé les craintes d'inflation et contraint les banquiers centraux à ajuster leurs trajectoires. Cette combinaison inédite a contraint les gestionnaires d'actifs à naviguer à vue entre euphorie technologique et résilience macroéconomique.",
-      "analogy": "C'est comme piloter un bolide lancé à plein régime sur l'autoroute tout en devant slalomer entre des nappes d'huile imprévisibles.",
-      "takeaway": "La diversification reste le seul bouclier efficace face à des marchés capables d'alterner euphorie tech et chocs énergétiques majeurs.",
+      "explanation": "Palantir récolte les fruits de ses investissements stratégiques dans les applications de commandement militaire assistées par ordinateur. Son outil phare Mavin s'est imposé comme une brique essentielle de la modernisation des forces armées américaines, reliant flux de données satellitaires, drones et décisions tactiques sur le terrain avec une efficacité inédite.\n\nCe basculement doctrinal de l'armée américaine vers des opérations axées sur le traitement algorithmique garantit à l'éditeur des contrats pluriannuels massifs et difficilement révocables. La trajectoire anticipée par les analystes illustre à quel point la défense représente aujourd'hui le relais de croissance le plus rentable et résilient de l'intelligence artificielle.",
+      "analogy": "Palantir s'installe comme le système d'exploitation exclusif des états-majors, rendant le Pentagone aussi dépendant de sa plateforme que les entreprises le sont devenues de Microsoft Windows.",
+      "takeaway": "L'enracinement de Palantir dans les budgets militaires assure au groupe une visibilité financière hors pair, loin des aléas du marché logiciel d'entreprise classique.",
       "tags": [
-        "Marchés",
-        "Tech & IA",
-        "Pétrole"
+        "Palantir",
+        "Défense",
+        "IA"
       ],
       "impact": "Fort",
-      "source": "CNBC Finance",
-      "source_url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "published_at": "2026-12-28T17:31:11Z",
+      "source": "MarketWatch",
+      "source_url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+      "published_at": "2026-12-30T20:11:00Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 1,
+      "read_minutes": 2,
       "source_kind": "Presse",
       "unverified_numbers": [],
-      "related": [
-        {
-          "date": "2026-12-23",
-          "id": "finance-fn4",
-          "title": "Le CAC 40 grimpe vers les 8 400 points avant la trêve de Noël"
-        }
-      ]
+      "related": []
+    },
+    {
+      "id": "finance-fn5",
+      "category": "finance",
+      "title": "Franchises sportives : la tech investit 62 milliards pour fuir l'IA",
+      "summary": "Les milliardaires de la tech ont propulsé les fusions-acquisitions dans le sport professionnel à un niveau record de 62 milliards de dollars en un an. Des transactions emblématiques comme celles des Lakers et des Seahawks témoignent d'une ruée vers des actifs réels jugés invulnérables aux algorithmes.",
+      "tldr": [
+        "Un record de 62 milliards de dollars injectés dans les franchises sportives.",
+        "Rachats prestigieux menés sur des franchises comme les Lakers et les Seahawks.",
+        "Quête stratégique d'actifs rares protégés des bouleversements technologiques."
+      ],
+      "explanation": "Les magnats de la Silicon Valley diversifient massivement leur patrimoine en s'offrant les plus grands clubs sportifs de la planète. L'enjeu n'est pas uniquement le prestige ou l'émotion du terrain : ces équipes génèrent des droits de diffusion en direct colossaux et rassemblent des audiences captées que nulle intelligence artificielle ne peut répliquer ou automatiser.\n\nEn plaçant leurs capitaux dans ces bastions du divertissement physique, les investisseurs cherchent à sanctuariser leur fortune contre les risques d'obsolescence rapide qui pèsent désormais sur le secteur logiciel. La rareté intrinsèque des franchises de premier plan en fait un véhicule d'investissement tangible face à la dématérialisation galopante.",
+      "analogy": "C'est l'équivalent moderne de l'achat d'œuvres d'art ou de foncier d'exception en centre-ville : quelle que soit la puissance de l'IA, on ne peut pas fabriquer artificiellement une nouvelle équipe des Lakers.",
+      "takeaway": "Ce transfert massif de capitaux consolide la valorisation record des ligues sportives majeures, érigées en valeurs refuges par l'élite technologique mondiale.",
+      "tags": [
+        "Sport Business",
+        "M&A",
+        "Tech"
+      ],
+      "impact": "Modéré",
+      "source": "Financial Times Tech",
+      "source_url": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
+      "published_at": "2026-12-30T11:00:03Z",
+      "media_type": null,
+      "release_fr": null,
+      "universe": null,
+      "read_minutes": 2,
+      "source_kind": "Presse",
+      "unverified_numbers": [],
+      "related": []
     },
     {
       "id": "finance-fn17",
       "category": "finance",
-      "title": "Embargos sur les puces : Singapour frappe Megaspeed pour contournement vers la Chine",
-      "summary": "La justice singapourienne poursuit pénalement le fournisseur de cloud Megaspeed. L'entreprise est accusée d'avoir orchestré des transferts illégaux de processeurs Nvidia vers l'Empire du Milieu.",
+      "title": "SaaS : comment les éditeurs de logiciels tentent d'éviter la disruption IA",
+      "summary": "Après la panique d'une potentielle hécatombe du modèle par abonnement, les marchés analysent la capacité de résistance des éditeurs de logiciels. L'enjeu consiste désormais à repérer les acteurs capables de transformer l'IA en moteur de marge sans détruire leur tarification historique.",
       "tldr": [
-        "Première action pénale contre un acteur du cloud pour violation d'embargo",
-        "Megaspeed soupçonné de détourner des composants graphiques Nvidia vers la Chine",
-        "Durcissement international des contrôles sur les semi-conducteurs critiques"
+        "Fin de la panique aveugle dite de la « SaaSpocalypse » sur les logiciels cotés.",
+        "Sélection drastique des modèles capables d'intégrer l'IA sans perdre leurs marges.",
+        "Remise en question progressive de la tarification au siège utilisateur."
       ],
-      "explanation": "Les autorités de Singapour viennent d'ouvrir des poursuites pénales contre Megaspeed, soupçonné d'avoir servi de passerelle clandestine pour approvisionner la Chine en puces Nvidia sous embargo américain. Il s'agit de la toute première procédure criminelle frappant un groupe de cloud computing dans ce cadre.\n\nCe dossier démontre la militarisation croissante de la chaîne d'approvisionnement technologique mondiale. Les États-Unis et leurs alliés resserrent désormais la surveillance sur les intermédiaires neutres, rendant les manœuvres de contournement logistique de plus en plus risquées pour les acteurs du secteur.",
-      "analogy": "C'est le démantèlement d'un réseau de transit clandestin qui réexpédiait des technologies sensibles sous couvert de banals serveurs informatiques.",
-      "takeaway": "La surveillance s'accroît sur la tech mondiale : tout maillon faible soupçonné d'aider Pékin s'expose désormais à de lourdes sanctions pénales.",
+      "explanation": "La panique initiale qui prédisait la disparition brutale des logiciels d'entreprise face aux agents autonomes laisse place à un examen beaucoup plus méthodique de la part des investisseurs. La menace reste réelle : si une IA génère du code ou automatise des tâches entières en quelques secondes, le modèle économique fondé sur la vente de licences par collaborateur perd son fondement.\n\nPour surmonter cette transition, les éditeurs historiques s'efforcent de faire valoir leurs avantages concurrentiels traditionnels, à commencer par la détention de données d'entreprises propriétaires et l'intégration profonde dans les flux de travail. Les gagnants de cette nouvelle ère seront ceux qui réussiront à monétiser les résultats concrets de leurs outils plutôt qu'un temps d'accès logiciel.",
+      "analogy": "C'est la fin du péage routier classique facturé au nombre de voitures : pour survivre, les opérateurs doivent désormais faire payer la vitesse et la sécurité du trajet.",
+      "takeaway": "Le secteur logiciel entre dans une phase de tri implacable où seules les plateformes verrouillant des flux de données critiques préserveront leurs valorisations.",
       "tags": [
-        "Semi-conducteurs",
-        "Nvidia",
-        "Géopolitique"
-      ],
-      "impact": "Fort",
-      "source": "Financial Times Tech",
-      "source_url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
-      "published_at": "2026-12-28T05:54:20Z",
-      "media_type": null,
-      "release_fr": null,
-      "universe": null,
-      "read_minutes": 1,
-      "source_kind": "Presse",
-      "unverified_numbers": [],
-      "related": [
-        {
-          "date": "2026-12-24",
-          "id": "finance-fn8",
-          "title": "Puces électroniques : Donald Trump valide les restrictions d'exportation"
-        },
-        {
-          "date": "2026-12-21",
-          "id": "finance-fn3",
-          "title": "Puces IA : Washington durcit ses exportations, Pékin menace de riposter"
-        }
-      ]
-    },
-    {
-      "id": "finance-fn2",
-      "category": "finance",
-      "title": "Fed sous pression : Wall Street fait la sourde oreille aux attaques de Trump",
-      "summary": "Donald Trump qualifie à nouveau la Réserve fédérale de pire ennemi économique des États-Unis. Les marchés financiers et l'opposition parlementaire ignorent pourtant ses menaces d'ingérence.",
-      "tldr": [
-        "Trump désigne la Réserve fédérale comme la principale menace américaine",
-        "Wall Street reste impassible et ne craint pas de blocage des hausses de taux",
-        "L'opposition démocrate verrouille toute tentative d'atteinte à l'indépendance de la Fed"
-      ],
-      "explanation": "Le bras de fer politique entre l'exécutif américain et la banque centrale atteint un nouveau palier rhétorique, Donald Trump accusant l'institution de freiner l'expansion nationale. Pourtant, les salles de marché refusent de paniquer face à ces déclarations tapageuses.\n\nCe calme s'explique par les solides garde-fous institutionnels entourant la Fed. Privé de leviers légaux directs pour stopper la politique monétaire et confronté à un Congrès déterminé à préserver l'autonomie des banquiers centraux, le président ne dispose d'aucune marge de manœuvre concrète pour dicter les taux.",
-      "analogy": "C'est un automobiliste qui klaxonne furieusement à l'arrière d'un bus : le bruit est assourdissant, mais c'est bien le chauffeur qui garde la main sur les freins.",
-      "takeaway": "L'indépendance de la banque centrale reste hermétique aux pressions politiques, assurant une visibilité monétaire stable aux investisseurs.",
-      "tags": [
-        "Fed",
-        "Politique monétaire",
-        "Wall Street"
+        "SaaS",
+        "Software",
+        "Bourse"
       ],
       "impact": "Modéré",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-      "published_at": "2026-12-28T20:59:00Z",
+      "source": "Financial Times Tech",
+      "source_url": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1",
+      "published_at": "2026-12-30T05:00:23Z",
       "media_type": null,
       "release_fr": null,
       "universe": null,
-      "read_minutes": 1,
+      "read_minutes": 2,
       "source_kind": "Presse",
       "unverified_numbers": [],
       "related": []
-    },
-    {
-      "id": "culture-cu6",
-      "category": "culture",
-      "title": "Werwulf : le nouveau tour de force brutal et immersif signé Robert Eggers",
-      "summary": "La critique s'incline devant Werwulf, le nouveau long-métrage de dark fantasy de Robert Eggers. Le film s'impose d'ores et déjà comme l'un des sommets cinématographiques de l'année 2026.",
-      "tldr": [
-        "Nouveau chef-d'œuvre de Robert Eggers salué unanimement par la critique",
-        "Une plongée viscérale et sans concession dans la dark fantasy",
-        "Considéré d'emblée comme un des temps forts de la production 2026"
-      ],
-      "explanation": "Le cinéaste Robert Eggers poursuit son exploration des mythes ancestraux et de l'effroi historique avec Werwulf, un conte sombre et viscéral salué pour sa rigueur formelle. Fidèle à son obsession de l'authenticité et de la tension psychologique, le réalisateur offre une relecture radicale de la figure du loup-garou et des superstitions médiévales.\n\nEncensé pour sa brutalité poétique et son atmosphère étouffante, le métrage confirme la maestria technique d'Eggers dans l'immersion sensorielle. Loin des clichés hollywoodiens, cette fresque de dark fantasy s'adresse aux passionnés d'univers rugueux et sans concession.",
-      "analogy": "Si vous aimez les ambiances médiévales impitoyables de The Northman et le folklore oppressant de The Witch, surveillez Werwulf de très près.",
-      "takeaway": "Un chef-d'œuvre sombre et radical qui redéfinit les codes de la dark fantasy historique sur grand écran.",
-      "tags": [
-        "Dark Fantasy",
-        "Robert Eggers",
-        "Cinéma"
-      ],
-      "impact": "Fort",
-      "source": "Reactor Fantasy",
-      "source_url": "https://reactormag.com/movie-review-werwulf",
-      "published_at": "2026-12-28T14:30:06Z",
-      "media_type": "Film",
-      "release_fr": "À confirmer · FR",
-      "universe": "Imaginaire / SFFF",
-      "read_minutes": 1,
-      "source_kind": "Blog / communauté",
-      "unverified_numbers": [],
-      "related": []
-    },
-    {
-      "id": "culture-cu21",
-      "category": "culture",
-      "title": "Kaamelott Deuxième Volet partie 2 : cap sur la Sicile dès le 10 mars en salles",
-      "summary": "Alexandre Astier dévoile le premier teaser de Kaamelott Deuxième Volet partie 2 avant les fêtes. Arthur quitte la Bretagne pour une mission de sauvetage en Sicile, en salles le 10 mars.",
-      "tldr": [
-        "Premier aperçu vidéo officiel diffusé avant les fêtes de fin d'année",
-        "Le Roi Arthur file en Sicile secourir Karadoc pendant que la Bretagne complote",
-        "Rendez-vous fixé au 10 mars dans les cinémas français"
-      ],
-      "explanation": "L'épopée arthurienne d'Alexandre Astier s'apprête à franchir une nouvelle étape sur grand écran avec ce teaser tant attendu. Dans ce nouveau chapitre, l'ensemble des chevaliers de la Table ronde reprend du service, confrontant novices maladroits et vétérans désabusés dans leurs quêtes respectives.\n\nL'intrigue s'accélère alors qu'Arthur s'exile vers la Sicile pour voler au secours de Karadoc et de ses compagnons d'infortune. Mais pendant ce périple méditerranéen, d'anciennes menaces tapies dans l'ombre bretonne préparent leur revanche, promettant un savant équilibre d'absurde et de gravité épique.",
-      "analogy": "Si vous aimez la tragicomédie chevaleresque et la fantasy historique à la sauce Alexandre Astier, surveillez ce retour au cinéma.",
-      "takeaway": "La fresque fantasy la plus populaire de France continue de bâtir sa mythologie, entre humour caustique et souffle dramatique.",
-      "tags": [
-        "Kaamelott",
-        "Cinéma",
-        "Fantasy"
-      ],
-      "impact": "Fort",
-      "source": "Elbakin.net",
-      "source_url": "https://www.elbakin.net/news/1913/avant-les-fetes-kaamelott-deuxieme-volet-partie-2-degaine-son-teaser",
-      "published_at": "2026-12-18T13:31:00Z",
-      "media_type": "Film",
-      "release_fr": "10 mars",
-      "universe": "Fantasy",
-      "read_minutes": 1,
-      "source_kind": "Blog / communauté",
-      "unverified_numbers": [
-        "10",
-        "10",
-        "10"
-      ],
-      "related": [
-        {
-          "date": "2026-12-25",
-          "id": "culture-cu13",
-          "title": "Le Seigneur des Anneaux : 25 ans d'héritage pour La Communauté"
-        },
-        {
-          "date": "2026-12-24",
-          "id": "culture-cu20",
-          "title": "The Legend of Zelda : première bande-annonce et date de sortie en salles"
-        }
-      ]
     },
     {
       "id": "culture-cu4",
       "category": "culture",
-      "title": "RuriDragon : Kyoto Animation sublime le manga tranche de vie fantastique",
-      "summary": "Kyoto Animation annonce officiellement l'adaptation en animé du manga RuriDragon avec un premier teaser. Les débuts de cette demi-dragonne au lycée sont programmés pour l'automne 2027.",
+      "title": "Le Sentier des Astres : la saga de Stefan Platteau adaptée en BD par Delcourt",
+      "summary": "La somptueuse fresque de fantasy de Stefan Platteau va être transposée en bande dessinée aux éditions Delcourt. Scénarisé par David Chauvel et dessiné par Nevan, le premier volume de 160 pages en noir et blanc paraîtra au printemps 2027.",
       "tldr": [
-        "Adaptation du manga phénomène de Masaoki Shindo officialisée en vidéo",
-        "Production d'orfèvre confiée au studio Kyoto Animation",
-        "Diffusion calée pour octobre 2027"
+        "Adaptation officielle du cycle de fantasy Le Sentier des Astres chez Delcourt.",
+        "Duo créatif composé de David Chauvel au scénario et Nevan au dessin.",
+        "Premier tome de 160 pages cartonné en noir et blanc prévu pour mars 2027."
       ],
-      "explanation": "Ruri Aoki est une lycéenne sans histoire dont le quotidien bascule le matin où elle se réveille affublée de cornes. Sa mère lui révèle alors sans détour la nature de ses origines : elle est à moitié dragon. Bien décidée à ne rien changer à sa routine, la jeune fille retourne en cours, mais ses particularités anatomiques et magiques transforment rapidement ses journées en casse-tête social.\n\nCette fable adolescente délicate mêle fantastique discret et humour doux-amer avec une grande finesse. La confier au studio Kyoto Animation, maître incontesté de l'animation sensible et du réalisme du quotidien, promet une œuvre visuellement somptueuse et profondément attachante.",
-      "analogy": "Si vous aimez la douceur urbaine de Miss Kobayashi's Dragon Maid et la poésie du quotidien fantastique, surveillez RuriDragon.",
-      "takeaway": "Une pépite tranche de vie sublimée par Kyoto Animation, à marquer d'une pierre blanche pour les amoureux d'animation soignée.",
+      "explanation": "Monument de la fantasy francophone salué pour son souffle mythologique et sa prose poétique, la saga fluviale de Stefan Platteau franchit le cap du neuvième art. Le récit plonge les lecteurs aux côtés d'une expédition lancée sur un fleuve mystique, explorant croyances ancestrales, esprits de la forêt et destins brisés dans un monde rude inspiré des contes sibériens et celtiques.\n\nLe choix d'un format généreux de 160 pages en noir et blanc sous la houlette de David Chauvel, figure confirmée de la bande dessinée de genre, témoigne d'une ambition éditoriale forte. Associé aux planches précises de Nevan, ce projet entend retranscrire fidèlement la noirceur tellurique et la lente montée en tension de l'œuvre originale.",
+      "analogy": "Si vous aimez la densité humaine des sagas de Robin Hobb et la rudesse sauvage d'une mythologie oubliée, surveillez de près cette expédition sur les rives du Sentier.",
+      "takeaway": "Une consécration graphique majeure pour l'une des séries littéraires les plus estimées de la fantasy moderne, idéale pour s'immerger dans son ambiance unique.",
       "tags": [
-        "Animation",
-        "Kyoto Animation",
-        "Tranche de vie"
+        "Fantasy",
+        "Bande dessinée",
+        "Delcourt"
       ],
       "impact": "Modéré",
-      "source": "Adala News",
-      "source_url": "https://adala-news.fr/2026/12/ruridragon-anime-teaser-video-automne-2027-kyoto-animation",
-      "published_at": "2026-12-28T17:40:40Z",
-      "media_type": "Animé",
-      "release_fr": "Octobre 2027",
-      "universe": "Animé",
-      "read_minutes": 1,
+      "source": "Elbakin.net",
+      "source_url": "https://www.elbakin.net/news/1928/le-sentier-des-astres-adapte-en-bd-chez-delcourt",
+      "published_at": "2026-12-30T11:25:00Z",
+      "media_type": "Livre",
+      "release_fr": "Mars 2027",
+      "universe": "Fantasy",
+      "read_minutes": 2,
       "source_kind": "Blog / communauté",
-      "unverified_numbers": [],
+      "unverified_numbers": [
+        "160",
+        "160"
+      ],
       "related": []
     },
     {
-      "id": "culture-cu10",
+      "id": "culture-cu13",
       "category": "culture",
-      "title": "Psyren : l'arc du sauvetage de Kagetora débarque pour la fin d'hiver 2027",
-      "summary": "L'adaptation télévisée de Psyren précise sa feuille de route avec un casting élargi et une date de diffusion. Les trois épisodes de l'arc Kagetora débuteront officiellement le 28 mars.",
+      "title": "Blue Box : la romance sportive lycéenne officiellement renouvelée en saison 3",
+      "summary": "L'adaptation animée du manga à succès Blue Box s'offre officiellement une troisième saison. Les aventures sentimentales et sportives de Taiki et Chinatsu se poursuivront prochainement après la diffusion de leur deuxième salve d'épisodes.",
       "tldr": [
-        "Casting vocal enrichi pour la série animée adaptée du manga culte",
-        "Confirmation des trois épisodes composant le Kagetora Rescue Arc",
-        "Diffusion annoncée pour le 28 mars en plein cœur de l'hiver 2027"
+        "Production officially lancée pour la saison 3 de l'anime Blue Box.",
+        "Poursuite de la cohabitation entre le joueur de badminton et la basketteuse.",
+        "Calendrier de diffusion et format d'épisodes à préciser prochainement."
       ],
-      "explanation": "Le manga culte de Toshiaki Iwashiro poursuit sa concrétisation sur le petit écran avec de nouvelles annonces autour de son adaptation animée. La production vient d'officialiser de nouveaux comédiens pour enrichir sa distribution vocale et consolider l'ambiance de cette traque surnaturelle.\n\nCe point d'étape dévoile également la programmation exacte du Kagetora Rescue Arc, un segment narratif condensé en trois épisodes très attendus par la communauté, calé précisément pour la fin du mois de mars. Une mise en bouche stratégique pour lancer la franchise dans les meilleures conditions.",
-      "analogy": "Si vous aimez les récits de survie urbaine rythmés et les shonens à pouvoirs des années 2000, surveillez l'arrivée de Psyren.",
-      "takeaway": "Un classique du Jump enfin porté à l'écran, dont la fidélité et le rythme feront l'objet d'une scrutation attentive dès fin mars.",
+      "explanation": "Véritable phénomène du magazine Weekly Shōnen Jump, Blue Box dépeint le quotidien doux-amer de Taiki, espoir du club de badminton, secrètement amoureux de Chinatsu, basketteuse vedette de son établissement. Lorsque des circonstances familiales imprévues conduisent Chinatsu à emménager sous le même toit que Taiki, leur cohabitation secrète transforme leur discipline sportive respective en catalyseur d'émotions.\n\nLe renouvellement rapide de la série confirme la solidité de sa base de fans sur les plateformes internationales. L'œuvre brille par son équilibre subtil, accordant autant de rigueur technique aux compétitions sportives qu'à la pudeur des premiers sentiments adolescents, loin des artifices habituels des comédies romantiques scolaires.",
+      "analogy": "Si vous aimez la sensibilité réaliste des romances sportives et le charme des tranches de vie lycéennes, gardez un œil sur l'évolution de Blue Box.",
+      "takeaway": "Une valeur sûre de l'animation japonaise actuelle qui s'assure une continuité bienvenue pour adapter fidèlement les temps forts du manga original.",
       "tags": [
-        "Shonen",
-        "Psyren",
-        "Animation"
+        "Animé",
+        "Romance",
+        "Sport"
       ],
-      "impact": "Veille",
-      "source": "MyAnimeList News",
-      "source_url": "https://myanimelist.net/news/75105820?_location=rss",
-      "published_at": "2026-12-28T16:03:42Z",
+      "impact": "Modéré",
+      "source": "Adala News",
+      "source_url": "https://adala-news.fr/2026/12/blue-box-saison-3-ao-no-hako-anime-annonce-en-video",
+      "published_at": "2026-12-27T09:01:30Z",
       "media_type": "Animé",
-      "release_fr": "Mars 2027",
+      "release_fr": "À confirmer · FR",
       "universe": "Animé",
-      "read_minutes": 1,
+      "read_minutes": 2,
       "source_kind": "Blog / communauté",
       "unverified_numbers": [],
       "related": [
         {
-          "date": "2026-12-23",
+          "date": "2026-12-25",
+          "id": "culture-cu4",
+          "title": "Hotaru no Yomeiri : une saison 2 officialisée pour 2027"
+        },
+        {
+          "date": "2026-12-25",
+          "id": "culture-cu5",
+          "title": "Mon bias est obsédé par moi ! arrive en animé en avril 2027"
+        }
+      ]
+    },
+    {
+      "id": "culture-cu15",
+      "category": "culture",
+      "title": "Wolf Creek 3 : Mick Taylor reprend du service dans un trailer sans concession",
+      "summary": "La célèbre franchise horrifique australienne franchit le cap de la trilogie avec une première bande-annonce sans compromis pour Wolf Creek 3. Le prédateur sanguinaire Mick Taylor attend de nouveaux touristes égarés dans la poussière impitoyable de l'Outback.",
+      "tldr": [
+        "Wolf Creek 3 dévoile une bande-annonce particulièrement brutale.",
+        "Retour officiel du sadique Mick Taylor au cœur du désert australien.",
+        "Transformation de la licence culte des années 2000 en trilogie cinématographique."
+      ],
+      "explanation": "Inaugurée en 2005, la saga créée par Greg McLean avait marqué le renouveau du cinéma d'horreur brutal en installant la figure de Mick Taylor, chasseur sadique chassant les voyageurs imprudents dans les étendues arides d'Australie. Après deux longs-métrages percutants et une incursion remarquée au format sériel, le boogeyman national reprend ses armes artisanales.\n\nCe nouvel opus promet de renouer avec l'atmosphère crasseuse et sans échappatoire qui a fait la réputation de la marque, en confrontant une nouvelle galerie de proies à la sauvagerie du bush. Les premières images attestent d'une volonté intacte de délivrer un spectacle gore, viscéral et fidèle à l'héritage des slashers rugueux des années 2000.",
+      "analogy": "Si vous aimez le survival poisseux et la terreur solaire d'un Massacre à la tronçonneuse transposé dans le grand désert australien, Wolf Creek 3 s'impose d'emblée.",
+      "takeaway": "Le retour d'une des figures les plus impitoyables de l'horreur moderne, idéale pour les amateurs de frissons frontaux et de tension sans artifice.",
+      "tags": [
+        "Cinéma",
+        "Horreur",
+        "Slasher"
+      ],
+      "impact": "Veille",
+      "source": "Écran Large",
+      "source_url": "https://www.ecranlarge.com/films/news/wolf-creek-3-bande-annonce-retour-mick-taylor",
+      "published_at": "2026-12-30T20:00:00Z",
+      "media_type": "Film",
+      "release_fr": "À confirmer · FR",
+      "universe": "Cinéma",
+      "read_minutes": 2,
+      "source_kind": "Presse",
+      "unverified_numbers": [],
+      "related": [
+        {
+          "date": "2026-12-21",
           "id": "culture-cu22",
-          "title": "Katekyo Hitman Reborn! : un nouvel anime officialisé après seize ans d'absence"
+          "title": "The Exorcist: Martyrs : une suite directe au film culte de 1990"
+        }
+      ]
+    },
+    {
+      "id": "culture-cu17",
+      "category": "culture",
+      "title": "Nia Liston The Merciless Maiden : le second cour arrive dès le 5 janvier",
+      "summary": "L'anime de fantasy Nia Liston The Merciless Maiden officialise son retour avec une date de diffusion fixée au 5 janvier pour sa seconde partie. Une nouvelle bande-annonce et la présentation des thèmes musicaux inédits préparent le terrain pour Crunchyroll.",
+      "tldr": [
+        "Lancement officiel du cour 2 de la série animée calé au 5 janvier.",
+        "Diffusion d'une bande-annonce inédite accompagnée de nouveaux génériques.",
+        "Arrivée de nouvelles voix pour enrichir le casting de cette suite."
+      ],
+      "explanation": "Adapté de la série de romans illustrés du même nom, l'anime suit la renaissance d'une guerrière légendaire réincarnée dans le corps fragile d'une jeune aristocrate d'apparence innocente. Dotée de réflexes martiaux hors du commun et d'une détermination glaciale, Nia bouscule les intrigues politiques et les conflits armés qui menacent sa nouvelle maison.\n\nCe second cour promet d'accélérer les affrontements d'arts martiaux et d'approfondir les relations de l'héroïne avec les factions rivales du royaume. La publication des génériques renouvelés et l'arrivée de nouveaux comédiens confirment le passage à une échelle narrative supérieure pour la franchise.",
+      "analogy": "Si vous appréciez les récits de guerriers redoutables réincarnés et les héroïnes de fantasy sans pitié dans leurs duels, ne manquez pas ce rendez-vous hivernal.",
+      "takeaway": "Une suite immédiate et rythmée sur Crunchyroll pour une production d'action fantasy qui évite les temps morts et capitalise sur son héroïne atypique.",
+      "tags": [
+        "Animé",
+        "Fantasy",
+        "Crunchyroll"
+      ],
+      "impact": "Veille",
+      "source": "Crunchyroll News FR",
+      "source_url": "https://crunchyroll.com/fr/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-trailer-generiques-casting",
+      "published_at": "2026-12-29T15:10:00Z",
+      "media_type": "Animé",
+      "release_fr": "5 janvier 2027",
+      "universe": "Animé",
+      "read_minutes": 2,
+      "source_kind": "Officiel",
+      "unverified_numbers": [],
+      "related": [
+        {
+          "date": "2026-12-24",
+          "id": "culture-cu12",
+          "title": "A Returner's Magic Should Be Special rempile pour une saison 3"
+        },
+        {
+          "date": "2026-12-26",
+          "id": "culture-cu16",
+          "title": "Les Noces des Lucioles : la saison 2 de la romance sombre pour 2027"
         }
       ]
     }
@@ -591,55 +588,55 @@
   "pipeline_stats": {
     "feeds_total": 32,
     "feeds_ok": 31,
-    "raw_items_scanned": 342,
-    "candidates_triaged": 99,
+    "raw_items_scanned": 350,
+    "candidates_triaged": 100,
     "articles_published": 17,
     "triage_model": "gemini-flash-lite-latest",
     "writer_model": "gemini-flash-latest",
-    "prompt_tokens": 14995,
-    "completion_tokens": 9352,
-    "total_tokens": 24347,
-    "estimated_cost_usd": 0.02404,
+    "prompt_tokens": 15520,
+    "completion_tokens": 9051,
+    "total_tokens": 30282,
+    "estimated_cost_usd": 0.02336,
     "stages": [
       {
         "stage": "1 · Curateur",
         "role": "Triage, dédoublonnage et sélection des sujets à fort signal",
         "model": "gemini-flash-lite-latest",
-        "prompt_tokens": 8246,
-        "completion_tokens": 795,
-        "total_tokens": 9041,
-        "duration_ms": 2349,
-        "estimated_cost_usd": 0.001143
+        "prompt_tokens": 8218,
+        "completion_tokens": 796,
+        "total_tokens": 9014,
+        "duration_ms": 2325,
+        "estimated_cost_usd": 0.00114
       },
       {
         "stage": "3a · Rédacteur Tech",
         "role": "Vulgarisation IA, Java & Ingénierie avec analogies concrètes",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 3542,
-        "completion_tokens": 5132,
-        "total_tokens": 8674,
-        "duration_ms": 47774,
-        "estimated_cost_usd": 0.013893
+        "prompt_tokens": 3789,
+        "completion_tokens": 4479,
+        "total_tokens": 10971,
+        "duration_ms": 53397,
+        "estimated_cost_usd": 0.012334
       },
       {
         "stage": "3b · Rédacteur Finance & Culture",
         "role": "Décryptage marchés & radar sorties France (fantasy, imaginaire, livres, films & animés)",
         "model": "gemini-flash-latest",
-        "prompt_tokens": 1774,
-        "completion_tokens": 3314,
-        "total_tokens": 5088,
-        "duration_ms": 25524,
-        "estimated_cost_usd": 0.008817
+        "prompt_tokens": 2005,
+        "completion_tokens": 3629,
+        "total_tokens": 8642,
+        "duration_ms": 48217,
+        "estimated_cost_usd": 0.009674
       },
       {
         "stage": "4 · Rédacteur en Chef",
         "role": "Titre de Une, chapeau exécutif et 3 points clés avant le stand-up",
         "model": "gemini-flash-lite-latest",
-        "prompt_tokens": 1433,
-        "completion_tokens": 111,
-        "total_tokens": 1544,
-        "duration_ms": 826,
-        "estimated_cost_usd": 0.000188
+        "prompt_tokens": 1508,
+        "completion_tokens": 147,
+        "total_tokens": 1655,
+        "duration_ms": 1056,
+        "estimated_cost_usd": 0.00021
       }
     ]
   }

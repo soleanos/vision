@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "window_days": 30,
   "top": [
     {
       "tag": "Architecture",
-      "count": 38,
-      "days": 16,
+      "count": 41,
+      "days": 17,
       "category": "tech-lead"
     },
     {
       "tag": "Java",
-      "count": 35,
-      "days": 15,
+      "count": 37,
+      "days": 16,
       "category": "java"
     },
     {
       "tag": "Sécurité",
-      "count": 26,
-      "days": 15,
+      "count": 27,
+      "days": 16,
       "category": "ia"
     },
     {
@@ -28,26 +28,26 @@
     },
     {
       "tag": "Fantasy",
-      "count": 22,
-      "days": 13,
+      "count": 24,
+      "days": 14,
       "category": "culture"
     },
     {
       "tag": "IA",
-      "count": 29,
-      "days": 11,
+      "count": 30,
+      "days": 12,
       "category": "finance"
     },
     {
       "tag": "Animé",
-      "count": 18,
-      "days": 10,
+      "count": 20,
+      "days": 11,
       "category": "culture"
     },
     {
       "tag": "Cinéma",
-      "count": 14,
-      "days": 10,
+      "count": 15,
+      "days": 11,
       "category": "culture"
     },
     {
@@ -64,8 +64,8 @@
     },
     {
       "tag": "Cloud",
-      "count": 9,
-      "days": 8,
+      "count": 10,
+      "days": 9,
       "category": "tech-lead"
     },
     {
@@ -81,16 +81,16 @@
       "category": "ia"
     },
     {
-      "tag": "Manga",
-      "count": 7,
+      "tag": "Open Source",
+      "count": 8,
       "days": 7,
-      "category": "culture"
+      "category": "ia"
     },
     {
-      "tag": "Cybersécurité",
-      "count": 8,
-      "days": 6,
-      "category": "ia"
+      "tag": "Bourse",
+      "count": 7,
+      "days": 7,
+      "category": "finance"
     }
   ]
 }
