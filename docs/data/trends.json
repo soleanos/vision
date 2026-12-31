@@ -1,29 +1,29 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "window_days": 30,
   "top": [
     {
       "tag": "Architecture",
-      "count": 41,
-      "days": 17,
+      "count": 42,
+      "days": 18,
       "category": "tech-lead"
     },
     {
       "tag": "Java",
-      "count": 37,
-      "days": 16,
+      "count": 38,
+      "days": 17,
       "category": "java"
     },
     {
       "tag": "Sécurité",
-      "count": 27,
-      "days": 16,
+      "count": 29,
+      "days": 17,
       "category": "ia"
     },
     {
       "tag": "Performance",
-      "count": 25,
-      "days": 15,
+      "count": 26,
+      "days": 16,
       "category": "java"
     },
     {
@@ -69,6 +69,12 @@
       "category": "tech-lead"
     },
     {
+      "tag": "Recherche",
+      "count": 8,
+      "days": 8,
+      "category": "ia"
+    },
+    {
       "tag": "JVM",
       "count": 8,
       "days": 8,
@@ -85,12 +91,6 @@
       "count": 8,
       "days": 7,
       "category": "ia"
-    },
-    {
-      "tag": "Bourse",
-      "count": 7,
-      "days": 7,
-      "category": "finance"
     }
   ]
 }
