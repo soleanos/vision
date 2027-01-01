@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-31T22:30:08Z",
-  "latest": "2026-12-31",
+  "updated_at": "2027-01-01T22:35:20Z",
+  "latest": "2027-01-01",
   "editions": [
+    {
+      "date": "2027-01-01",
+      "date_label": "Vendredi 1 janvier 2027",
+      "edition_number": 19,
+      "headline": "Modèles IA frugaux, failles de télémétrie et régulation en marche",
+      "article_count": 17,
+      "read_minutes": 13,
+      "file": "data/editions/2027-01-01.json"
+    },
     {
       "date": "2026-12-31",
       "date_label": "Jeudi 31 décembre 2026",

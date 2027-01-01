@@ -1,29 +1,29 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "window_days": 30,
   "top": [
     {
       "tag": "Architecture",
-      "count": 42,
-      "days": 18,
+      "count": 45,
+      "days": 19,
       "category": "tech-lead"
     },
     {
       "tag": "Java",
-      "count": 38,
-      "days": 17,
+      "count": 41,
+      "days": 18,
       "category": "java"
     },
     {
       "tag": "Sécurité",
-      "count": 29,
-      "days": 17,
+      "count": 32,
+      "days": 18,
       "category": "ia"
     },
     {
       "tag": "Performance",
-      "count": 26,
-      "days": 16,
+      "count": 28,
+      "days": 17,
       "category": "java"
     },
     {
@@ -34,19 +34,19 @@
     },
     {
       "tag": "IA",
-      "count": 30,
-      "days": 12,
+      "count": 31,
+      "days": 13,
       "category": "finance"
+    },
+    {
+      "tag": "Cinéma",
+      "count": 16,
+      "days": 12,
+      "category": "culture"
     },
     {
       "tag": "Animé",
       "count": 20,
-      "days": 11,
-      "category": "culture"
-    },
-    {
-      "tag": "Cinéma",
-      "count": 15,
       "days": 11,
       "category": "culture"
     },
@@ -69,6 +69,18 @@
       "category": "tech-lead"
     },
     {
+      "tag": "Open Source",
+      "count": 9,
+      "days": 8,
+      "category": "ia"
+    },
+    {
+      "tag": "Bourse",
+      "count": 8,
+      "days": 8,
+      "category": "finance"
+    },
+    {
       "tag": "Recherche",
       "count": 8,
       "days": 8,
@@ -79,18 +91,6 @@
       "count": 8,
       "days": 8,
       "category": "java"
-    },
-    {
-      "tag": "Agents IA",
-      "count": 11,
-      "days": 7,
-      "category": "ia"
-    },
-    {
-      "tag": "Open Source",
-      "count": 8,
-      "days": 7,
-      "category": "ia"
     }
   ]
 }
